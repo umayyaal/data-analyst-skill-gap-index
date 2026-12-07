@@ -1,451 +1,451 @@
 job_id,title,company,location,country,category,salary_min,salary_max,salary_is_predicted,contract_time,created,num_skills,avg_salary,avg_salary_usd,salary_missing,data_extracted_date
-5983395286,Data Analyst,Guidehouse,"Madison, Madison County",United States,IT Jobs,103253.55,103253.55,1,Unknown,2026-11-30 08:54:02+00:00,0,103253.55,103253.55,False,2026-11-30
-5983388795,Senior Data Analyst,Guidehouse,"Tysons Corner, Fairfax County",United States,IT Jobs,146605.3,146605.3,1,Unknown,2026-11-30 08:51:05+00:00,0,146605.3,146605.3,False,2026-11-30
-5973692005,Data Analyst,CFS,"Wooster, Wayne County",United States,IT Jobs,116302.41,116302.41,1,Unknown,2026-11-21 02:08:52+00:00,0,116302.41,116302.41,False,2026-11-30
-5983075961,Clinical Data Analyst,PamTen Inc,"San Diego, San Diego County",United States,Accounting & Finance Jobs,75269.65,75269.65,1,Unknown,2026-11-30 00:50:36+00:00,1,75269.65,75269.65,False,2026-11-30
-5983518881,Marketing Data Analyst,Addison Group,"Fort Worth, Tarrant County",United States,IT Jobs,98056.63,98056.63,1,Unknown,2026-11-30 12:47:09+00:00,0,98056.63,98056.63,False,2026-11-30
-5983389675,Financial Management Data Analyst,Guidehouse,"Crystal, Arlington County",United States,Accounting & Finance Jobs,118968.05,118968.05,1,Unknown,2026-11-30 08:51:29+00:00,0,118968.05,118968.05,False,2026-11-30
-5983382972,Financial Management Data Analyst,Guidehouse,"Pimmit, Fairfax County",United States,Accounting & Finance Jobs,146058.39,146058.39,1,Unknown,2026-11-30 08:48:13+00:00,0,146058.39,146058.39,False,2026-11-30
-5983245286,Financial Management Data Analyst,Guidehouse,"Rosslyn, Arlington County",United States,Accounting & Finance Jobs,147234.69,147234.69,1,Unknown,2026-11-30 03:44:34+00:00,0,147234.69,147234.69,False,2026-11-30
-5981103691,Healthcare Quality & Data Analyst,Compass Health Network,"Clinton, Henry County",United States,Healthcare & Nursing Jobs,70311.68,70311.68,1,Unknown,2026-11-27 15:40:52+00:00,0,70311.68,70311.68,False,2026-11-30
-5959040787,Principal Data Analyst - Business Cards & Payments - Field Strategy,Capital One,"Capitol, Richmond",United States,Accounting & Finance Jobs,148079.03,148079.03,1,Unknown,2026-11-09 05:19:25+00:00,1,148079.03,148079.03,False,2026-11-30
-5979712921,Data Analyst,Robert Half,"Nashville, Davidson County",United States,IT Jobs,68818.17,68818.17,1,Unknown,2026-11-26 08:31:46+00:00,0,68818.17,68818.17,False,2026-11-30
-5980772399,Data Analyst,ManpowerGroup,"West Milwaukee, Milwaukee County",United States,IT Jobs,192155.36,192155.36,1,Unknown,2026-11-27 08:22:16+00:00,0,192155.36,192155.36,False,2026-11-30
-5979625439,Data Analyst,Insight Global,"Washington, D.C., US",United States,IT Jobs,78613.96,78613.96,1,Unknown,2026-11-26 08:13:12+00:00,0,78613.96,78613.96,False,2026-11-30
-5981806485,Data Analyst,HCA Healthcare,"Strathmoor Manor, Jefferson County",United States,Healthcare & Nursing Jobs,121889.22,121889.22,1,Unknown,2026-11-28 08:19:24+00:00,1,121889.22,121889.22,False,2026-11-30
-5974111449,Data Analyst,Insight Global,"Rochester Hills, Oakland County",United States,IT Jobs,91598.22,91598.22,1,Unknown,2026-11-21 08:20:17+00:00,1,91598.22,91598.22,False,2026-11-30
-5901499239,Data Analyst,Cayuse Holdings,"Charleston, Kanawha County",United States,IT Jobs,106356.97,106356.97,1,Unknown,2026-09-28 06:54:31+00:00,1,106356.97,106356.97,False,2026-11-30
-5901504445,Data Analyst,Cayuse Holdings,"Ny State Campus, Albany County",United States,IT Jobs,115791.99,115791.99,1,Unknown,2026-09-28 06:56:21+00:00,1,115791.99,115791.99,False,2026-11-30
-5901493681,Data Analyst,Cayuse Holdings,"Atlanta, Fulton County",United States,IT Jobs,145143.61,145143.61,1,Unknown,2026-09-28 06:52:37+00:00,1,145143.61,145143.61,False,2026-11-30
-5901496709,Data Analyst,Cayuse Holdings,"Lansing, Ingham County",United States,IT Jobs,108457.26,108457.26,1,Unknown,2026-09-28 06:53:37+00:00,1,108457.26,108457.26,False,2026-11-30
-5901496293,Data Analyst,Cayuse Holdings,"Boise, Ada County",United States,IT Jobs,101834.0,101834.0,1,Unknown,2026-09-28 06:53:29+00:00,1,101834.0,101834.0,False,2026-11-30
-5901497210,Data Analyst,Cayuse Holdings,"Washington, D.C., US",United States,IT Jobs,105115.47,105115.47,1,Unknown,2026-09-28 06:53:49+00:00,1,105115.47,105115.47,False,2026-11-30
-5901503198,Data Analyst,Cayuse Holdings,"Nashville, Davidson County",United States,IT Jobs,106847.19,106847.19,1,Unknown,2026-09-28 06:55:47+00:00,1,106847.19,106847.19,False,2026-11-30
-5901492944,Data Analyst,Cayuse Holdings,"Frankfort, Franklin County",United States,IT Jobs,111836.59,111836.59,1,Unknown,2026-09-28 06:52:22+00:00,1,111836.59,111836.59,False,2026-11-30
-5901495079,Data Analyst,Cayuse Holdings,"Cedar, Cole County",United States,IT Jobs,109854.66,109854.66,1,Unknown,2026-09-28 06:53:05+00:00,1,109854.66,109854.66,False,2026-11-30
-5901498335,Data Analyst,Cayuse Holdings,"Salem, Marion County",United States,IT Jobs,98639.45,98639.45,1,Unknown,2026-09-28 06:54:17+00:00,1,98639.45,98639.45,False,2026-11-30
-5923258841,Data Analyst,ICF,"Charlotte, Mecklenburg County",United States,IT Jobs,89859.62,89859.62,1,Unknown,2026-10-11 07:29:22+00:00,0,89859.62,89859.62,False,2026-11-30
-5972866016,Data Analyst,Public Storage,"Magnolia Park, Los Angeles County",United States,IT Jobs,123484.07,123484.07,1,Unknown,2026-11-20 07:56:38+00:00,0,123484.07,123484.07,False,2026-11-30
-5959055800,"Manager, Data Analyst - Human Resources",Capital One,"Capitol, Richmond",United States,Accounting & Finance Jobs,120975.62,120975.62,1,Unknown,2026-11-09 05:26:33+00:00,1,120975.62,120975.62,False,2026-11-30
-5940795484,Data Analyst Lead - Full Time,Experity,"Illinois, US",United States,IT Jobs,69744.88,69744.88,1,full_time,2026-10-24 15:02:26+00:00,0,69744.88,69744.88,False,2026-11-30
-5963188984,Configuration Data Analyst / Principal Configuration Data Analyst,Northrop Grumman,"South Base, Houston County",United States,IT Jobs,132764.9,132764.9,1,Unknown,2026-11-12 08:36:12+00:00,0,132764.9,132764.9,False,2026-11-30
-5934565630,Data Analyst Manager - Model Risk Office,Capital One,"Capitol, Richmond",United States,Accounting & Finance Jobs,137073.53,137073.53,1,Unknown,2026-10-19 16:45:34+00:00,1,137073.53,137073.53,False,2026-11-30
-5958173263,Quantitative Data Analyst,"TAD PGS, Inc.","Washington, D.C., US",United States,IT Jobs,125584.62,125584.62,1,Unknown,2026-11-08 08:34:15+00:00,0,125584.62,125584.62,False,2026-11-30
-5972900221,ISSO Data Analyst,Koniag Government Services,"Paradise, Clark County",United States,IT Jobs,104578.02,104578.02,1,Unknown,2026-11-20 08:12:22+00:00,0,104578.02,104578.02,False,2026-11-30
-5922009439,Sr. Data Analyst,CBRE,"Charleston, Kanawha County",United States,IT Jobs,230797.64,230797.64,1,Unknown,2026-10-10 07:03:53+00:00,0,230797.64,230797.64,False,2026-11-30
-5922011810,Sr. Data Analyst,CBRE,"Bonnie, Utah County",United States,IT Jobs,230391.23,230391.23,1,Unknown,2026-10-10 07:04:26+00:00,0,230391.23,230391.23,False,2026-11-30
-5922016521,Sr. Data Analyst,CBRE,"Carson Mall, Carson City",United States,IT Jobs,235732.48,235732.48,1,Unknown,2026-10-10 07:05:41+00:00,0,235732.48,235732.48,False,2026-11-30
-5922009001,Sr. Data Analyst,CBRE,"Jackson, Hinds County",United States,IT Jobs,205189.94,205189.94,1,Unknown,2026-10-10 07:03:42+00:00,0,205189.94,205189.94,False,2026-11-30
-5963134396,People Data Analyst,Eliassen Group,"Frankfort, Franklin County",United States,IT Jobs,86792.2,86792.2,1,Unknown,2026-11-12 08:11:49+00:00,0,86792.2,86792.2,False,2026-11-30
-5963107796,People Data Analyst,Eliassen Group,"Charleston, Kanawha County",United States,IT Jobs,82539.76,82539.76,1,Unknown,2026-11-12 08:08:35+00:00,0,82539.76,82539.76,False,2026-11-30
-5963158496,People Data Analyst,Eliassen Group,"Lansing, Ingham County",United States,IT Jobs,84169.72,84169.72,1,Unknown,2026-11-12 08:19:00+00:00,0,84169.72,84169.72,False,2026-11-30
-5963128583,People Data Analyst,Eliassen Group,"Edgewood, Richland County",United States,IT Jobs,79661.41,79661.41,1,Unknown,2026-11-12 08:11:16+00:00,0,79661.41,79661.41,False,2026-11-30
-5963134377,People Data Analyst,Eliassen Group,"Oklahoma City, Oklahoma County",United States,IT Jobs,78807.77,78807.77,1,Unknown,2026-11-12 08:11:49+00:00,0,78807.77,78807.77,False,2026-11-30
-5963119669,People Data Analyst,Eliassen Group,"Talcott Village, Hartford County",United States,IT Jobs,86538.3,86538.3,1,Unknown,2026-11-12 08:10:28+00:00,0,86538.3,86538.3,False,2026-11-30
-5963102332,People Data Analyst,Eliassen Group,"Washington, D.C., US",United States,IT Jobs,81576.43,81576.43,1,Unknown,2026-11-12 08:07:35+00:00,0,81576.43,81576.43,False,2026-11-30
-5963161352,People Data Analyst,Eliassen Group,"Nashville, Davidson County",United States,IT Jobs,82920.2,82920.2,1,Unknown,2026-11-12 08:19:59+00:00,0,82920.2,82920.2,False,2026-11-30
-5944505297,Data Analyst (SAP),Insight Global,"Nashville, Davidson County",United States,IT Jobs,74146.24,74146.24,1,Unknown,2026-10-28 08:00:16+00:00,1,74146.24,74146.24,False,2026-11-30
-5967754915,"Data Analyst, Marketing",Cengage Group,"Newark, Essex County",United States,"PR, Advertising & Marketing Jobs",113286.17,113286.17,1,Unknown,2026-11-16 08:11:12+00:00,0,113286.17,113286.17,False,2026-11-30
-5967751887,"Data Analyst, Marketing",Cengage Group,"Custom House, Orleans Parish",United States,"PR, Advertising & Marketing Jobs",104271.09,104271.09,1,Unknown,2026-11-16 08:09:55+00:00,0,104271.09,104271.09,False,2026-11-30
-5967759547,"Data Analyst, Marketing",Cengage Group,"Uptown, Marion County",United States,"PR, Advertising & Marketing Jobs",127533.7,127533.7,1,Unknown,2026-11-16 08:12:27+00:00,0,127533.7,127533.7,False,2026-11-30
-5967746843,"Data Analyst, Marketing",Cengage Group,"Boise, Ada County",United States,"PR, Advertising & Marketing Jobs",102596.78,102596.78,1,Unknown,2026-11-16 08:08:18+00:00,0,102596.78,102596.78,False,2026-11-30
-5952154196,Data Analyst / Senior Data Analyst,Rhythm Innovations,"Bhubaneswar, Khordha",India,IT Jobs,,,0,full_time,2026-11-04 05:10:38+00:00,1,,,True,2026-11-30
-4686704238,Data Analyst,Unknown,"Thiruvananthapuram, Kerala",India,IT Jobs,,,0,Unknown,2024-05-10 07:38:46+00:00,0,,,True,2026-11-30
-5973499260,Data Analyst,TerraTern Pvt Ltd,"Bangalore, Karnataka",India,IT Jobs,700000.0,800000.0,0,full_time,2026-11-21 09:39:39+00:00,0,750000.0,7875.000000000001,False,2026-11-30
-5955041425,Data Analyst,Rentomojo,"Bangalore, Karnataka",India,IT Jobs,800000.0,1000000.0,0,full_time,2026-11-06 08:53:55+00:00,1,900000.0,9450.0,False,2026-11-30
-5918133861,Data Analyst,GreedyGame,"Bangalore, Karnataka",India,IT Jobs,1200000.0,1600000.0,0,full_time,2026-10-08 07:35:23+00:00,0,1400000.0,14700.000000000002,False,2026-11-30
-5930601927,Data Analyst,GoTymeX,India,India,IT Jobs,,,0,full_time,2026-10-16 17:44:37+00:00,0,,,True,2026-11-30
-5912922283,Data Analyst,Mrsool,India,India,IT Jobs,,,0,full_time,2026-10-06 02:18:21+00:00,0,,,True,2026-11-30
-5976364644,Data Analyst,Acme Services Private Limited,India,India,IT Jobs,1700000.0,1800000.0,0,Unknown,2026-11-24 00:24:57+00:00,2,1750000.0,18375.0,False,2026-11-30
-5969568911,Data Analyst,Eurofins GSC IT DC,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-11-18 06:48:50+00:00,0,,,True,2026-11-30
-5819873638,Data Analyst/ Senior Data Analyst,Dynata,"Noida, Ghaziabad",India,IT Jobs,,,0,full_time,2026-07-29 20:47:45+00:00,1,,,True,2026-11-30
-1993882092,Data Analyst,SveltetechTechnologies Pvt Ltd,"Delhi, India",India,IT Jobs,0.0,300000.0,0,full_time,2021-02-15 04:27:43+00:00,1,150000.0,1575.0,False,2026-11-30
-5146507084,Data Analyst,Amicus Therapeutics,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2025-04-16 01:41:37+00:00,0,,,True,2026-11-30
-4514376622,Data Analyst,Qrata,"Delhi, India",India,IT Jobs,1000000.0,1200000.0,0,full_time,2024-01-07 15:08:07+00:00,0,1100000.0,11550.0,False,2026-11-30
-5744868780,Data Analyst,Amicus India,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-05-30 02:27:15+00:00,0,,,True,2026-11-30
-5981276180,Data Analyst,Vitrina.AI,"Mumbai, Maharashtra",India,IT Jobs,,,0,Unknown,2026-11-28 09:20:57+00:00,0,,,True,2026-11-30
-4514376189,Data Analyst,Qrata,"Delhi, India",India,IT Jobs,800000.0,1300000.0,0,full_time,2024-01-07 15:07:49+00:00,0,1050000.0,11025.0,False,2026-11-30
-5978651602,Data Analyst,PerkinElmer,India,India,IT Jobs,,,0,full_time,2026-11-25 22:38:05+00:00,0,,,True,2026-11-30
-5963443116,Data Analyst,Acurus Solutions,"Royapettah, Chennai",India,IT Jobs,,,0,Unknown,2026-11-12 22:09:13+00:00,1,,,True,2026-11-30
-4966721625,Data Analyst,Fatakpay,India,India,IT Jobs,800000.0,1500000.0,0,full_time,2024-12-07 13:03:54+00:00,0,1150000.0,12075.0,False,2026-11-30
-1171509680,Data Analyst,Malaysian Global Innovation and Creativity Centre,India,India,IT Jobs,500000.0,1000000.0,0,full_time,2019-06-05 21:12:29+00:00,0,750000.0,7875.000000000001,False,2026-11-30
-5727098377,Data Analyst,Navrang HR Solutions,"Surat, Gujarat",India,IT Jobs,2880000.0,3600000.0,0,full_time,2026-05-13 01:59:29+00:00,4,3240000.0,34020.0,False,2026-11-30
-1712428599,Data Analyst,Namaste Credit,"Bangalore, Karnataka",India,IT Jobs,500000.0,1000000.0,0,full_time,2020-09-19 01:45:32+00:00,0,750000.0,7875.000000000001,False,2026-11-30
-5503836577,Data Analyst,NAVVYASA CONSULTING PRIVATE LIMITED,India,India,IT Jobs,,,0,full_time,2025-11-20 00:58:08+00:00,2,,,True,2026-11-30
-5919356989,Data Analyst,The Simpsons,India,India,IT Jobs,,,0,full_time,2026-10-08 22:04:53+00:00,1,,,True,2026-11-30
-5977109788,Data Analyst,FE fundinfo,"Chennai, Tamil Nadu",India,Accounting & Finance Jobs,,,0,full_time,2026-11-24 18:21:13+00:00,0,,,True,2026-11-30
-5877293479,Data Analyst,Cornerstone OnDemand,"Pune, Maharashtra",India,IT Jobs,,,0,Unknown,2026-09-09 21:36:43+00:00,0,,,True,2026-11-30
-5503284671,Data Analyst,Intelliatx Therapeutics,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2025-11-19 22:19:09+00:00,0,,,True,2026-11-30
-5889560006,Data Analyst,MedTourEasy,India,India,IT Jobs,600000.0,600000.0,0,full_time,2026-09-18 21:52:19+00:00,0,600000.0,6300.0,False,2026-11-30
-4993547435,Data Analyst,RegisterKaro,India,India,IT Jobs,400000.0,1000000.0,0,full_time,2025-01-01 11:53:10+00:00,1,700000.0,7350.000000000001,False,2026-11-30
-2500155500,Data Analyst,Reality Premedia Services Pvt Ltd,"Pune, Maharashtra",India,IT Jobs,0.0,800000.0,0,full_time,2021-09-29 05:01:45+00:00,4,400000.0,4200.0,False,2026-11-30
-5882775660,Data Analyst,Ecolab,India,India,Sales Jobs,,,0,full_time,2026-09-13 21:42:16+00:00,0,,,True,2026-11-30
-5532438214,Data Analyst,Sagility,India,India,IT Jobs,,,0,full_time,2025-12-07 22:44:33+00:00,0,,,True,2026-11-30
-5876718084,Data Analyst,Cornerstone onDemand,"Hyderabad, Telangana",India,IT Jobs,,,0,Unknown,2026-09-09 11:07:12+00:00,0,,,True,2026-11-30
-5876718085,Data Analyst,Cornerstone onDemand,"Pune, Maharashtra",India,IT Jobs,,,0,Unknown,2026-09-09 11:07:12+00:00,0,,,True,2026-11-30
-5923259874,Data Analyst,Indium Software,India,India,IT Jobs,250000.0,800000.0,0,full_time,2026-10-11 16:59:57+00:00,2,525000.0,5512.5,False,2026-11-30
-4855397054,data analyst,Epik Solutions,India,India,IT Jobs,50000.0,700000.0,0,full_time,2024-09-07 11:25:36+00:00,0,375000.0,3937.5000000000005,False,2026-11-30
-2853927974,Data Analyst,Multi Recruit,"Bangalore, Karnataka",India,IT Jobs,1200000.0,1400000.0,0,full_time,2022-01-30 04:34:26+00:00,0,1300000.0,13650.0,False,2026-11-30
-5727143467,Data Analyst,Mantras2Success,"Ahmedabad, Gujarat",India,IT Jobs,500000.0,900000.0,0,full_time,2026-05-13 02:04:45+00:00,2,700000.0,7350.000000000001,False,2026-11-30
-5336689191,Data Analyst,EWU,"Coimbatore, Tamil Nadu",India,IT Jobs,400000.0,700000.0,0,full_time,2025-08-04 05:33:07+00:00,2,550000.0,5775.0,False,2026-11-30
-2433361449,Data Analyst,MSMEx,"Mumbai, Maharashtra",India,IT Jobs,0.0,1200000.0,0,full_time,2021-09-05 02:42:02+00:00,0,600000.0,6300.0,False,2026-11-30
-2449398766,Data Analyst,Syrencloud,"Hyderabad, Telangana",India,IT Jobs,0.0,800000.0,0,full_time,2021-09-11 02:17:17+00:00,1,400000.0,4200.0,False,2026-11-30
-2890608757,Data Analyst,Fragma Data Systems,India,India,IT Jobs,600000.0,800000.0,0,full_time,2022-02-12 04:45:18+00:00,3,700000.0,7350.000000000001,False,2026-11-30
-4686704927,Data Analyst,Unknown,"Vadodara, Gujarat",India,IT Jobs,,,0,Unknown,2024-05-10 07:38:51+00:00,1,,,True,2026-11-30
-5963447811,Data Analyst,Zypp Electric,India,India,IT Jobs,,,0,Unknown,2026-11-12 22:11:24+00:00,2,,,True,2026-11-30
-4715697356,Data analyst,Sadup Softech,"Bangalore, Karnataka",India,IT Jobs,1200000.0,1500000.0,0,full_time,2024-06-01 09:41:50+00:00,5,1350000.0,14175.0,False,2026-11-30
-5800765376,Data Analyst,Jetking Technologies Private Limited,"Noida, Ghaziabad",India,IT Jobs,20000.0,25000.0,0,Unknown,2026-07-15 10:21:31+00:00,4,22500.0,236.25000000000003,False,2026-11-30
-2403881225,Data Analyst,Multi Recruit,"Bangalore, Karnataka",India,IT Jobs,500000.0,1500000.0,0,full_time,2021-08-24 22:37:13+00:00,1,1000000.0,10500.0,False,2026-11-30
-2539490267,Data Analyst,Graphene Services Pte Ltd,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2021-10-13 05:52:44+00:00,0,,,True,2026-11-30
-5681009000,Data Analyst,Wissen Technology,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-03-28 11:28:26+00:00,3,,,True,2026-11-30
-5814494533,Data Analyst,EXL,"Pune, Maharashtra",India,IT Jobs,,,0,full_time,2026-07-25 03:27:49+00:00,3,,,True,2026-11-30
-5896720032,Senior Data Analyst (Remote),GovCIO,"Five Points, Wake County",United States,IT Jobs,88886.52,88886.52,1,Unknown,2026-09-24 07:01:21+00:00,0,88886.52,88886.52,False,2026-11-30
-5896660905,Senior Data Analyst (Remote),GovCIO,"Sacramento, Sacramento County",United States,IT Jobs,84625.52,84625.52,1,Unknown,2026-09-24 06:48:15+00:00,0,84625.52,84625.52,False,2026-11-30
-5896682463,Senior Data Analyst (Remote),GovCIO,"Frankfort, Franklin County",United States,IT Jobs,86181.2,86181.2,1,Unknown,2026-09-24 06:54:01+00:00,0,86181.2,86181.2,False,2026-11-30
-5738258357,(USA) Data Analyst II,Walmart,"Grand Central, Manhattan",United States,IT Jobs,147705.55,147705.55,1,Unknown,2026-05-22 21:30:46+00:00,1,147705.55,147705.55,False,2026-11-30
-5957049063,Entegral Data Analyst Sr.,Enterprise Mobility,"Charleston, Kanawha County",United States,IT Jobs,84011.73,84011.73,1,Unknown,2026-11-07 08:54:50+00:00,0,84011.73,84011.73,False,2026-11-30
-5980797867,"Data Analyst, Project Manager",ThermoFisher Scientific,"Wilmington, New Hanover County",United States,"PR, Advertising & Marketing Jobs",88873.48,88873.48,1,Unknown,2026-11-27 08:34:43+00:00,0,88873.48,88873.48,False,2026-11-30
-5957093727,Entegral Data Analyst Sr.,Enterprise Mobility,"Madison, Dane County",United States,IT Jobs,83135.02,83135.02,1,Unknown,2026-11-07 09:18:25+00:00,0,83135.02,83135.02,False,2026-11-30
-5957105280,Entegral Data Analyst Sr.,Enterprise Mobility,"Uptown, Marion County",United States,IT Jobs,99990.24,99990.24,1,Unknown,2026-11-07 09:21:36+00:00,0,99990.24,99990.24,False,2026-11-30
-5957106166,Entegral Data Analyst Sr.,Enterprise Mobility,"Nashville, Davidson County",United States,IT Jobs,84398.96,84398.96,1,Unknown,2026-11-07 09:21:47+00:00,0,84398.96,84398.96,False,2026-11-30
-5957046580,Entegral Data Analyst Sr.,Enterprise Mobility,"State House, Lancaster County",United States,IT Jobs,100935.77,100935.77,1,Unknown,2026-11-07 08:49:47+00:00,0,100935.77,100935.77,False,2026-11-30
-5980797866,"Data Analyst, Project Manager",ThermoFisher Scientific,"Greenville, Pitt County",United States,"PR, Advertising & Marketing Jobs",86835.42,86835.42,1,Unknown,2026-11-27 08:34:42+00:00,0,86835.42,86835.42,False,2026-11-30
-5957117462,Entegral Data Analyst Sr.,Enterprise Mobility,"Five Points, Wake County",United States,IT Jobs,91113.12,91113.12,1,Unknown,2026-11-07 09:25:06+00:00,0,91113.12,91113.12,False,2026-11-30
-5957045642,Entegral Data Analyst Sr.,Enterprise Mobility,"Boise, Ada County",United States,IT Jobs,80438.95,80438.95,1,Unknown,2026-11-07 08:47:43+00:00,0,80438.95,80438.95,False,2026-11-30
-5957050099,Entegral Data Analyst Sr.,Enterprise Mobility,"Carson Mall, Carson City",United States,IT Jobs,85808.12,85808.12,1,Unknown,2026-11-07 08:56:24+00:00,0,85808.12,85808.12,False,2026-11-30
-5957090416,Entegral Data Analyst Sr.,Enterprise Mobility,"Chisolm, Montgomery County",United States,IT Jobs,72538.14,72538.14,1,Unknown,2026-11-07 09:17:28+00:00,0,72538.14,72538.14,False,2026-11-30
-5957107260,Entegral Data Analyst Sr.,Enterprise Mobility,"Tumwater, Thurston County",United States,IT Jobs,82754.94,82754.94,1,Unknown,2026-11-07 09:21:57+00:00,0,82754.94,82754.94,False,2026-11-30
-5949203780,Market Risk Data Analyst,U.S. Bank,"Charlotte, Mecklenburg County",United States,Accounting & Finance Jobs,81206.72,81206.72,1,Unknown,2026-11-01 07:12:13+00:00,0,81206.72,81206.72,False,2026-11-30
-5941371787,Financial Management Data Analyst,Guidehouse,"Suitland, Prince George's County",United States,Accounting & Finance Jobs,125210.42,125210.42,1,Unknown,2026-10-25 07:20:33+00:00,0,125210.42,125210.42,False,2026-11-30
-5975098624,Sr Advanced Data Analyst,Solstice Advanced Materials,"Liberty Park, Spokane County",United States,Engineering Jobs,121305.34,121305.34,1,Unknown,2026-11-22 08:28:17+00:00,0,121305.34,121305.34,False,2026-11-30
-5970318164,Data Analyst- Insurance Claims,GE Aerospace,"Madisonville, Hopkins County",United States,IT Jobs,81885.8,81885.8,1,Unknown,2026-11-18 08:13:02+00:00,0,81885.8,81885.8,False,2026-11-30
-5958139618,"Associate Data Analyst, Marketing",Cengage Group,"Charleston, Kanawha County",United States,"PR, Advertising & Marketing Jobs",73419.88,73419.88,1,Unknown,2026-11-08 08:24:39+00:00,0,73419.88,73419.88,False,2026-11-30
-5945637794,Data Analyst (Network Security),Noblis,"Charleston, Kanawha County",United States,IT Jobs,118543.45,118543.45,1,Unknown,2026-10-29 08:26:20+00:00,0,118543.45,118543.45,False,2026-11-30
-5958139414,"Associate Data Analyst, Marketing",Cengage Group,"Boise, Ada County",United States,"PR, Advertising & Marketing Jobs",70297.53,70297.53,1,Unknown,2026-11-08 08:24:38+00:00,0,70297.53,70297.53,False,2026-11-30
-5945584601,Data Analyst (Network Security),Noblis,"Boise, Ada County",United States,IT Jobs,113502.24,113502.24,1,Unknown,2026-10-29 08:20:11+00:00,0,113502.24,113502.24,False,2026-11-30
-5945595318,Data Analyst (Network Security),Noblis,"Carson Mall, Carson City",United States,IT Jobs,121078.34,121078.34,1,Unknown,2026-10-29 08:21:36+00:00,0,121078.34,121078.34,False,2026-11-30
-5945643311,Data Analyst (Network Security),Noblis,"Bonnie, Utah County",United States,IT Jobs,118334.95,118334.95,1,Unknown,2026-10-29 08:26:54+00:00,0,118334.95,118334.95,False,2026-11-30
-5970322256,Data Analyst- Insurance Claims,GE Aerospace,"Redstone Arsenal, Madison County",United States,IT Jobs,91244.33,91244.33,1,Unknown,2026-11-18 08:14:23+00:00,0,91244.33,91244.33,False,2026-11-30
-5945695173,Data Analyst (Network Security),Noblis,"Five Points, Wake County",United States,IT Jobs,128563.88,128563.88,1,Unknown,2026-10-29 08:36:00+00:00,0,128563.88,128563.88,False,2026-11-30
-5958146838,"Associate Data Analyst, Marketing",Cengage Group,"Oklahoma City, Oklahoma County",United States,"PR, Advertising & Marketing Jobs",70100.17,70100.17,1,Unknown,2026-11-08 08:26:06+00:00,0,70100.17,70100.17,False,2026-11-30
-5970322863,Data Analyst- Insurance Claims,GE Aerospace,"Conestee, Greenville County",United States,IT Jobs,80900.54,80900.54,1,Unknown,2026-11-18 08:14:31+00:00,0,80900.54,80900.54,False,2026-11-30
-5970316434,Data Analyst- Insurance Claims,GE Aerospace,"Oklahoma City, Oklahoma County",United States,IT Jobs,78919.09,78919.09,1,Unknown,2026-11-18 08:12:40+00:00,0,78919.09,78919.09,False,2026-11-30
-5970316436,Data Analyst- Insurance Claims,GE Aerospace,"Shawnee, Pottawatomie County",United States,IT Jobs,79149.5,79149.5,1,Unknown,2026-11-18 08:12:40+00:00,0,79149.5,79149.5,False,2026-11-30
-5920530361,Data Analyst Supply Chain,Honeywell Technologies,"Charlotte, Mecklenburg County",United States,Engineering Jobs,91585.46,91585.46,1,Unknown,2026-10-09 07:30:58+00:00,0,91585.46,91585.46,False,2026-11-30
-5945652935,Data Analyst (Network Security),Noblis,"Saint Paul, Ramsey County",United States,IT Jobs,112704.48,112704.48,1,Unknown,2026-10-29 08:28:48+00:00,0,112704.48,112704.48,False,2026-11-30
-5970315013,Data Analyst- Insurance Claims,GE Aerospace,"South Norwalk, Fairfield County",United States,IT Jobs,87075.66,87075.66,1,Unknown,2026-11-18 08:12:24+00:00,0,87075.66,87075.66,False,2026-11-30
-5958147555,"Associate Data Analyst, Marketing",Cengage Group,"Phoenix, Maricopa County",United States,"PR, Advertising & Marketing Jobs",67764.16,67764.16,1,Unknown,2026-11-08 08:26:16+00:00,0,67764.16,67764.16,False,2026-11-30
-5958138408,"Associate Data Analyst, Marketing",Cengage Group,"Washington, D.C., US",United States,"PR, Advertising & Marketing Jobs",72562.84,72562.84,1,Unknown,2026-11-08 08:24:29+00:00,0,72562.84,72562.84,False,2026-11-30
-5970322184,Data Analyst- Insurance Claims,GE Aerospace,"Trenton, Mercer County",United States,IT Jobs,84520.83,84520.83,1,Unknown,2026-11-18 08:14:20+00:00,0,84520.83,84520.83,False,2026-11-30
-5958148137,"Associate Data Analyst, Marketing",Cengage Group,"Newark, Essex County",United States,"PR, Advertising & Marketing Jobs",77621.79,77621.79,1,Unknown,2026-11-08 08:26:27+00:00,0,77621.79,77621.79,False,2026-11-30
-5970333590,Data Analyst- Insurance Claims,GE Aerospace,"Kansas City, Jackson County",United States,IT Jobs,120043.45,120043.45,1,Unknown,2026-11-18 08:18:21+00:00,0,120043.45,120043.45,False,2026-11-30
-5944478972,Operations Data Analyst Intern,"Valmont Industries, Inc.","Valley, Douglas County",United States,Engineering Jobs,45349.68,45349.68,1,Unknown,2026-10-28 07:44:26+00:00,0,45349.68,45349.68,False,2026-11-30
-5970333589,Data Analyst- Insurance Claims,GE Aerospace,"Wellston, Saint Louis County",United States,IT Jobs,82804.51,82804.51,1,Unknown,2026-11-18 08:18:21+00:00,0,82804.51,82804.51,False,2026-11-30
-5958175517,"Associate Data Analyst, Marketing",Cengage Group,"Uptown, Marion County",United States,"PR, Advertising & Marketing Jobs",87383.96,87383.96,1,Unknown,2026-11-08 08:35:16+00:00,0,87383.96,87383.96,False,2026-11-30
-5958141609,"Associate Data Analyst, Marketing",Cengage Group,"Talcott Village, Hartford County",United States,"PR, Advertising & Marketing Jobs",76976.54,76976.54,1,Unknown,2026-11-08 08:24:53+00:00,0,76976.54,76976.54,False,2026-11-30
-5945662861,Data Analyst (Network Security),Noblis,"Frankfort, Franklin County",United States,IT Jobs,124650.93,124650.93,1,Unknown,2026-10-29 08:29:54+00:00,0,124650.93,124650.93,False,2026-11-30
-5970300935,Data Analyst- Insurance Claims,GE Aerospace,"Boise, Ada County",United States,IT Jobs,79141.27,79141.27,1,Unknown,2026-11-18 08:09:56+00:00,0,79141.27,79141.27,False,2026-11-30
-5958142382,"Associate Data Analyst, Marketing",Cengage Group,"Paradise, Clark County",United States,"PR, Advertising & Marketing Jobs",87909.05,87909.05,1,Unknown,2026-11-08 08:25:02+00:00,0,87909.05,87909.05,False,2026-11-30
-5971688028,Legal Operations - Data Analyst,Lowe's,"Doolie, Iredell County",United States,Legal Jobs,91227.02,91227.02,1,Unknown,2026-11-19 08:24:17+00:00,0,91227.02,91227.02,False,2026-11-30
-5970301396,Data Analyst- Insurance Claims,GE Aerospace,"Charleston, Kanawha County",United States,IT Jobs,82656.42,82656.42,1,Unknown,2026-11-18 08:10:07+00:00,0,82656.42,82656.42,False,2026-11-30
-5970302415,Data Analyst- Insurance Claims,GE Aerospace,"La Cienga, Santa Fe County",United States,IT Jobs,110247.72,110247.72,1,Unknown,2026-11-18 08:10:31+00:00,0,110247.72,110247.72,False,2026-11-30
-2830210287,Data Analyst,Amagi Media Labs,"Bangalore, Karnataka",India,IT Jobs,1000000.0,1400000.0,0,full_time,2022-01-21 04:29:34+00:00,2,1200000.0,12600.0,False,2026-11-30
-5902914866,Data Analyst,HP,India,India,IT Jobs,,,0,full_time,2026-09-29 21:20:38+00:00,1,,,True,2026-11-30
-5916869103,Data Analyst,Hudson Data,India,India,IT Jobs,900000.0,1200000.0,0,full_time,2026-10-07 16:37:37+00:00,0,1050000.0,11025.0,False,2026-11-30
-5982722489,Data Analyst,GE Vernova,"Chennai, Tamil Nadu",India,IT Jobs,,,0,full_time,2026-11-29 22:20:09+00:00,1,,,True,2026-11-30
-5964774530,Data Analyst,Fam,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-11-13 22:20:16+00:00,0,,,True,2026-11-30
-5982438516,Data Analyst,GE Vernova,"Chennai, Tamil Nadu",India,IT Jobs,,,0,Unknown,2026-11-29 12:43:25+00:00,1,,,True,2026-11-30
-5856447388,Data Analyst,Kyndryl,"Bangalore, Karnataka",India,Accounting & Finance Jobs,,,0,Unknown,2026-08-26 11:20:09+00:00,1,,,True,2026-11-30
-5882729136,Data Analyst,Target,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-09-13 21:13:17+00:00,0,,,True,2026-11-30
-1186076365,Data Analyst,The Smart Cube,"Noida, Ghaziabad",India,IT Jobs,200000.0,500000.0,0,full_time,2019-06-20 23:29:15+00:00,0,350000.0,3675.0000000000005,False,2026-11-30
-5732584180,Data Analyst,Acura Solution,India,India,IT Jobs,,,0,full_time,2026-05-18 02:08:37+00:00,1,,,True,2026-11-30
-2953661450,Data Analyst,Falcon Autotech,"Noida, Ghaziabad",India,IT Jobs,400000.0,700000.0,0,full_time,2022-03-08 05:06:27+00:00,4,550000.0,5775.0,False,2026-11-30
-2177266370,Data Analyst,Marktine,"Bangalore, Karnataka",India,IT Jobs,0.0,1500000.0,0,full_time,2021-05-11 13:01:41+00:00,4,750000.0,7875.000000000001,False,2026-11-30
-5607196899,Data Analyst,QAgile Services,India,India,IT Jobs,300000.0,500000.0,0,full_time,2026-01-31 11:30:48+00:00,4,400000.0,4200.0,False,2026-11-30
-5520630121,Data Analyst,Jobdost,"Mangalore, Dakshin Kannada",India,IT Jobs,800000.0,1000000.0,0,full_time,2025-12-01 04:52:26+00:00,1,900000.0,9450.0,False,2026-11-30
-4801598617,Data Analyst,Intercept Pharmaceuticals,"Bangalore, Karnataka",India,Scientific & QA Jobs,,,0,full_time,2024-07-31 03:18:00+00:00,0,,,True,2026-11-30
-3679469504,Data Analyst,Indium Software,"Bangalore, Karnataka",India,IT Jobs,100000.0,1500000.0,0,full_time,2022-11-11 06:35:47+00:00,5,800000.0,8400.0,False,2026-11-30
-4344577959,Data Analyst,Jobdost,"Delhi, India",India,"Energy, Oil & Gas Jobs",100000.0,600000.0,0,full_time,2023-10-02 13:22:26+00:00,0,350000.0,3675.0000000000005,False,2026-11-30
-4547502405,Data analyst,Cadila Zydus healthcare pvt ltd,India,India,IT Jobs,700000.0,1000000.0,0,full_time,2024-01-28 15:26:17+00:00,1,850000.0,8925.0,False,2026-11-30
-2398472037,Data Analyst,Azent Overseas,"Mumbai, Maharashtra",India,Accounting & Finance Jobs,0.0,700000.0,0,full_time,2021-08-21 21:23:03+00:00,1,350000.0,3675.0000000000005,False,2026-11-30
-2346068207,Data Analyst,Impact Guru,"Mumbai, Maharashtra",India,IT Jobs,300000.0,900000.0,0,full_time,2021-07-28 21:11:50+00:00,0,600000.0,6300.0,False,2026-11-30
-3025811339,Data Analyst,Srijan Technologies,India,India,IT Jobs,0.0,1200000.0,0,full_time,2022-04-05 05:16:09+00:00,1,600000.0,6300.0,False,2026-11-30
-2631733820,Data Analyst,MedCords,"Kota, Rajasthan",India,IT Jobs,0.0,250000.0,0,full_time,2021-11-11 04:22:56+00:00,2,125000.0,1312.5,False,2026-11-30
-1171507526,Data Analyst,Ingrainhub,"Bangalore, Karnataka",India,IT Jobs,300000.0,1200000.0,0,full_time,2019-06-05 21:12:09+00:00,4,750000.0,7875.000000000001,False,2026-11-30
-1155089882,Data Analyst,TechNex Technologies Private Limited,"Pune, Maharashtra",India,Admin Jobs,,,0,full_time,2019-05-17 21:02:48+00:00,0,,,True,2026-11-30
-1186010488,Data Analyst,Dotball Interactive Private Limited,"Bangalore, Karnataka",India,IT Jobs,300000.0,600000.0,0,full_time,2019-06-20 21:36:33+00:00,2,450000.0,4725.0,False,2026-11-30
-2577819167,Data Analyst,zyoin,"Bangalore, Karnataka",India,IT Jobs,500000.0,2100000.0,0,full_time,2021-10-26 04:51:56+00:00,1,1300000.0,13650.0,False,2026-11-30
-2653476396,Data Analyst,CIEL HR Services,"Bangalore, Karnataka",India,IT Jobs,0.0,1500000.0,0,full_time,2021-11-18 04:24:02+00:00,1,750000.0,7875.000000000001,False,2026-11-30
-3801594068,Data Analyst,Talent500 by ANSR,"Bangalore, Karnataka",India,IT Jobs,1000000.0,3000000.0,0,full_time,2022-12-26 06:16:30+00:00,0,2000000.0,21000.0,False,2026-11-30
-3189580389,Data Analyst,Beauto Systems Private Limited,India,India,IT Jobs,100000.0,500000.0,0,full_time,2022-06-02 06:13:33+00:00,5,300000.0,3150.0,False,2026-11-30
-2821621318,Data Analyst,Humanitus Learning Science and Consultancy Pvt Limited,India,India,IT Jobs,500000.0,700000.0,0,full_time,2022-01-18 04:28:04+00:00,0,600000.0,6300.0,False,2026-11-30
-1171509599,Data Analyst,Rocket Kommerce,"Bangalore, Karnataka",India,IT Jobs,500000.0,800000.0,0,full_time,2019-06-05 21:12:28+00:00,0,650000.0,6825.0,False,2026-11-30
-5604419908,Data Analyst,Talent Pro,"Mumbai, Maharashtra",India,IT Jobs,800000.0,1200000.0,0,full_time,2026-01-29 11:29:14+00:00,2,1000000.0,10500.0,False,2026-11-30
-4874338703,Data Analyst,Pluginlive,"Mumbai, Maharashtra",India,Accounting & Finance Jobs,1000000.0,2000000.0,0,full_time,2024-09-24 11:44:30+00:00,0,1500000.0,15750.000000000002,False,2026-11-30
-4411060128,Data Analyst,Stanza Living,India,India,IT Jobs,600000.0,900000.0,0,full_time,2023-11-03 14:48:03+00:00,0,750000.0,7875.000000000001,False,2026-11-30
-5211779275,Data Analyst,Wissen Technology,"Mumbai, Maharashtra",India,IT Jobs,,,0,full_time,2025-05-23 06:51:59+00:00,4,,,True,2026-11-30
-5531896486,Data Analyst,Peak Hire Solutions,"Bangalore, Karnataka",India,IT Jobs,800000.0,1100000.0,0,full_time,2025-12-07 05:40:05+00:00,2,950000.0,9975.0,False,2026-11-30
-5314053973,Data Analyst,Fisdom,"Bangalore, Karnataka",India,IT Jobs,100000.0,100000.0,0,full_time,2025-07-21 05:27:56+00:00,0,100000.0,1050.0,False,2026-11-30
-5294954886,Data Analyst,Multi Recruit,"Bangalore, Karnataka",India,IT Jobs,650000.0,850000.0,0,full_time,2025-07-10 05:24:09+00:00,2,750000.0,7875.000000000001,False,2026-11-30
-4282822424,Data Analyst,Recro,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2023-08-29 13:12:02+00:00,2,,,True,2026-11-30
-5822435697,Data Analyst,EXL,India,India,IT Jobs,,,0,full_time,2026-07-31 20:54:40+00:00,1,,,True,2026-11-30
-5778444152,Data Analyst,Tribute Technology,"Hussainialam, Hyderabad",India,IT Jobs,,,0,full_time,2026-06-27 07:29:56+00:00,0,,,True,2026-11-30
-5903797679,Data Analyst,Tap Invest,"Bangalore, Karnataka",India,IT Jobs,300000.0,500000.0,0,full_time,2026-09-30 16:21:55+00:00,0,400000.0,4200.0,False,2026-11-30
-5916925170,Data Analyst,Ayoconnect Technology,India,India,IT Jobs,400000.0,1000000.0,0,full_time,2026-10-07 16:52:50+00:00,0,700000.0,7350.000000000001,False,2026-11-30
-5916892605,Data Analyst,Grubbrr systems Pvt Ltd,"Ahmedabad, Gujarat",India,IT Jobs,300000.0,900000.0,0,full_time,2026-10-07 16:42:14+00:00,0,600000.0,6300.0,False,2026-11-30
-5918845492,Data Analyst,Vector Labs Tech,India,India,IT Jobs,1200000.0,2100000.0,0,full_time,2026-10-08 16:41:13+00:00,1,1650000.0,17325.0,False,2026-11-30
-5923278192,Data Analyst,PayU,"Gurgaon, Haryana",India,IT Jobs,700000.0,1500000.0,0,full_time,2026-10-11 17:40:42+00:00,0,1100000.0,11550.0,False,2026-11-30
-5925676148,Data Analyst,Millions Advisory,"Pune, Maharashtra",India,IT Jobs,500000.0,1700000.0,0,full_time,2026-10-13 16:59:38+00:00,4,1100000.0,11550.0,False,2026-11-30
-5925676275,Data Analyst,Yulu Bikes,"Bangalore, Karnataka",India,IT Jobs,700000.0,1200000.0,0,full_time,2026-10-13 16:59:51+00:00,2,950000.0,9975.0,False,2026-11-30
-5780531648,Data Analyst,Tribute Technology,"Hyderabad, Telangana",India,IT Jobs,,,0,full_time,2026-06-29 02:40:35+00:00,0,,,True,2026-11-30
-5939456761,Data Analyst,Guidehouse,India,India,IT Jobs,,,0,full_time,2026-10-23 21:29:59+00:00,0,,,True,2026-11-30
-5961897574,Data Analyst,Akido,"Chennai, Tamil Nadu",India,IT Jobs,,,0,Unknown,2026-11-11 22:28:16+00:00,3,,,True,2026-11-30
-5602825903,Data Analyst,Hunarstreet Technologies Pvt Ltd,"Vadodara, Gujarat",India,IT Jobs,600000.0,800000.0,0,full_time,2026-01-28 11:24:00+00:00,0,700000.0,7350.000000000001,False,2026-11-30
-5549594782,Data Analyst,Highfly Sourcing,India,India,IT Jobs,1500000.0,2500000.0,0,full_time,2025-12-20 11:07:17+00:00,0,2000000.0,21000.0,False,2026-11-30
-5706462425,Data Analyst,Cytiva Life Science,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-04-22 01:59:28+00:00,0,,,True,2026-11-30
-4344578568,Data Analyst,Jobdost,"Bangalore, Karnataka",India,IT Jobs,0.0,500000.0,0,full_time,2023-10-02 13:22:30+00:00,0,250000.0,2625.0,False,2026-11-30
-5852342307,Data Analyst,Straatix Partners,"Bangalore, Karnataka",India,IT Jobs,2500000.0,3500000.0,0,full_time,2026-08-22 16:04:47+00:00,0,3000000.0,31500.000000000004,False,2026-11-30
-5592093935,Data Analyst,Hunarstreet Technologies Pvt Ltd,"Gujarat, India",India,IT Jobs,60000.0,700000.0,0,full_time,2026-01-20 11:16:34+00:00,0,380000.0,3990.0000000000005,False,2026-11-30
-5899555543,Data Analyst,Uniabroad,India,India,IT Jobs,500000.0,2500000.0,0,full_time,2026-09-26 16:20:45+00:00,0,1500000.0,15750.000000000002,False,2026-11-30
-3337906172,Data Analyst,Mr n Mrs Pet,"Jaipur, Rajasthan",India,IT Jobs,100000.0,300000.0,0,full_time,2022-07-22 06:48:32+00:00,0,200000.0,2100.0,False,2026-11-30
-5904030865,Data Analyst,Trellance,India,India,IT Jobs,,,0,full_time,2026-09-30 21:06:30+00:00,0,,,True,2026-11-30
-5970546914,Data Analyst,Redwood Software,"Hyderabad, Telangana",India,IT Jobs,,,0,Unknown,2026-11-18 22:23:34+00:00,0,,,True,2026-11-30
-5972370915,Data Analyst,Gururo,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-11-20 09:33:51+00:00,0,,,True,2026-11-30
-5973095658,Data Analyst,Gururo,India,India,IT Jobs,,,0,full_time,2026-11-20 22:22:46+00:00,0,,,True,2026-11-30
-5762286343,Data Analyst,Wissen Technology,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-06-13 13:33:59+00:00,4,,,True,2026-11-30
-1762829126,Data Analyst,Awign,"Bangalore, Karnataka",India,IT Jobs,400000.0,700000.0,0,full_time,2020-10-15 02:16:09+00:00,0,550000.0,5775.0,False,2026-11-30
-5889572874,Data Analyst,Joinfleek,"Bangalore, Karnataka",India,IT Jobs,600000.0,600000.0,0,full_time,2026-09-18 21:57:43+00:00,0,600000.0,6300.0,False,2026-11-30
-4514376058,Data Analyst,Qrata,"Mumbai, Maharashtra",India,IT Jobs,500000.0,1000000.0,0,full_time,2024-01-07 15:07:43+00:00,0,750000.0,7875.000000000001,False,2026-11-30
-2572832371,Data Analyst,BitClass,"Bangalore, Karnataka",India,IT Jobs,0.0,1600000.0,0,full_time,2021-10-24 04:00:25+00:00,1,800000.0,8400.0,False,2026-11-30
-5923249180,Data Analyst,Appitsimple infotek Pvt. Ltd.,India,India,IT Jobs,100000.0,300000.0,0,full_time,2026-10-11 16:52:14+00:00,0,200000.0,2100.0,False,2026-11-30
-2635526340,Data Analyst,Amazon,"Bangalore, Karnataka",India,IT Jobs,0.0,800000.0,0,full_time,2021-11-12 04:18:09+00:00,0,400000.0,4200.0,False,2026-11-30
-5211779279,Data Analyst,Wissen Technology,"Mumbai, Maharashtra",India,IT Jobs,,,0,full_time,2025-05-23 06:51:59+00:00,0,,,True,2026-11-30
-5574398026,Data Analyst,Topcoder,"Noida, Ghaziabad",India,IT Jobs,,,0,Unknown,2026-01-09 00:41:11+00:00,1,,,True,2026-11-30
-2853928118,Data Analyst,Extramarks,"Noida, Ghaziabad",India,IT Jobs,0.0,1000000.0,0,full_time,2022-01-30 04:34:28+00:00,3,500000.0,5250.0,False,2026-11-30
-5600377478,Data Analyst,Arcana Analytics,India,India,IT Jobs,,,0,Unknown,2026-01-26 00:36:10+00:00,0,,,True,2026-11-30
-5727163751,Data Analyst,MM Staffing & Career Consultants,"Mumbai, Maharashtra",India,IT Jobs,100000.0,600000.0,0,full_time,2026-05-13 02:06:29+00:00,5,350000.0,3675.0000000000005,False,2026-11-30
-5938160276,Data Analyst,Konrad,"Gurgaon, Haryana",India,Consultancy Jobs,75000.0,100000.0,0,full_time,2026-10-22 21:35:13+00:00,0,87500.0,918.7500000000001,False,2026-11-30
-5879561813,Data Analyst,Nineleaps,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-09-11 16:16:13+00:00,0,,,True,2026-11-30
-5916888095,Data Analyst,ICAD school of Learning,"Nagpur, Maharashtra",India,IT Jobs,500000.0,800000.0,0,full_time,2026-10-07 16:41:42+00:00,0,650000.0,6825.0,False,2026-11-30
-5522126592,Data Analyst,Technogen,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2025-12-01 22:55:55+00:00,1,,,True,2026-11-30
-5917371544,Data Analyst,Comscore,India,India,IT Jobs,,,0,full_time,2026-10-07 22:03:07+00:00,0,,,True,2026-11-30
-5918525693,Data Analyst,Comscore,"Pune, Maharashtra",India,IT Jobs,,,0,Unknown,2026-10-08 11:17:44+00:00,0,,,True,2026-11-30
-5925682379,Data Analyst,Clinton Health Access Initiative,"Bhopal, Madhya Pradesh",India,Admin Jobs,300000.0,400000.0,0,full_time,2026-10-13 17:03:32+00:00,0,350000.0,3675.0000000000005,False,2026-11-30
-5728267279,Data Analyst,Mantras2Success,"Ahmedabad, Gujarat",India,IT Jobs,500000.0,700000.0,0,full_time,2026-05-14 02:05:21+00:00,1,600000.0,6300.0,False,2026-11-30
-5980911291,Data Analyst,Diversey,"Hyderabad, Telangana",India,IT Jobs,,,0,full_time,2026-11-27 22:25:14+00:00,0,,,True,2026-11-30
-4158049546,Data Analyst,DAZN,"Hyderabad, Telangana",India,IT Jobs,,,0,full_time,2023-06-18 16:46:34+00:00,0,,,True,2026-11-30
-5980342240,Data Analyst,Axis My India Limited,"Nagardas Road, Mumbai",India,IT Jobs,,,0,full_time,2026-11-27 10:25:23+00:00,0,,,True,2026-11-30
-4801558701,Data Analyst,Immunogen Pharmaceutical,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2024-07-31 03:15:22+00:00,0,,,True,2026-11-30
-5935580888,Data Analyst,GE Vernova,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-10-20 22:06:33+00:00,1,,,True,2026-11-30
-5954469707,Data Analyst,U.S. Bank,"Chennai, Tamil Nadu",India,IT Jobs,,,0,full_time,2026-11-05 21:43:19+00:00,1,,,True,2026-11-30
-5955414335,Data Analyst,U.S. Bank,"Chennai, Tamil Nadu",India,IT Jobs,,,0,Unknown,2026-11-06 13:46:48+00:00,1,,,True,2026-11-30
-5977346176,Data Analyst,Chevron,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-11-24 22:42:46+00:00,0,,,True,2026-11-30
-5891404249,Data Analyst,GE Vernova,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-09-20 11:11:31+00:00,1,,,True,2026-11-30
-5982300433,Data Analyst,IBM,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-11-29 09:41:51+00:00,0,,,True,2026-11-30
-5982300432,Data Analyst,IBM,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-11-29 09:41:51+00:00,0,,,True,2026-11-30
-2830210357,Data Analyst,Amagi Media Labs,"Bangalore, Karnataka",India,IT Jobs,1000000.0,2000000.0,0,full_time,2022-01-21 04:29:35+00:00,0,1500000.0,15750.000000000002,False,2026-11-30
-5978010552,Data Analyst,Chevron Corporation,"Bangalore, Karnataka",India,"Energy, Oil & Gas Jobs",,,0,Unknown,2026-11-25 12:37:20+00:00,0,,,True,2026-11-30
-5963066900,Data Analyst,CertifyOS,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-11-12 18:12:38+00:00,0,,,True,2026-11-30
-5982438950,Data Analyst,IBM,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-11-29 12:43:51+00:00,0,,,True,2026-11-30
-5982438934,Data Analyst,IBM,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-11-29 12:43:51+00:00,0,,,True,2026-11-30
-5967007624,Data Analyst,TVH,India,India,IT Jobs,,,0,full_time,2026-11-15 22:19:15+00:00,0,,,True,2026-11-30
-5978579425,Data Analyst,iHeartMedia,UK,United Kingdom,"PR, Advertising & Marketing Jobs",49920.0,62400.0,0,full_time,2026-11-25 15:06:26+00:00,2,56160.0,76433.76,False,2026-11-30
-5937066697,Data Analyst,Morson Edge,"Reading, Berkshire",United Kingdom,IT Jobs,0.0,162240.0,0,Unknown,2026-10-21 23:55:12+00:00,0,81120.0,110404.31999999999,False,2026-11-30
-5970392973,Data Analyst,Arcas Technology Ltd,"London, UK",United Kingdom,IT Jobs,45000.0,50000.0,0,full_time,2026-11-18 14:23:08+00:00,0,47500.0,64647.5,False,2026-11-30
-5968155398,Data Analyst,Rullion Managed Services,"Somerset, South West England",United Kingdom,IT Jobs,55993.93,55993.93,1,Unknown,2026-11-16 19:56:59+00:00,0,55993.93,76207.73873,False,2026-11-30
-5889014288,Data Analyst,DeepReel,"London, UK",United Kingdom,IT Jobs,42914.89,42914.89,1,full_time,2026-09-18 10:44:29+00:00,0,42914.89,58407.16529,False,2026-11-30
-5981640632,Data Analyst,FDM Group,"Southwark, South East London",United Kingdom,IT Jobs,40589.56,40589.56,1,Unknown,2026-11-28 09:50:45+00:00,0,40589.56,55242.39116,False,2026-11-30
-5983372915,Data Analyst,Harnham - Data & Analytics Recruitment,"Bath, Bath & N E Somerset",United Kingdom,IT Jobs,35000.0,40000.0,0,full_time,2026-11-30 13:26:53+00:00,1,37500.0,51037.5,False,2026-11-30
-5973925820,Data Analyst,The Mead Educational Trust,"Leicester, Leicestershire",United Kingdom,Teaching Jobs,12480.0,12480.0,0,full_time,2026-11-21 09:52:44+00:00,0,12480.0,16985.28,False,2026-11-30
-5938014382,Data Analyst,STADA Thornton & Ross,"Reading, Berkshire",United Kingdom,Sales Jobs,52019.7,52019.7,1,full_time,2026-10-22 15:19:43+00:00,0,52019.7,70798.81169999999,False,2026-11-30
-5969529000,Data Analyst,YMCA Chiltern Group,UK,United Kingdom,IT Jobs,28004.0,28004.0,0,full_time,2026-11-18 01:06:32+00:00,0,28004.0,38113.444,False,2026-11-30
-5981797787,Data Analyst,Fabric Recruitment Ltd,"Castle Donington, Derby",United Kingdom,IT Jobs,35000.0,40000.0,0,full_time,2026-11-28 13:17:14+00:00,3,37500.0,51037.5,False,2026-11-30
-5981031253,Data Analyst,Fabric Recruitment Ltd,UK,United Kingdom,IT Jobs,35000.0,40000.0,0,full_time,2026-11-27 18:56:18+00:00,0,37500.0,51037.5,False,2026-11-30
-5907655588,Data Analyst,Trainline,"London, UK",United Kingdom,IT Jobs,55000.0,55000.0,0,full_time,2026-10-02 09:07:32+00:00,0,55000.0,74855.0,False,2026-11-30
-5954384185,Data Analyst,PeopleScout RPO,"Bristol, South West England",United Kingdom,"PR, Advertising & Marketing Jobs",30805.96,30805.96,1,full_time,2026-11-05 15:07:36+00:00,0,30805.96,41926.91156,False,2026-11-30
-5210489672,Data Analyst,idfc first bank,UK,United Kingdom,IT Jobs,37006.62,37006.62,1,full_time,2025-05-22 08:55:30+00:00,0,37006.62,50366.00982000001,False,2026-11-30
-4094618894,Data Analyst,Brakes Group,UK,United Kingdom,IT Jobs,43417.32,43417.32,1,Unknown,2023-05-11 21:03:34+00:00,0,43417.32,59090.972519999996,False,2026-11-30
-5980940033,Data Analyst,Fred. Olsen Cruise Lines - Shore Based,"Whitton Leyer, Bramford",United Kingdom,IT Jobs,27587.04,27587.04,1,full_time,2026-11-27 17:13:41+00:00,0,27587.04,37545.96144,False,2026-11-30
-5210480071,Data Analyst,wipro,UK,United Kingdom,IT Jobs,35895.91,35895.91,1,full_time,2025-05-22 08:54:18+00:00,0,35895.91,48854.333510000004,False,2026-11-30
-5969695104,Data Analyst,Essential Employment,"Rhyl, Denbighshire",United Kingdom,IT Jobs,41516.0,54059.0,0,full_time,2026-11-18 03:29:57+00:00,0,47787.5,65038.7875,False,2026-11-30
-5969090519,Data Analyst,Essential Employment,UK,United Kingdom,IT Jobs,41516.0,54059.0,0,full_time,2026-11-17 14:03:18+00:00,0,47787.5,65038.7875,False,2026-11-30
-5898373539,Data Analyst,NexGen Cloud,"London, UK",United Kingdom,IT Jobs,75243.09,75243.09,1,Unknown,2026-09-25 14:58:46+00:00,0,75243.09,102405.84548999999,False,2026-11-30
-5956693051,Data Analyst,Emguk,"Watford, Hertfordshire",United Kingdom,IT Jobs,50000.0,55000.0,0,full_time,2026-11-07 09:10:25+00:00,3,52500.0,71452.5,False,2026-11-30
-5970870638,Data Analyst,VoiceAbility,UK,United Kingdom,IT Jobs,29500.0,36500.0,0,part_time,2026-11-19 01:05:17+00:00,0,33000.0,44913.0,False,2026-11-30
-5983278437,Data Analyst,ISS UK,"London, UK",United Kingdom,IT Jobs,38514.87,38514.87,1,Unknown,2026-11-30 10:43:06+00:00,0,38514.87,52418.73807000001,False,2026-11-30
-5948865574,Data Analyst,BX,"Glasgow, Scotland",United Kingdom,IT Jobs,42786.04,42786.04,1,full_time,2026-11-01 08:25:17+00:00,0,42786.04,58231.80044,False,2026-11-30
-5961783456,Data Analyst,BOSS Professional Services LTD,"London, UK",United Kingdom,IT Jobs,55000.0,65000.0,0,full_time,2026-11-11 15:29:14+00:00,0,60000.0,81660.0,False,2026-11-30
-5983423501,Data Analyst,Siamo Recruitment a division of Siamo Group,"Wales, UK",United Kingdom,IT Jobs,37938.0,45718.0,0,full_time,2026-11-30 15:15:54+00:00,0,41828.0,56927.908,False,2026-11-30
-5983279115,Data Analyst,Jacobs,"Manchester, Greater Manchester",United Kingdom,IT Jobs,44259.89,44259.89,1,Unknown,2026-11-30 10:43:21+00:00,0,44259.89,60237.710289999995,False,2026-11-30
-5971526947,Data Analyst,Mactech Energy Group,"Bridgwater, Somerset",United Kingdom,IT Jobs,51508.0,73130.0,0,Unknown,2026-11-19 11:29:09+00:00,0,62319.0,84816.159,False,2026-11-30
-5980572999,Data Analyst,National Energy System Operator,UK,United Kingdom,IT Jobs,56000.0,65000.0,0,full_time,2026-11-27 10:00:55+00:00,0,60500.0,82340.5,False,2026-11-30
-5210480065,Data Analyst,wipro,UK,United Kingdom,IT Jobs,35201.95,35201.95,1,full_time,2025-05-22 08:54:18+00:00,0,35201.95,47909.85395,False,2026-11-30
-5210490873,Data Analyst,wipro,UK,United Kingdom,IT Jobs,35965.09,35965.09,1,full_time,2025-05-22 08:55:37+00:00,0,35965.09,48948.48748999999,False,2026-11-30
-5973217256,Data Analyst,Morson Edge,"Gloucester, Gloucestershire",United Kingdom,IT Jobs,71317.92,71317.92,1,Unknown,2026-11-20 19:33:49+00:00,0,71317.92,97063.68912,False,2026-11-30
-5979653625,Data Analyst,Network IT,"French Walls, Smethwick",United Kingdom,IT Jobs,36000.0,46000.0,0,full_time,2026-11-26 13:17:20+00:00,3,41000.0,55801.0,False,2026-11-30
-5887472570,Data Analyst,Envitia,UK,United Kingdom,IT Jobs,37453.92,37453.92,1,full_time,2026-09-17 11:00:51+00:00,0,37453.92,50974.78512,False,2026-11-30
-5961754874,Data Analyst,VANRATH,"Belfast, Northern Ireland",United Kingdom,IT Jobs,50000.0,50000.0,0,Unknown,2026-11-11 14:40:02+00:00,0,50000.0,68050.0,False,2026-11-30
-5982517087,Data Analyst,Heathrow Airport,"London, UK",United Kingdom,IT Jobs,49843.56,49843.56,1,full_time,2026-11-29 09:47:52+00:00,0,49843.56,67837.08516,False,2026-11-30
-5963583241,Data Analyst,Hackajob Ltd,"South West London, London",United Kingdom,IT Jobs,68405.02,68405.02,1,Unknown,2026-11-12 19:31:31+00:00,0,68405.02,93099.23222,False,2026-11-30
-5957971411,Data Analyst,"Connor, Clark & Lunn Financial Group","London, UK",United Kingdom,IT Jobs,55000.0,70000.0,0,full_time,2026-11-08 10:00:13+00:00,0,62500.0,85062.5,False,2026-11-30
-5978558896,Data Analyst,Atmos Energy,UK,United Kingdom,IT Jobs,43417.98,43417.98,1,Unknown,2026-11-25 15:03:45+00:00,1,43417.98,59091.870780000005,False,2026-11-30
-5903626255,Data Analyst,Tripledot Studios,"London, UK",United Kingdom,IT Jobs,38635.09,38635.09,1,Unknown,2026-09-30 09:16:11+00:00,0,38635.09,52582.357489999995,False,2026-11-30
-5878705697,Data Analyst,Air Apps,"London, UK",United Kingdom,IT Jobs,50000.0,63000.0,0,full_time,2026-09-10 17:08:15+00:00,0,56500.0,76896.5,False,2026-11-30
-5970095964,Data Analyst,HeliosX,"London, UK",United Kingdom,IT Jobs,54319.03,54319.03,1,Unknown,2026-11-18 09:53:00+00:00,0,54319.03,73928.19983,False,2026-11-30
-5952801246,Data Analyst,DXC Technology,UK,United Kingdom,Accounting & Finance Jobs,39702.28,39702.28,1,full_time,2026-11-04 08:35:45+00:00,0,39702.28,54034.80308,False,2026-11-30
-5954037131,Data Analyst,Profitero,"Winnersh, Wokingham",United Kingdom,IT Jobs,52493.29,52493.29,1,full_time,2026-11-05 08:39:21+00:00,0,52493.29,71443.36769,False,2026-11-30
-5957481976,Data Analyst,Department for Work and Pensions,"Manchester, Greater Manchester",United Kingdom,Admin Jobs,39324.17,39324.17,1,part_time,2026-11-07 21:47:26+00:00,0,39324.17,53520.195369999994,False,2026-11-30
-5891562479,Data Analyst,Made Tech,"London, UK",United Kingdom,IT Jobs,37000.0,45000.0,0,full_time,2026-09-20 11:02:32+00:00,0,41000.0,55801.0,False,2026-11-30
-5210480072,Data Analyst,wipro,UK,United Kingdom,IT Jobs,42893.16,42893.16,1,full_time,2025-05-22 08:54:18+00:00,0,42893.16,58377.59076000001,False,2026-11-30
-5210480225,Data Analyst,virtusa,UK,United Kingdom,IT Jobs,44420.49,44420.49,1,full_time,2025-05-22 08:54:19+00:00,0,44420.49,60456.286889999996,False,2026-11-30
-5210489434,Data Analyst,idfc first bank,UK,United Kingdom,IT Jobs,39883.86,39883.86,1,full_time,2025-05-22 08:55:29+00:00,0,39883.86,54281.93346,False,2026-11-30
-5967751071,"Data Analyst, Marketing",Cengage Group,"Charleston, Kanawha County",United States,"PR, Advertising & Marketing Jobs",107153.83,107153.83,1,Unknown,2026-11-16 08:09:26+00:00,0,107153.83,107153.83,False,2026-11-30
-5958210062,Financial Data Analyst,Insight Global,"Charlotte, Mecklenburg County",United States,IT Jobs,66473.2,66473.2,1,Unknown,2026-11-08 08:48:25+00:00,0,66473.2,66473.2,False,2026-11-30
-5961606327,Communications Data Analyst,Chevron Corporation,"Washington, D.C., US",United States,"Energy, Oil & Gas Jobs",81912.74,81912.74,1,Unknown,2026-11-11 08:07:03+00:00,1,81912.74,81912.74,False,2026-11-30
-5980795103,Data Analyst with Interoperability,System One,"Nashville, Davidson County",United States,IT Jobs,153636.64,153636.64,1,Unknown,2026-11-27 08:31:51+00:00,0,153636.64,153636.64,False,2026-11-30
-5975069974,Business Data Analyst,Deloitte,"West Milwaukee, Milwaukee County",United States,IT Jobs,79512.12,79512.12,1,Unknown,2026-11-22 08:14:15+00:00,0,79512.12,79512.12,False,2026-11-30
-5975072053,Business Data Analyst,Deloitte,"Boston, Suffolk County",United States,IT Jobs,60844.0,60844.0,1,Unknown,2026-11-22 08:15:17+00:00,0,60844.0,60844.0,False,2026-11-30
-5975072918,Business Data Analyst,Deloitte,"Atlanta, Fulton County",United States,IT Jobs,90776.77,90776.77,1,Unknown,2026-11-22 08:15:40+00:00,0,90776.77,90776.77,False,2026-11-30
-5975052651,Business Data Analyst,Deloitte,"Washington, D.C., US",United States,IT Jobs,65742.08,65742.08,1,Unknown,2026-11-22 08:10:40+00:00,0,65742.08,65742.08,False,2026-11-30
-5975052248,Business Data Analyst,Deloitte,"Paradise, Clark County",United States,IT Jobs,79645.77,79645.77,1,Unknown,2026-11-22 08:10:36+00:00,0,79645.77,79645.77,False,2026-11-30
-5975088176,Business Data Analyst,Deloitte,"Charlotte, Mecklenburg County",United States,IT Jobs,63277.22,63277.22,1,Unknown,2026-11-22 08:22:07+00:00,0,63277.22,63277.22,False,2026-11-30
-5975088199,Business Data Analyst,Deloitte,"Five Points, Wake County",United States,IT Jobs,72141.26,72141.26,1,Unknown,2026-11-22 08:22:07+00:00,0,72141.26,72141.26,False,2026-11-30
-5975012365,Business Data Analyst,Deloitte,"Calwa, Fresno County",United States,IT Jobs,74518.41,74518.41,1,Unknown,2026-11-22 07:52:53+00:00,0,74518.41,74518.41,False,2026-11-30
-5975012347,Business Data Analyst,Deloitte,"Del Rey Oaks, Monterey County",United States,IT Jobs,89906.34,89906.34,1,Unknown,2026-11-22 07:52:53+00:00,0,89906.34,89906.34,False,2026-11-30
-5975012368,Business Data Analyst,Deloitte,"Costa Mesa, Orange County",United States,IT Jobs,81094.2,81094.2,1,Unknown,2026-11-22 07:52:53+00:00,0,81094.2,81094.2,False,2026-11-30
-5975012355,Business Data Analyst,Deloitte,"Pico Heights, Los Angeles County",United States,IT Jobs,77773.32,77773.32,1,Unknown,2026-11-22 07:52:53+00:00,0,77773.32,77773.32,False,2026-11-30
-5975012363,Business Data Analyst,Deloitte,"Inglewood, Los Angeles County",United States,IT Jobs,77659.7,77659.7,1,Unknown,2026-11-22 07:52:53+00:00,0,77659.7,77659.7,False,2026-11-30
-5975012342,Business Data Analyst,Deloitte,"Sacramento, Sacramento County",United States,IT Jobs,68682.91,68682.91,1,Unknown,2026-11-22 07:52:53+00:00,0,68682.91,68682.91,False,2026-11-30
-5975012390,Business Data Analyst,Deloitte,"Campbell, Santa Clara County",United States,IT Jobs,72769.01,72769.01,1,Unknown,2026-11-22 07:52:54+00:00,0,72769.01,72769.01,False,2026-11-30
-5975072608,Business Data Analyst,Deloitte,"Uptown, Marion County",United States,IT Jobs,79169.96,79169.96,1,Unknown,2026-11-22 08:15:31+00:00,0,79169.96,79169.96,False,2026-11-30
-5975072978,Business Data Analyst,Deloitte,"Minneapolis, Hennepin County",United States,IT Jobs,70527.66,70527.66,1,Unknown,2026-11-22 08:15:43+00:00,0,70527.66,70527.66,False,2026-11-30
-5975012399,Business Data Analyst,Deloitte,"SoMa, San Francisco",United States,IT Jobs,79366.81,79366.81,1,Unknown,2026-11-22 07:52:54+00:00,0,79366.81,79366.81,False,2026-11-30
-5975012356,Business Data Analyst,Deloitte,"San Diego, San Diego County",United States,IT Jobs,76134.54,76134.54,1,Unknown,2026-11-22 07:52:53+00:00,0,76134.54,76134.54,False,2026-11-30
-5975052277,Business Data Analyst,Deloitte,"Bonnie, Utah County",United States,IT Jobs,66401.54,66401.54,1,Unknown,2026-11-22 08:10:36+00:00,0,66401.54,66401.54,False,2026-11-30
-5936589883,Sr Data Analyst,Mom's Meals,"Ankeny, Polk County",United States,IT Jobs,143919.64,143919.64,1,Unknown,2026-10-21 07:18:01+00:00,0,143919.64,143919.64,False,2026-11-30
-5972938401,People Data Analyst,RVO Health,"Fort Mill, York County",United States,HR & Recruitment Jobs,98400.9,98400.9,1,Unknown,2026-11-20 08:24:47+00:00,0,98400.9,98400.9,False,2026-11-30
-5954352422,Data Analyst Intermediate,Robert Half,"International, King County",United States,IT Jobs,82834.52,82834.52,1,Unknown,2026-11-05 09:37:24+00:00,0,82834.52,82834.52,False,2026-11-30
-5958173903,Principal Data Analyst,Oracle,"Charleston, Kanawha County",United States,IT Jobs,102833.54,102833.54,1,Unknown,2026-11-08 08:34:41+00:00,1,102833.54,102833.54,False,2026-11-30
-5958173260,Principal Data Analyst,Oracle,"Boise, Ada County",United States,IT Jobs,98460.41,98460.41,1,Unknown,2026-11-08 08:34:15+00:00,1,98460.41,98460.41,False,2026-11-30
-5958205068,Principal Data Analyst,Oracle,"Uptown, Marion County",United States,IT Jobs,122391.73,122391.73,1,Unknown,2026-11-08 08:46:45+00:00,1,122391.73,122391.73,False,2026-11-30
-5958172964,Principal Data Analyst,Oracle,"Washington, D.C., US",United States,IT Jobs,101633.36,101633.36,1,Unknown,2026-11-08 08:34:01+00:00,1,101633.36,101633.36,False,2026-11-30
-5958112335,Principal Data Analyst,Oracle,"Sacramento, Sacramento County",United States,IT Jobs,106179.62,106179.62,1,Unknown,2026-11-08 08:11:31+00:00,1,106179.62,106179.62,False,2026-11-30
-5958214707,Principal Data Analyst,Oracle,"Five Points, Wake County",United States,IT Jobs,111526.01,111526.01,1,Unknown,2026-11-08 08:50:24+00:00,1,111526.01,111526.01,False,2026-11-30
-5958175455,Principal Data Analyst,Oracle,"Carson Mall, Carson City",United States,IT Jobs,105032.7,105032.7,1,Unknown,2026-11-08 08:35:15+00:00,1,105032.7,105032.7,False,2026-11-30
-5958213753,Principal Data Analyst,Oracle,"Atlanta, Fulton County",United States,IT Jobs,140335.25,140335.25,1,Unknown,2026-11-08 08:49:56+00:00,1,140335.25,140335.25,False,2026-11-30
-5924163935,Data Analyst (Breakthrough),U.S. Venture,"Hansen Road, Brown County",United States,IT Jobs,42053.91,42053.91,1,Unknown,2026-10-12 07:21:57+00:00,0,42053.91,42053.91,False,2026-11-30
-5957044915,Cleared Data Analyst,Guidehouse,"Washington, D.C., US",United States,IT Jobs,137977.84,137977.84,1,Unknown,2026-11-07 08:45:21+00:00,0,137977.84,137977.84,False,2026-11-30
-5942675500,"Principal Associate, Data Analyst - Enterprise Risk",Capital One,"Pimmit, Fairfax County",United States,Accounting & Finance Jobs,199172.25,199172.25,1,Unknown,2026-10-26 14:37:31+00:00,1,199172.25,199172.25,False,2026-11-30
-5983389634,Data Analyst & IT Consultant - Real Estate Portfolio,Guidehouse,"Rosslyn, Arlington County",United States,IT Jobs,156791.95,156791.95,1,Unknown,2026-11-30 08:51:28+00:00,0,156791.95,156791.95,False,2026-11-30
-5868816821,Scientific Data Analyst 3,Chenega Corporation,"Fort Rucker, Dale County",United States,Scientific & QA Jobs,95600.35,95600.35,1,Unknown,2026-09-03 07:39:51+00:00,0,95600.35,95600.35,False,2026-11-30
-5922075885,Systems and Data Analyst 4,PDS Defense,"International, King County",United States,IT Jobs,86624.67,86624.67,1,Unknown,2026-10-10 07:20:18+00:00,0,86624.67,86624.67,False,2026-11-30
-5952995076,JR Data Analyst (On Site),Robert Half,"Cheektowaga, Erie County",United States,IT Jobs,64399.04,64399.04,1,Unknown,2026-11-04 08:30:41+00:00,0,64399.04,64399.04,False,2026-11-30
-5946859056,Data Analyst - Technical - Senior,Intermountain Health,"Murray, Salt Lake County",United States,IT Jobs,131015.45,131015.45,1,Unknown,2026-10-30 08:02:51+00:00,1,131015.45,131015.45,False,2026-11-30
-5963077499,Data Analyst Sr - E3,Lockheed Martin,"Palmdale, Los Angeles County",United States,IT Jobs,174802.34,174802.34,1,Unknown,2026-11-12 07:50:51+00:00,1,174802.34,174802.34,False,2026-11-30
-5939192766,Data Analyst Sr - E3,Lockheed Martin,"Conestee, Greenville County",United States,IT Jobs,153874.48,153874.48,1,Unknown,2026-10-23 07:29:56+00:00,1,153874.48,153874.48,False,2026-11-30
-5961639106,Data Analyst Sr - E3,Lockheed Martin,"Lexington, Fayette County",United States,IT Jobs,143680.33,143680.33,1,Unknown,2026-11-11 08:14:53+00:00,1,143680.33,143680.33,False,2026-11-30
-5958195384,Data Analyst/ Auditor - Remote,Kelly Services,"Raynham Center, Bristol County",United States,IT Jobs,73752.87,73752.87,1,Unknown,2026-11-08 08:44:38+00:00,0,73752.87,73752.87,False,2026-11-30
-5971603237,Business Analytics/Data Analyst,Robert Half,"Pico Heights, Los Angeles County",United States,IT Jobs,92442.35,92442.35,1,Unknown,2026-11-19 07:59:51+00:00,0,92442.35,92442.35,False,2026-11-30
-5936589886,Senior Data Analyst - Finance,Mom's Meals,"Ankeny, Polk County",United States,IT Jobs,159871.9,159871.9,1,Unknown,2026-10-21 07:18:01+00:00,0,159871.9,159871.9,False,2026-11-30
-5934120625,Cyber Data Analyst Engineer,CACI International,"Wellston, Saint Louis County",United States,IT Jobs,135731.73,135731.73,1,Unknown,2026-10-19 07:07:00+00:00,0,135731.73,135731.73,False,2026-11-30
-5896688400,Senior Data Analyst (Remote),GovCIO,"Charleston, Kanawha County",United States,IT Jobs,81958.77,81958.77,1,Unknown,2026-09-24 06:55:08+00:00,0,81958.77,81958.77,False,2026-11-30
-5890395464,Data Analyst,Graphcore,"Bristol, South West England",United Kingdom,IT Jobs,48867.2,48867.2,1,Unknown,2026-09-19 10:53:56+00:00,0,48867.2,66508.2592,False,2026-11-30
-5906312062,Data Analyst,Aberdein Considine,UK,United Kingdom,IT Jobs,39472.47,39472.47,1,full_time,2026-10-01 22:00:44+00:00,0,39472.47,53722.031670000004,False,2026-11-30
-5962866701,Data Analyst,GEDU Global Education,UK,United Kingdom,IT Jobs,30000.0,35000.0,0,full_time,2026-11-12 09:41:55+00:00,0,32500.0,44232.5,False,2026-11-30
-5957561608,Data Analyst,Reed Technology,"Plymouth, South West England",United Kingdom,IT Jobs,0.0,41748.0,0,full_time,2026-11-08 01:14:28+00:00,0,20874.0,28409.514,False,2026-11-30
-5978559320,Data Analyst,HeliosX,"London, UK",United Kingdom,Customer Services Jobs,59073.79,59073.79,1,Unknown,2026-11-25 15:03:49+00:00,0,59073.79,80399.42819,False,2026-11-30
-5976996902,Data Analyst,Stirling Council,"County Stirling, Scotland",United Kingdom,Admin Jobs,38823.0,42276.0,0,full_time,2026-11-24 10:00:19+00:00,0,40549.5,55187.8695,False,2026-11-30
-5981198717,Data Analyst,Atom Learning,"Fleet Street, Central London",United Kingdom,IT Jobs,55088.41,55088.41,1,Unknown,2026-11-28 01:18:44+00:00,1,55088.41,74975.32601,False,2026-11-30
-5960660842,Data Analyst,Reed,"London, UK",United Kingdom,IT Jobs,73117.0,73117.0,0,full_time,2026-11-10 19:35:11+00:00,0,73117.0,99512.237,False,2026-11-30
-5978570009,Data Analyst,"Cardinal Health 110, LLC",UK,United Kingdom,IT Jobs,49906.97,49906.97,1,Unknown,2026-11-25 15:05:14+00:00,1,49906.97,67923.38617,False,2026-11-30
-5978570371,Data Analyst,Bank of Montreal,UK,United Kingdom,IT Jobs,65000.0,140000.0,0,Unknown,2026-11-25 15:05:17+00:00,1,102500.0,139502.5,False,2026-11-30
-5978573119,Data Analyst,U.S. Bank National Association,UK,United Kingdom,Accounting & Finance Jobs,38523.76,38523.76,1,Unknown,2026-11-25 15:05:39+00:00,0,38523.76,52430.837360000005,False,2026-11-30
-5978574308,Data Analyst,M9 Solutions,UK,United Kingdom,Accounting & Finance Jobs,90000.0,105000.0,0,Unknown,2026-11-25 15:05:48+00:00,2,97500.0,132697.5,False,2026-11-30
-5978567786,Data Analyst,Quest Industrial LLC,UK,United Kingdom,IT Jobs,37474.71,37474.71,1,full_time,2026-11-25 15:04:57+00:00,1,37474.71,51003.08031,False,2026-11-30
-5978570494,Data Analyst,US101 Guidehouse Inc.,UK,United Kingdom,IT Jobs,98000.0,163000.0,0,Unknown,2026-11-25 15:05:18+00:00,2,130500.0,177610.5,False,2026-11-30
-5978573779,Data Analyst,OPTrust,UK,United Kingdom,IT Jobs,34419.8,34419.8,1,Unknown,2026-11-25 15:05:44+00:00,0,34419.8,46845.3478,False,2026-11-30
-5978576208,Data Analyst,ActivTrak,UK,United Kingdom,IT Jobs,40115.26,40115.26,1,Unknown,2026-11-25 15:05:59+00:00,5,40115.26,54596.86886,False,2026-11-30
-5978578359,Data Analyst,CharterUP,UK,United Kingdom,IT Jobs,39611.13,39611.13,1,Unknown,2026-11-25 15:06:17+00:00,1,39611.13,53910.74793,False,2026-11-30
-5978579317,Data Analyst,Vestwell,"New York, Lincoln",United Kingdom,IT Jobs,40916.22,40916.22,1,Unknown,2026-11-25 15:06:25+00:00,0,40916.22,55686.97542,False,2026-11-30
-5978579774,Data Analyst,RVO Health,UK,United Kingdom,IT Jobs,46918.32,46918.32,1,Unknown,2026-11-25 15:06:28+00:00,0,46918.32,63855.83352,False,2026-11-30
-5978582841,Data Analyst,Talkspace,UK,United Kingdom,IT Jobs,110000.0,130000.0,0,Unknown,2026-11-25 15:06:51+00:00,3,120000.0,163320.0,False,2026-11-30
-5978561483,Data Analyst,Interactive Investor,"Leeds, West Yorkshire",United Kingdom,IT Jobs,42151.88,42151.88,1,Unknown,2026-11-25 15:04:08+00:00,2,42151.88,57368.708679999996,False,2026-11-30
-5978561466,Data Analyst,Highnote,UK,United Kingdom,Accounting & Finance Jobs,43266.24,43266.24,1,Unknown,2026-11-25 15:04:08+00:00,1,43266.24,58885.35264,False,2026-11-30
-5978565150,Data Analyst,Genworth North America Corporation,UK,United Kingdom,IT Jobs,33670.06,33670.06,1,full_time,2026-11-25 15:04:37+00:00,1,33670.06,45824.95166,False,2026-11-30
-5978558286,Data Analyst,Perry Ellis International,UK,United Kingdom,IT Jobs,46836.11,46836.11,1,full_time,2026-11-25 15:03:39+00:00,0,46836.11,63743.94571,False,2026-11-30
-5978556178,Data Analyst,University of Waterloo,UK,United Kingdom,IT Jobs,73695.0,92119.0,0,Unknown,2026-11-25 15:03:23+00:00,2,82907.0,112836.427,False,2026-11-30
-5979792051,Data Analyst,Veeam software,UK,United Kingdom,IT Jobs,46533.45,46533.45,1,Unknown,2026-11-26 14:59:37+00:00,2,46533.45,63332.025449999994,False,2026-11-30
-5978554769,Data Analyst,"TTM Technologies, Inc.",UK,United Kingdom,IT Jobs,39193.62,39193.62,1,full_time,2026-11-25 15:03:17+00:00,0,39193.62,53342.516820000004,False,2026-11-30
-5982701216,Data Analyst,True Anomaly,UK,United Kingdom,IT Jobs,40682.57,40682.57,1,Unknown,2026-11-29 15:01:30+00:00,0,40682.57,55368.97777,False,2026-11-30
-5982701493,Data Analyst,OfS,"Bristol, South West England",United Kingdom,IT Jobs,38781.0,39714.0,0,Unknown,2026-11-29 15:01:32+00:00,2,39247.5,53415.847499999996,False,2026-11-30
-5978555178,Data Analyst,AEG Worldwide,UK,United Kingdom,IT Jobs,37203.73,37203.73,1,full_time,2026-11-25 15:03:19+00:00,0,37203.73,50634.27653,False,2026-11-30
-5983421635,Data Analyst,IA Financial Services Inc.,UK,United Kingdom,IT Jobs,36271.82,36271.82,1,Unknown,2026-11-30 15:02:49+00:00,0,36271.82,49365.94702,False,2026-11-30
-5969349329,Data Analyst/ Data Analytics,McCabe & Barton,"London, UK",United Kingdom,IT Jobs,75000.0,75000.0,0,Unknown,2026-11-17 20:04:50+00:00,0,75000.0,102075.0,False,2026-11-30
-5981486190,Senior Data Analyst,Data Idols,"London, UK",United Kingdom,IT Jobs,75000.0,85000.0,0,full_time,2026-11-28 07:34:51+00:00,0,80000.0,108880.0,False,2026-11-30
-5952214005,Staff Data Analyst,Data Idols,"London, UK",United Kingdom,IT Jobs,85000.0,105000.0,0,full_time,2026-11-04 01:20:51+00:00,0,95000.0,129295.0,False,2026-11-30
-5969153580,Business and Data Analyst,Civic Recruitment Limited,"Rhuddlan, Rhyl",United Kingdom,IT Jobs,40029.35,40029.35,1,Unknown,2026-11-17 15:17:40+00:00,0,40029.35,54479.945349999995,False,2026-11-30
-5962016737,Data Analyst- Transport,Loom Talent,"Normanton, West Yorkshire",United Kingdom,Logistics & Warehouse Jobs,40000.0,45000.0,0,full_time,2026-11-11 19:19:30+00:00,0,42500.0,57842.5,False,2026-11-30
-5978818511,Marketing Data Analyst,info@postify.co.uk,"Sneinton, Nottingham",United Kingdom,"PR, Advertising & Marketing Jobs",26000.0,26000.0,0,Unknown,2026-11-25 20:49:27+00:00,0,26000.0,35386.0,False,2026-11-30
-5978818514,Marketing Data Analyst,info@postify.co.uk,"Mansfield Woodhouse, Mansfield",United Kingdom,"PR, Advertising & Marketing Jobs",26000.0,26000.0,0,Unknown,2026-11-25 20:49:27+00:00,0,26000.0,35386.0,False,2026-11-30
-5981066158,Procurement Data Analyst,Line Up Aviation,"Stevenage, Hertfordshire",United Kingdom,IT Jobs,0.0,66768.0,0,full_time,2026-11-27 19:38:06+00:00,0,33384.0,45435.623999999996,False,2026-11-30
-5960494636,Operational Data Analyst,Generator Power,"Whitwood, Castleford",United Kingdom,IT Jobs,32746.43,32746.43,1,full_time,2026-11-10 16:18:57+00:00,0,32746.43,44567.89123,False,2026-11-30
-5970451089,Senior Data Analyst,MW Eat,"London, UK",United Kingdom,Admin Jobs,30000.0,35000.0,0,part_time,2026-11-18 15:11:43+00:00,1,32500.0,44232.5,False,2026-11-30
-5946095419,Senior Data Analyst,Rail Delivery Group,"London, UK",United Kingdom,IT Jobs,52012.0,69366.0,0,full_time,2026-10-29 19:46:58+00:00,0,60689.0,82597.72899999999,False,2026-11-30
-5980802738,Performance Data Analyst,ABM UK,"Hillhead, Glasgow City Centre",United Kingdom,IT Jobs,47527.51,47527.51,1,full_time,2026-11-27 13:42:50+00:00,1,47527.51,64684.94111,False,2026-11-30
-5961786001,IT Data Analyst,Steamship Insurance Management Services Ltd,"Bishopsgate, Central London",United Kingdom,IT Jobs,63122.5,63122.5,1,full_time,2026-11-11 15:34:29+00:00,0,63122.5,85909.7225,False,2026-11-30
-5960324258,Senior Data Analyst,Netcompany,"London, UK",United Kingdom,IT Jobs,53241.33,53241.33,1,Unknown,2026-11-10 13:09:34+00:00,0,53241.33,72461.45013,False,2026-11-30
-5119755223,Senior Data Analyst,Micro IT Global,"London, UK",United Kingdom,IT Jobs,68975.41,68975.41,1,Unknown,2025-03-31 12:24:17+00:00,0,68975.41,93875.53301,False,2026-11-30
-5956695417,Senior Data Analyst,GSF Car Parts,"Wolverhampton, West Midlands",United Kingdom,IT Jobs,41776.77,41776.77,1,full_time,2026-11-07 09:11:44+00:00,1,41776.77,56858.18397,False,2026-11-30
-5973187992,Lead Data Analyst,AWD online,"Croydon, London",United Kingdom,IT Jobs,61447.0,61447.0,0,full_time,2026-11-20 18:32:13+00:00,0,61447.0,83629.367,False,2026-11-30
-5972076593,Senior Data Analyst,Liquidline,"Ipswich, Suffolk",United Kingdom,IT Jobs,42673.0,42673.0,1,full_time,2026-11-19 20:39:34+00:00,0,42673.0,58077.953,False,2026-11-30
-5976210441,Business/Data Analyst,Wade Macdonald,"Slough, Berkshire",United Kingdom,IT Jobs,52000.0,65000.0,0,full_time,2026-11-23 14:57:47+00:00,0,58500.0,79618.5,False,2026-11-30
-5972010024,Data Analyst Trainee,ITOL Recruit,UK,United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-11-19 19:20:19+00:00,0,65000.0,88465.0,False,2026-11-30
-5981046032,Trainee Data Analyst,ITOL Recruit,UK,United Kingdom,IT Jobs,38979.43,38979.43,1,part_time,2026-11-27 19:27:57+00:00,0,38979.43,53051.00423,False,2026-11-30
-5979962927,Data Analyst,Lancesoft Europe,UK,United Kingdom,Scientific & QA Jobs,45097.55,45097.55,1,Unknown,2026-11-26 19:02:52+00:00,1,45097.55,61377.765550000004,False,2026-11-30
-5972273921,Data Analyst,Yolk Recruitment Ltd,"Carmarthenshire, Wales",United Kingdom,IT Jobs,0.0,42069.0,0,full_time,2026-11-20 01:24:06+00:00,1,21034.5,28627.9545,False,2026-11-30
-5969341798,Data Analyst,SR2 REC LTD,"St Paul's, Central London",United Kingdom,IT Jobs,130000.0,156000.0,0,full_time,2026-11-17 19:59:37+00:00,0,143000.0,194623.0,False,2026-11-30
-5968399603,Data Analyst,Rullion,UK,United Kingdom,IT Jobs,56184.41,56184.41,1,full_time,2026-11-17 01:19:35+00:00,0,56184.41,76466.98201,False,2026-11-30
-5968768358,Data Analyst,SR2 REC LTD,"London, UK",United Kingdom,IT Jobs,208000.0,221000.0,0,full_time,2026-11-17 07:20:01+00:00,0,214500.0,291934.5,False,2026-11-30
-5942278086,Data Analyst,Infopro Digital Services Limited,"Ellesmere Port, Cheshire",United Kingdom,Consultancy Jobs,33060.63,33060.63,1,full_time,2026-10-26 15:00:31+00:00,0,33060.63,44995.51742999999,False,2026-11-30
-5971780258,Data Analyst,Mactech Energy Group,UK,United Kingdom,IT Jobs,51508.0,73130.0,0,Unknown,2026-11-19 14:42:57+00:00,0,62319.0,84816.159,False,2026-11-30
-5955612117,Data Analyst,interactive investor,"Manchester, Greater Manchester",United Kingdom,IT Jobs,47677.18,47677.18,1,full_time,2026-11-06 12:28:06+00:00,0,47677.18,64888.64198,False,2026-11-30
-5955612135,Data Analyst,interactive investor,"Leeds, West Yorkshire",United Kingdom,IT Jobs,46019.88,46019.88,1,full_time,2026-11-06 12:28:06+00:00,0,46019.88,62633.056679999994,False,2026-11-30
-5961686770,Data Analyst,Solirius Reply,"London, UK",United Kingdom,IT Jobs,40000.0,85000.0,0,full_time,2026-11-11 13:47:27+00:00,0,62500.0,85062.5,False,2026-11-30
-5845316773,Data Analyst,Hulcan,"London, UK",United Kingdom,IT Jobs,50452.18,50452.18,1,full_time,2026-08-17 16:58:53+00:00,0,50452.18,68665.41698,False,2026-11-30
-5978553240,Associate Data Analyst / Data Analyst,Rac Wa,UK,United Kingdom,IT Jobs,45103.62,45103.62,1,full_time,2026-11-25 15:03:11+00:00,1,45103.62,61386.02682000001,False,2026-11-30
-5981108456,Data Analyst,Harnham - Data & Analytics Recruitment,"Bath, Bath & N E Somerset",United Kingdom,IT Jobs,35000.0,40000.0,0,full_time,2026-11-27 21:04:02+00:00,1,37500.0,51037.5,False,2026-11-30
-5979602915,Data Analyst,"Everywhen, part of the Ardonagh Group","London, UK",United Kingdom,"PR, Advertising & Marketing Jobs",32400.72,32400.72,1,full_time,2026-11-26 12:59:24+00:00,0,32400.72,44097.37992,False,2026-11-30
-5963384134,Data Analyst,Consula Group LTD,"Bristol, South West England",United Kingdom,IT Jobs,40000.0,43500.0,0,full_time,2026-11-12 15:39:14+00:00,0,41750.0,56821.75,False,2026-11-30
-5963384322,Data Analyst,Consula Group LTD,"Birmingham, West Midlands",United Kingdom,IT Jobs,42500.0,45500.0,0,full_time,2026-11-12 15:39:22+00:00,0,44000.0,59884.0,False,2026-11-30
-5963384340,Data Analyst,Consula Group LTD,"Leeds, West Yorkshire",United Kingdom,IT Jobs,41500.0,44500.0,0,full_time,2026-11-12 15:39:22+00:00,0,43000.0,58523.0,False,2026-11-30
-5963384308,Data Analyst,Consula Group LTD,"Manchester, Greater Manchester",United Kingdom,IT Jobs,43000.0,46000.0,0,full_time,2026-11-12 15:39:21+00:00,0,44500.0,60564.5,False,2026-11-30
-5963384306,Data Analyst,Consula Group LTD,"London, UK",United Kingdom,IT Jobs,45000.0,47500.0,0,full_time,2026-11-12 15:39:21+00:00,0,46250.0,62946.25,False,2026-11-30
-5972138294,Data Analyst,WeDoData,"North West England, UK",United Kingdom,IT Jobs,37249.0,37249.0,0,Unknown,2026-11-19 22:23:19+00:00,1,37249.0,50695.889,False,2026-11-30
-5936932569,Data Analyst,EF Recruitment,"Farringdon, Central London",United Kingdom,IT Jobs,47077.04,47077.04,1,Unknown,2026-10-21 18:35:56+00:00,0,47077.04,64071.85144,False,2026-11-30
-5952792514,Data Analyst,Vivo Talent Solutions,"Bournbrook, Birmingham",United Kingdom,IT Jobs,39000.0,39000.0,0,full_time,2026-11-04 08:22:24+00:00,2,39000.0,53079.0,False,2026-11-30
-5980922041,Data Analyst,Invitise Ltd,"Swindon, Wiltshire",United Kingdom,IT Jobs,130000.0,130000.0,0,full_time,2026-11-27 17:08:53+00:00,1,130000.0,176930.0,False,2026-11-30
-5970995974,Data Analyst,Catalyst,"Gateshead, Tyne & Wear",United Kingdom,IT Jobs,80000.0,80000.0,0,full_time,2026-11-19 03:26:22+00:00,0,80000.0,108880.0,False,2026-11-30
-5980922097,Data Analyst,Harnham - Data & Analytics Recruitment,"Bath, Bath & N E Somerset",United Kingdom,IT Jobs,35000.0,40000.0,0,full_time,2026-11-27 17:08:53+00:00,0,37500.0,51037.5,False,2026-11-30
-5969430435,Data Analyst,Harnham - Data & Analytics Recruitment,"London, UK",United Kingdom,"PR, Advertising & Marketing Jobs",40000.0,60000.0,0,full_time,2026-11-17 22:26:51+00:00,0,50000.0,68050.0,False,2026-11-30
-5980171866,Data Analyst,Harnham - Data & Analytics Recruitment,"Leicester, Leicestershire",United Kingdom,IT Jobs,30000.0,37000.0,0,full_time,2026-11-27 00:57:42+00:00,0,33500.0,45593.5,False,2026-11-30
-5885146218,Data Analyst,Euro Car Parks,"Central London, London",United Kingdom,IT Jobs,100000.0,100000.0,0,full_time,2026-09-15 21:57:07+00:00,0,100000.0,136100.0,False,2026-11-30
-5963956193,Data Analyst,83zero Limited,"High Wycombe, Buckinghamshire",United Kingdom,IT Jobs,70000.0,70000.0,0,Unknown,2026-11-13 03:21:27+00:00,2,70000.0,95270.0,False,2026-11-30
-5951006392,Data Analyst,Bright Purple Resourcing,"Glasgow, Scotland",United Kingdom,IT Jobs,45000.0,45000.0,0,Unknown,2026-11-02 22:38:54+00:00,1,45000.0,61245.0,False,2026-11-30
-5956163354,Data Analyst,Anson McCade,"Belfast, Northern Ireland",United Kingdom,IT Jobs,40000.0,40000.0,0,Unknown,2026-11-07 01:14:20+00:00,1,40000.0,54440.0,False,2026-11-30
-5977111834,Data Analyst,Agility,"Leyland, Lancashire",United Kingdom,IT Jobs,38000.0,42000.0,0,full_time,2026-11-24 12:53:34+00:00,0,40000.0,54440.0,False,2026-11-30
-5972024056,Data Analyst,Yolk Recruitment Limited,UK,United Kingdom,IT Jobs,40000.0,40000.0,0,Unknown,2026-11-19 19:43:04+00:00,1,40000.0,54440.0,False,2026-11-30
-5972143213,Data Analyst,Yolk Recruitment Ltd,"Betws, Ammanford",United Kingdom,IT Jobs,42069.0,42069.0,0,full_time,2026-11-19 22:28:13+00:00,1,42069.0,57255.909,False,2026-11-30
-5954488076,Data Analyst,Macallam Resourcing,UK,United Kingdom,IT Jobs,40000.0,50000.0,0,full_time,2026-11-05 16:18:58+00:00,0,45000.0,61245.0,False,2026-11-30
-5946151038,Data Analyst,FBI &TMT,"Southampton, Hampshire",United Kingdom,IT Jobs,91000.0,110500.0,0,Unknown,2026-10-29 22:32:04+00:00,1,100750.0,137120.75,False,2026-11-30
-5978302941,Data Analyst,Reed,"Leyland, Lancashire",United Kingdom,IT Jobs,35000.0,37249.0,0,full_time,2026-11-25 12:51:17+00:00,0,36124.5,49165.4445,False,2026-11-30
-5977567326,Data Analyst,Reed,"Leyland, Lancashire",United Kingdom,IT Jobs,57200.0,67600.0,0,full_time,2026-11-24 21:00:28+00:00,0,62400.0,84926.4,False,2026-11-30
-5946151428,Data Analyst,Oscar Associates  Limited,"London, UK",United Kingdom,IT Jobs,70000.0,70000.0,0,Unknown,2026-10-29 22:33:10+00:00,0,70000.0,95270.0,False,2026-11-30
-5977567293,Data Analyst,Harnham - Data & Analytics Recruitment,"Leicestershire, East Midlands",United Kingdom,IT Jobs,30000.0,37000.0,0,full_time,2026-11-24 21:00:28+00:00,0,33500.0,45593.5,False,2026-11-30
-5968619543,Data Analyst,Nomia,"Waterloo, South East London",United Kingdom,IT Jobs,35168.13,35168.13,1,Unknown,2026-11-17 05:08:38+00:00,0,35168.13,47863.824929999995,False,2026-11-30
-5969090484,Data Analyst,SR2,"London, UK",United Kingdom,IT Jobs,130000.0,156000.0,0,full_time,2026-11-17 14:03:17+00:00,0,143000.0,194623.0,False,2026-11-30
-5979655558,Data Analyst,Arcas Technology Ltd,"Moorgate, Central London",United Kingdom,IT Jobs,45000.0,50000.0,0,full_time,2026-11-26 13:17:30+00:00,3,47500.0,64647.5,False,2026-11-30
-5979979796,Data Analyst,Everywhen,UK,United Kingdom,"PR, Advertising & Marketing Jobs",36957.85,36957.85,1,Unknown,2026-11-26 19:20:22+00:00,0,36957.85,50299.63385,False,2026-11-30
-5943784595,Data Analyst,Morson Edge,"London, UK",United Kingdom,IT Jobs,50000.0,50000.0,0,Unknown,2026-10-27 22:23:29+00:00,4,50000.0,68050.0,False,2026-11-30
-5976256911,Data Analyst,Network IT,"Balsall Heath, Birmingham",United Kingdom,IT Jobs,37000.0,46500.0,0,full_time,2026-11-23 16:55:53+00:00,1,41750.0,56821.75,False,2026-11-30
-5980857347,Data Analyst,Everywhen,UK,United Kingdom,IT Jobs,39047.78,39047.78,1,full_time,2026-11-27 14:59:56+00:00,0,39047.78,53144.02858,False,2026-11-30
-5982519884,Data Analyst,Office for Students,"Bristol, South West England",United Kingdom,IT Jobs,38781.0,39714.0,0,full_time,2026-11-29 09:52:12+00:00,0,39247.5,53415.847499999996,False,2026-11-30
+5932121467,Respiratory Therapist Data Analyst,Medical City Healthcare,"Buckingham, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 07:35:36+00:00,0,100500.0,100500.0,False,2026-12-07
+5931962908,Respiratory Therapist Data Analyst,Medical City Healthcare,"Mesquite, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:24:55+00:00,0,100500.0,100500.0,False,2026-12-07
+5931960751,Respiratory Therapist Data Analyst,Medical City Healthcare,"Bedford, Tarrant County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:20:43+00:00,0,100500.0,100500.0,False,2026-12-07
+5931988161,Respiratory Therapist Data Analyst,Medical City Healthcare,"Northlake, Denton County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:53:11+00:00,0,100500.0,100500.0,False,2026-12-07
+5931972236,Respiratory Therapist Data Analyst,Medical City Healthcare,"Flower Mound, Denton County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:41:02+00:00,0,100500.0,100500.0,False,2026-12-07
+5949290979,Respiratory Therapist Data Analyst,Medical City Healthcare,"Irving, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 08:14:12+00:00,0,100500.0,100500.0,False,2026-12-07
+5931961985,Respiratory Therapist Data Analyst,Medical City Healthcare,"Prosper, Collin County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:22:44+00:00,0,100500.0,100500.0,False,2026-12-07
+5931971092,Respiratory Therapist Data Analyst,Medical City Healthcare,"Plano, Collin County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:40:00+00:00,0,100500.0,100500.0,False,2026-12-07
+5931975364,Respiratory Therapist Data Analyst,Medical City Healthcare,"Lake Dallas, Denton County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:43:37+00:00,0,100500.0,100500.0,False,2026-12-07
+5949262622,Respiratory Therapist Data Analyst,Medical City Healthcare,"Coppell, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 07:46:44+00:00,0,100500.0,100500.0,False,2026-12-07
+5931972584,Respiratory Therapist Data Analyst,Medical City Healthcare,"Euless, Tarrant County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:41:23+00:00,0,100500.0,100500.0,False,2026-12-07
+5949341886,Respiratory Therapist Data Analyst,Medical City Healthcare,"Decatur, Wise County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 08:38:15+00:00,0,100500.0,100500.0,False,2026-12-07
+5931989965,Respiratory Therapist Data Analyst,Medical City Healthcare,"Fort Worth, Tarrant County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:55:23+00:00,0,100500.0,100500.0,False,2026-12-07
+5949549337,Respiratory Therapist Data Analyst,Medical City Healthcare,"Richardson, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 11:37:54+00:00,0,100500.0,100500.0,False,2026-12-07
+5949334335,Respiratory Therapist Data Analyst,Medical City Healthcare,"Addison, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 08:34:59+00:00,0,100500.0,100500.0,False,2026-12-07
+5931961969,Respiratory Therapist Data Analyst,Medical City Healthcare,"Fairview, Collin County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:22:41+00:00,0,100500.0,100500.0,False,2026-12-07
+5949205123,Respiratory Therapist Data Analyst,Medical City Healthcare,"University Park, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 07:12:28+00:00,0,100500.0,100500.0,False,2026-12-07
+5970688398,Respiratory Therapist Data Analyst,Medical City Healthcare,"Sachse, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-18 13:37:22+00:00,0,100500.0,100500.0,False,2026-12-07
+5990337706,Data Analyst,CFS,"Wooster, Wayne County",United States,IT Jobs,116302.41,116302.41,1,Unknown,2026-12-04 21:23:25+00:00,0,116302.41,116302.41,False,2026-12-07
+5989800055,Data Visualization Analyst,Workada,"Huntsville, Madison County",United States,IT Jobs,46583.0,46583.0,1,Unknown,2026-12-04 11:49:32+00:00,3,46583.0,46583.0,False,2026-12-07
+5989809302,Data Visualization Analyst,Workada,"New Haven, New Haven County",United States,IT Jobs,49728.95,49728.95,1,Unknown,2026-12-04 11:57:06+00:00,3,49728.95,49728.95,False,2026-12-07
+5989784056,Data Visualization Analyst,Workada,"Charleston, Charleston County",United States,IT Jobs,48010.21,48010.21,1,Unknown,2026-12-04 11:38:14+00:00,3,48010.21,48010.21,False,2026-12-07
+5989832797,Data Visualization Analyst,Workada,"Greenville, Greenville County",United States,IT Jobs,48323.54,48323.54,1,Unknown,2026-12-04 12:18:01+00:00,3,48323.54,48323.54,False,2026-12-07
+5989820630,Data Visualization Analyst,Workada,"Allentown, Lehigh County",United States,IT Jobs,49491.02,49491.02,1,Unknown,2026-12-04 12:13:35+00:00,3,49491.02,49491.02,False,2026-12-07
+5992838169,Financial Management Data Analyst,Guidehouse,"Crystal, Arlington County",United States,Accounting & Finance Jobs,118968.05,118968.05,1,Unknown,2026-12-06 21:27:36+00:00,0,118968.05,118968.05,False,2026-12-07
+5992890276,Financial Management Data Analyst,Guidehouse,"Temple Hills, Prince George's County",United States,Accounting & Finance Jobs,105288.03,105288.03,1,Unknown,2026-12-06 23:22:41+00:00,0,105288.03,105288.03,False,2026-12-07
+5992890314,Financial Management Data Analyst,Guidehouse,"Crystal, Arlington County",United States,Accounting & Finance Jobs,128804.78,128804.78,1,Unknown,2026-12-06 23:22:41+00:00,0,128804.78,128804.78,False,2026-12-07
+5992889957,Financial Management Data Analyst,Guidehouse,"Pimmit, Fairfax County",United States,Accounting & Finance Jobs,146058.39,146058.39,1,Unknown,2026-12-06 23:22:35+00:00,0,146058.39,146058.39,False,2026-12-07
+5992836851,Financial Management Data Analyst,Guidehouse,"Rosslyn, Arlington County",United States,Accounting & Finance Jobs,147234.69,147234.69,1,Unknown,2026-12-06 21:27:23+00:00,0,147234.69,147234.69,False,2026-12-07
+5992890185,Data Analyst (Dashboard Developer),Guidehouse,"Crystal, Arlington County",United States,IT Jobs,111289.19,111289.19,1,Unknown,2026-12-06 23:22:40+00:00,0,111289.19,111289.19,False,2026-12-07
+5992838165,Financial Management Data Analyst,Guidehouse,"Pimmit, Fairfax County",United States,Accounting & Finance Jobs,158135.36,158135.36,1,Unknown,2026-12-06 21:27:35+00:00,0,158135.36,158135.36,False,2026-12-07
+5992890381,Data Analyst (Dashboard Developer),Guidehouse,"Crystal, Arlington County",United States,IT Jobs,125222.37,125222.37,1,Unknown,2026-12-06 23:22:45+00:00,0,125222.37,125222.37,False,2026-12-07
+5862367257,Business Data Analyst,"Levi, Ray & Shoup",US,United States,IT Jobs,104420.27,104420.27,1,full_time,2026-08-30 13:18:28+00:00,0,104420.27,104420.27,False,2026-12-07
+5989803416,Data Analyst (Tableau & Power BI),Workada,"Durham, Durham County",United States,IT Jobs,57978.85,57978.85,1,Unknown,2026-12-04 11:51:29+00:00,3,57978.85,57978.85,False,2026-12-07
+5863092661,Business Data Analyst,"Levi, Ray & Shoup","Bedford, Tarrant County",United States,IT Jobs,134470.5,134470.5,1,full_time,2026-08-31 13:19:05+00:00,1,134470.5,134470.5,False,2026-12-07
+5992769510,Senior Data Analyst,Pinnacle Technical Resources,"Fort Worth, Tarrant County",United States,IT Jobs,108160.0,114400.0,0,full_time,2026-12-06 19:40:33+00:00,1,111280.0,111280.0,False,2026-12-07
+5992770020,Senior Data Analyst,Pinnacle Technical Resources,"Fort Worth, Tarrant County",United States,IT Jobs,182871.5,182871.5,1,full_time,2026-12-06 19:40:38+00:00,0,182871.5,182871.5,False,2026-12-07
+5992855152,Statistical Data Analyst,CYNET SYSTEMS,"Rensselaer, Rensselaer County",United States,IT Jobs,39520.0,49920.0,0,part_time,2026-12-06 22:43:17+00:00,1,44720.0,44720.0,False,2026-12-07
+5940795484,Data Analyst Lead,Experity,"Illinois, US",United States,IT Jobs,58957.23,58957.23,1,full_time,2026-10-24 15:02:26+00:00,0,58957.23,58957.23,False,2026-12-07
+5935549171,Data Analyst-AVP,Barclays,"Whippany, Morris County",United States,IT Jobs,154673.67,154673.67,1,full_time,2026-10-20 11:46:12+00:00,1,154673.67,154673.67,False,2026-12-07
+5869482036,Risk Data Analyst,Bill.com,"Elkins Park, Montgomery County",United States,IT Jobs,139620.12,139620.12,1,full_time,2026-09-03 14:31:05+00:00,0,139620.12,139620.12,False,2026-12-07
+5869482108,Risk Data Analyst,Bill.com,"Grand Central, Manhattan",United States,IT Jobs,132762.0,132762.0,1,full_time,2026-09-03 14:31:32+00:00,0,132762.0,132762.0,False,2026-12-07
+5869481772,Risk Data Analyst,Bill.com,"Hayes Valley, San Francisco",United States,IT Jobs,123701.18,123701.18,1,full_time,2026-09-03 14:28:51+00:00,0,123701.18,123701.18,False,2026-12-07
+5869482117,Risk Data Analyst,Bill.com,"Campbell, Santa Clara County",United States,IT Jobs,121612.76,121612.76,1,full_time,2026-09-03 14:31:32+00:00,0,121612.76,121612.76,False,2026-12-07
+5869482109,Risk Data Analyst,Bill.com,"Textile Finance, Los Angeles County",United States,IT Jobs,122346.8,122346.8,1,full_time,2026-09-03 14:31:32+00:00,0,122346.8,122346.8,False,2026-12-07
+5869482141,Risk Data Analyst,Bill.com,"Bee Cave, Travis County",United States,IT Jobs,106396.53,106396.53,1,full_time,2026-09-03 14:31:33+00:00,0,106396.53,106396.53,False,2026-12-07
+5869482157,Risk Data Analyst,Bill.com,"Highland Park, Dallas",United States,IT Jobs,113215.0,113215.0,1,full_time,2026-09-03 14:31:33+00:00,0,113215.0,113215.0,False,2026-12-07
+5869482055,Risk Data Analyst,Bill.com,US,United States,IT Jobs,91557.34,91557.34,1,full_time,2026-09-03 14:31:06+00:00,0,91557.34,91557.34,False,2026-12-07
+5869482008,Risk Data Analyst,Bill.com,"Schiller Park, Cook County",United States,IT Jobs,122971.8,122971.8,1,full_time,2026-09-03 14:31:05+00:00,0,122971.8,122971.8,False,2026-12-07
+5869481602,Risk Data Analyst,Bill.com,"San Diego, San Diego County",United States,IT Jobs,131917.53,131917.53,1,full_time,2026-09-03 14:28:22+00:00,0,131917.53,131917.53,False,2026-12-07
+4686704238,Data Analyst,Unknown,"Thiruvananthapuram, Kerala",India,IT Jobs,,,0,Unknown,2024-05-10 07:38:46+00:00,0,,,True,2026-12-07
+5990296046,Data Analyst,Entain India,"Hyderabad, Telangana",India,IT Jobs,,,0,Unknown,2026-12-05 07:23:27+00:00,0,,,True,2026-12-07
+5930601927,Data Analyst,GoTymeX,India,India,IT Jobs,,,0,full_time,2026-10-16 17:44:37+00:00,0,,,True,2026-12-07
+5912922283,Data Analyst,Mrsool,India,India,IT Jobs,,,0,full_time,2026-10-06 02:18:21+00:00,0,,,True,2026-12-07
+5986633954,Data Analyst,Acme Services Private Limited,"Richmond Town, Bangalore",India,IT Jobs,1900000.0,2000000.0,0,Unknown,2026-12-03 00:27:21+00:00,2,1950000.0,20475.0,False,2026-12-07
+5969568911,Data Analyst,Eurofins GSC IT DC,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-11-18 06:48:50+00:00,0,,,True,2026-12-07
+5986637553,DATA ANALYST,Training Basket,"Palla, North West Delhi",India,IT Jobs,20000.0,30000.0,0,Unknown,2026-12-03 00:50:30+00:00,1,25000.0,262.5,False,2026-12-07
+5983734064,Data Analyst,Smiths Detection,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-12-01 07:05:49+00:00,2,,,True,2026-12-07
+5819873638,Data Analyst/ Senior Data Analyst,Dynata,"Noida, Ghaziabad",India,IT Jobs,,,0,full_time,2026-07-29 20:47:45+00:00,1,,,True,2026-12-07
+5987275019,Data Analyst / Senior Data Analyst,Rhythm Innovations,"Bhubaneswar, Khordha",India,IT Jobs,,,0,full_time,2026-12-03 10:24:51+00:00,1,,,True,2026-12-07
+1993882092,Data Analyst,SveltetechTechnologies Pvt Ltd,"Delhi, India",India,IT Jobs,0.0,300000.0,0,full_time,2021-02-15 04:27:43+00:00,1,150000.0,1575.0,False,2026-12-07
+5146507084,Data Analyst,Amicus Therapeutics,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2025-04-16 01:41:37+00:00,0,,,True,2026-12-07
+4514376622,Data Analyst,Qrata,"Delhi, India",India,IT Jobs,1000000.0,1200000.0,0,full_time,2024-01-07 15:08:07+00:00,0,1100000.0,11550.0,False,2026-12-07
+5744868780,Data Analyst,Amicus India,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-05-30 02:27:15+00:00,0,,,True,2026-12-07
+5981276180,Data Analyst,Vitrina.AI,"Mumbai, Maharashtra",India,IT Jobs,,,0,Unknown,2026-11-28 09:20:57+00:00,0,,,True,2026-12-07
+4514376189,Data Analyst,Qrata,"Delhi, India",India,IT Jobs,800000.0,1300000.0,0,full_time,2024-01-07 15:07:49+00:00,0,1050000.0,11025.0,False,2026-12-07
+5963443116,Data Analyst,Acurus Solutions,"Royapettah, Chennai",India,IT Jobs,,,0,Unknown,2026-11-12 22:09:13+00:00,1,,,True,2026-12-07
+4966721625,Data Analyst,Fatakpay,India,India,IT Jobs,800000.0,1500000.0,0,full_time,2024-12-07 13:03:54+00:00,0,1150000.0,12075.0,False,2026-12-07
+1171509680,Data Analyst,Malaysian Global Innovation and Creativity Centre,India,India,IT Jobs,500000.0,1000000.0,0,full_time,2019-06-05 21:12:29+00:00,0,750000.0,7875.000000000001,False,2026-12-07
+5727098377,Data Analyst,Navrang HR Solutions,"Surat, Gujarat",India,IT Jobs,2880000.0,3600000.0,0,full_time,2026-05-13 01:59:29+00:00,4,3240000.0,34020.0,False,2026-12-07
+1712428599,Data Analyst,Namaste Credit,"Bangalore, Karnataka",India,IT Jobs,500000.0,1000000.0,0,full_time,2020-09-19 01:45:32+00:00,0,750000.0,7875.000000000001,False,2026-12-07
+5503836577,Data Analyst,NAVVYASA CONSULTING PRIVATE LIMITED,India,India,IT Jobs,,,0,full_time,2025-11-20 00:58:08+00:00,2,,,True,2026-12-07
+5919356989,Data Analyst,The Simpsons,India,India,IT Jobs,,,0,full_time,2026-10-08 22:04:53+00:00,1,,,True,2026-12-07
+5977109788,Data Analyst,FE fundinfo,"Chennai, Tamil Nadu",India,Accounting & Finance Jobs,,,0,full_time,2026-11-24 18:21:13+00:00,0,,,True,2026-12-07
+5503284671,Data Analyst,Intelliatx Therapeutics,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2025-11-19 22:19:09+00:00,0,,,True,2026-12-07
+5889560006,Data Analyst,MedTourEasy,India,India,IT Jobs,600000.0,600000.0,0,full_time,2026-09-18 21:52:19+00:00,0,600000.0,6300.0,False,2026-12-07
+4993547435,Data Analyst,RegisterKaro,India,India,IT Jobs,400000.0,1000000.0,0,full_time,2025-01-01 11:53:10+00:00,1,700000.0,7350.000000000001,False,2026-12-07
+5989783492,Data Analyst,India’s first online school,"Bangalore, Karnataka",India,Teaching Jobs,,,0,full_time,2026-12-04 22:07:50+00:00,0,,,True,2026-12-07
+2500155500,Data Analyst,Reality Premedia Services Pvt Ltd,"Pune, Maharashtra",India,IT Jobs,0.0,800000.0,0,full_time,2021-09-29 05:01:45+00:00,4,400000.0,4200.0,False,2026-12-07
+5882775660,Data Analyst,Ecolab,India,India,Sales Jobs,,,0,full_time,2026-09-13 21:42:16+00:00,0,,,True,2026-12-07
+5532438214,Data Analyst,Sagility,India,India,IT Jobs,,,0,full_time,2025-12-07 22:44:33+00:00,0,,,True,2026-12-07
+5923259874,Data Analyst,Indium Software,India,India,IT Jobs,250000.0,800000.0,0,full_time,2026-10-11 16:59:57+00:00,2,525000.0,5512.5,False,2026-12-07
+4855397054,data analyst,Epik Solutions,India,India,IT Jobs,50000.0,700000.0,0,full_time,2024-09-07 11:25:36+00:00,0,375000.0,3937.5000000000005,False,2026-12-07
+2853927974,Data Analyst,Multi Recruit,"Bangalore, Karnataka",India,IT Jobs,1200000.0,1400000.0,0,full_time,2022-01-30 04:34:26+00:00,0,1300000.0,13650.0,False,2026-12-07
+5727143467,Data Analyst,Mantras2Success,"Ahmedabad, Gujarat",India,IT Jobs,500000.0,900000.0,0,full_time,2026-05-13 02:04:45+00:00,2,700000.0,7350.000000000001,False,2026-12-07
+5336689191,Data Analyst,EWU,"Coimbatore, Tamil Nadu",India,IT Jobs,400000.0,700000.0,0,full_time,2025-08-04 05:33:07+00:00,2,550000.0,5775.0,False,2026-12-07
+2433361449,Data Analyst,MSMEx,"Mumbai, Maharashtra",India,IT Jobs,0.0,1200000.0,0,full_time,2021-09-05 02:42:02+00:00,0,600000.0,6300.0,False,2026-12-07
+2449398766,Data Analyst,Syrencloud,"Hyderabad, Telangana",India,IT Jobs,0.0,800000.0,0,full_time,2021-09-11 02:17:17+00:00,1,400000.0,4200.0,False,2026-12-07
+2890608757,Data Analyst,Fragma Data Systems,India,India,IT Jobs,600000.0,800000.0,0,full_time,2022-02-12 04:45:18+00:00,3,700000.0,7350.000000000001,False,2026-12-07
+4686704927,Data Analyst,Unknown,"Vadodara, Gujarat",India,IT Jobs,,,0,Unknown,2024-05-10 07:38:51+00:00,1,,,True,2026-12-07
+5963447811,Data Analyst,Zypp Electric,India,India,IT Jobs,,,0,Unknown,2026-11-12 22:11:24+00:00,2,,,True,2026-12-07
+5987239980,Data Analyst,ascendion,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-12-03 09:43:44+00:00,0,,,True,2026-12-07
+4715697356,Data analyst,Sadup Softech,"Bangalore, Karnataka",India,IT Jobs,1200000.0,1500000.0,0,full_time,2024-06-01 09:41:50+00:00,5,1350000.0,14175.0,False,2026-12-07
+5800765376,Data Analyst,Jetking Technologies Private Limited,"Noida, Ghaziabad",India,IT Jobs,20000.0,25000.0,0,Unknown,2026-07-15 10:21:31+00:00,4,22500.0,236.25000000000003,False,2026-12-07
+2403881225,Data Analyst,Multi Recruit,"Bangalore, Karnataka",India,IT Jobs,500000.0,1500000.0,0,full_time,2021-08-24 22:37:13+00:00,1,1000000.0,10500.0,False,2026-12-07
+2539490267,Data Analyst,Graphene Services Pte Ltd,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2021-10-13 05:52:44+00:00,0,,,True,2026-12-07
+5681009000,Data Analyst,Wissen Technology,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-03-28 11:28:26+00:00,3,,,True,2026-12-07
+5814494533,Data Analyst,EXL,"Pune, Maharashtra",India,IT Jobs,,,0,full_time,2026-07-25 03:27:49+00:00,3,,,True,2026-12-07
+5961897574,Data Analyst,Akido,"Chennai, Tamil Nadu",India,IT Jobs,,,0,Unknown,2026-11-11 22:28:16+00:00,3,,,True,2026-12-07
+5602825903,Data Analyst,Hunarstreet Technologies Pvt Ltd,"Vadodara, Gujarat",India,IT Jobs,600000.0,800000.0,0,full_time,2026-01-28 11:24:00+00:00,0,700000.0,7350.000000000001,False,2026-12-07
+5916869103,Data Analyst,Hudson Data,India,India,IT Jobs,900000.0,1200000.0,0,full_time,2026-10-07 16:37:37+00:00,0,1050000.0,11025.0,False,2026-12-07
+5982722489,Data Analyst,GE Vernova,"Chennai, Tamil Nadu",India,IT Jobs,,,0,full_time,2026-11-29 22:20:09+00:00,1,,,True,2026-12-07
+5964774530,Data Analyst,Fam,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-11-13 22:20:16+00:00,0,,,True,2026-12-07
+5986465881,Data Analyst,Mykaarma,"Noida, Ghaziabad",India,IT Jobs,,,0,full_time,2026-12-02 22:10:32+00:00,0,,,True,2026-12-07
+5982438516,Data Analyst,GE Vernova,"Chennai, Tamil Nadu",India,IT Jobs,,,0,Unknown,2026-11-29 12:43:25+00:00,1,,,True,2026-12-07
+5986473827,Data Analyst,BP,India,India,IT Jobs,,,0,full_time,2026-12-02 22:17:19+00:00,0,,,True,2026-12-07
+5882729136,Data Analyst,Target,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-09-13 21:13:17+00:00,0,,,True,2026-12-07
+1186076365,Data Analyst,The Smart Cube,"Noida, Ghaziabad",India,IT Jobs,200000.0,500000.0,0,full_time,2019-06-20 23:29:15+00:00,0,350000.0,3675.0000000000005,False,2026-12-07
+5732584180,Data Analyst,Acura Solution,India,India,IT Jobs,,,0,full_time,2026-05-18 02:08:37+00:00,1,,,True,2026-12-07
+2953661450,Data Analyst,Falcon Autotech,"Noida, Ghaziabad",India,IT Jobs,400000.0,700000.0,0,full_time,2022-03-08 05:06:27+00:00,4,550000.0,5775.0,False,2026-12-07
+2177266370,Data Analyst,Marktine,"Bangalore, Karnataka",India,IT Jobs,0.0,1500000.0,0,full_time,2021-05-11 13:01:41+00:00,4,750000.0,7875.000000000001,False,2026-12-07
+5607196899,Data Analyst,QAgile Services,India,India,IT Jobs,300000.0,500000.0,0,full_time,2026-01-31 11:30:48+00:00,4,400000.0,4200.0,False,2026-12-07
+5520630121,Data Analyst,Jobdost,"Mangalore, Dakshin Kannada",India,IT Jobs,800000.0,1000000.0,0,full_time,2025-12-01 04:52:26+00:00,1,900000.0,9450.0,False,2026-12-07
+4801598617,Data Analyst,Intercept Pharmaceuticals,"Bangalore, Karnataka",India,Scientific & QA Jobs,,,0,full_time,2024-07-31 03:18:00+00:00,0,,,True,2026-12-07
+3679469504,Data Analyst,Indium Software,"Bangalore, Karnataka",India,IT Jobs,100000.0,1500000.0,0,full_time,2022-11-11 06:35:47+00:00,5,800000.0,8400.0,False,2026-12-07
+4344577959,Data Analyst,Jobdost,"Delhi, India",India,"Energy, Oil & Gas Jobs",100000.0,600000.0,0,full_time,2023-10-02 13:22:26+00:00,0,350000.0,3675.0000000000005,False,2026-12-07
+4547502405,Data analyst,Cadila Zydus healthcare pvt ltd,India,India,IT Jobs,700000.0,1000000.0,0,full_time,2024-01-28 15:26:17+00:00,1,850000.0,8925.0,False,2026-12-07
+2398472037,Data Analyst,Azent Overseas,"Mumbai, Maharashtra",India,Accounting & Finance Jobs,0.0,700000.0,0,full_time,2021-08-21 21:23:03+00:00,1,350000.0,3675.0000000000005,False,2026-12-07
+2346068207,Data Analyst,Impact Guru,"Mumbai, Maharashtra",India,IT Jobs,300000.0,900000.0,0,full_time,2021-07-28 21:11:50+00:00,0,600000.0,6300.0,False,2026-12-07
+3025811339,Data Analyst,Srijan Technologies,India,India,IT Jobs,0.0,1200000.0,0,full_time,2022-04-05 05:16:09+00:00,1,600000.0,6300.0,False,2026-12-07
+2631733820,Data Analyst,MedCords,"Kota, Rajasthan",India,IT Jobs,0.0,250000.0,0,full_time,2021-11-11 04:22:56+00:00,2,125000.0,1312.5,False,2026-12-07
+1171507526,Data Analyst,Ingrainhub,"Bangalore, Karnataka",India,IT Jobs,300000.0,1200000.0,0,full_time,2019-06-05 21:12:09+00:00,4,750000.0,7875.000000000001,False,2026-12-07
+1155089882,Data Analyst,TechNex Technologies Private Limited,"Pune, Maharashtra",India,Admin Jobs,,,0,full_time,2019-05-17 21:02:48+00:00,0,,,True,2026-12-07
+1186010488,Data Analyst,Dotball Interactive Private Limited,"Bangalore, Karnataka",India,IT Jobs,300000.0,600000.0,0,full_time,2019-06-20 21:36:33+00:00,2,450000.0,4725.0,False,2026-12-07
+2577819167,Data Analyst,zyoin,"Bangalore, Karnataka",India,IT Jobs,500000.0,2100000.0,0,full_time,2021-10-26 04:51:56+00:00,1,1300000.0,13650.0,False,2026-12-07
+2653476396,Data Analyst,CIEL HR Services,"Bangalore, Karnataka",India,IT Jobs,0.0,1500000.0,0,full_time,2021-11-18 04:24:02+00:00,1,750000.0,7875.000000000001,False,2026-12-07
+3801594068,Data Analyst,Talent500 by ANSR,"Bangalore, Karnataka",India,IT Jobs,1000000.0,3000000.0,0,full_time,2022-12-26 06:16:30+00:00,0,2000000.0,21000.0,False,2026-12-07
+3189580389,Data Analyst,Beauto Systems Private Limited,India,India,IT Jobs,100000.0,500000.0,0,full_time,2022-06-02 06:13:33+00:00,5,300000.0,3150.0,False,2026-12-07
+2821621318,Data Analyst,Humanitus Learning Science and Consultancy Pvt Limited,India,India,IT Jobs,500000.0,700000.0,0,full_time,2022-01-18 04:28:04+00:00,0,600000.0,6300.0,False,2026-12-07
+1171509599,Data Analyst,Rocket Kommerce,"Bangalore, Karnataka",India,IT Jobs,500000.0,800000.0,0,full_time,2019-06-05 21:12:28+00:00,0,650000.0,6825.0,False,2026-12-07
+5604419908,Data Analyst,Talent Pro,"Mumbai, Maharashtra",India,IT Jobs,800000.0,1200000.0,0,full_time,2026-01-29 11:29:14+00:00,2,1000000.0,10500.0,False,2026-12-07
+4874338703,Data Analyst,Pluginlive,"Mumbai, Maharashtra",India,Accounting & Finance Jobs,1000000.0,2000000.0,0,full_time,2024-09-24 11:44:30+00:00,0,1500000.0,15750.000000000002,False,2026-12-07
+4411060128,Data Analyst,Stanza Living,India,India,IT Jobs,600000.0,900000.0,0,full_time,2023-11-03 14:48:03+00:00,0,750000.0,7875.000000000001,False,2026-12-07
+5211779275,Data Analyst,Wissen Technology,"Mumbai, Maharashtra",India,IT Jobs,,,0,full_time,2025-05-23 06:51:59+00:00,4,,,True,2026-12-07
+5531896486,Data Analyst,Peak Hire Solutions,"Bangalore, Karnataka",India,IT Jobs,800000.0,1100000.0,0,full_time,2025-12-07 05:40:05+00:00,2,950000.0,9975.0,False,2026-12-07
+5314053973,Data Analyst,Fisdom,"Bangalore, Karnataka",India,IT Jobs,100000.0,100000.0,0,full_time,2025-07-21 05:27:56+00:00,0,100000.0,1050.0,False,2026-12-07
+5294954886,Data Analyst,Multi Recruit,"Bangalore, Karnataka",India,IT Jobs,650000.0,850000.0,0,full_time,2025-07-10 05:24:09+00:00,2,750000.0,7875.000000000001,False,2026-12-07
+4282822424,Data Analyst,Recro,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2023-08-29 13:12:02+00:00,2,,,True,2026-12-07
+5822435697,Data Analyst,EXL,India,India,IT Jobs,,,0,full_time,2026-07-31 20:54:40+00:00,1,,,True,2026-12-07
+5778444152,Data Analyst,Tribute Technology,"Hussainialam, Hyderabad",India,IT Jobs,,,0,full_time,2026-06-27 07:29:56+00:00,0,,,True,2026-12-07
+5903797679,Data Analyst,Tap Invest,"Bangalore, Karnataka",India,IT Jobs,300000.0,500000.0,0,full_time,2026-09-30 16:21:55+00:00,0,400000.0,4200.0,False,2026-12-07
+5916925170,Data Analyst,Ayoconnect Technology,India,India,IT Jobs,400000.0,1000000.0,0,full_time,2026-10-07 16:52:50+00:00,0,700000.0,7350.000000000001,False,2026-12-07
+5916892605,Data Analyst,Grubbrr systems Pvt Ltd,"Ahmedabad, Gujarat",India,IT Jobs,300000.0,900000.0,0,full_time,2026-10-07 16:42:14+00:00,0,600000.0,6300.0,False,2026-12-07
+5918845492,Data Analyst,Vector Labs Tech,India,India,IT Jobs,1200000.0,2100000.0,0,full_time,2026-10-08 16:41:13+00:00,1,1650000.0,17325.0,False,2026-12-07
+5923278192,Data Analyst,PayU,"Gurgaon, Haryana",India,IT Jobs,700000.0,1500000.0,0,full_time,2026-10-11 17:40:42+00:00,0,1100000.0,11550.0,False,2026-12-07
+5925676148,Data Analyst,Millions Advisory,"Pune, Maharashtra",India,IT Jobs,500000.0,1700000.0,0,full_time,2026-10-13 16:59:38+00:00,4,1100000.0,11550.0,False,2026-12-07
+5925676275,Data Analyst,Yulu Bikes,"Bangalore, Karnataka",India,IT Jobs,700000.0,1200000.0,0,full_time,2026-10-13 16:59:51+00:00,2,950000.0,9975.0,False,2026-12-07
+5780531648,Data Analyst,Tribute Technology,"Hyderabad, Telangana",India,IT Jobs,,,0,full_time,2026-06-29 02:40:35+00:00,0,,,True,2026-12-07
+5953121425,Data Analyst,Happiest Resume,India,India,Admin Jobs,100000.0,300000.0,0,full_time,2026-11-04 21:20:33+00:00,0,200000.0,2100.0,False,2026-12-07
+5955806099,Data Analyst,Consolidated Analytics,"Chennai, Tamil Nadu",India,Hospitality & Catering Jobs,,,0,full_time,2026-11-06 22:01:11+00:00,0,,,True,2026-12-07
+5989790754,Data Analyst,Workada,"Boulder, Boulder County",United States,IT Jobs,59851.59,59851.59,1,Unknown,2026-12-04 11:43:07+00:00,3,59851.59,59851.59,False,2026-12-07
+5990506191,Data Analyst (Tableau),Workada,"Toledo, Lucas County",United States,IT Jobs,57027.25,57027.25,1,Unknown,2026-12-04 23:53:10+00:00,3,57027.25,57027.25,False,2026-12-07
+5990039739,Data Analyst (Tableau),Workada,"Albany, Albany County",United States,IT Jobs,60124.36,60124.36,1,Unknown,2026-12-04 17:49:57+00:00,3,60124.36,60124.36,False,2026-12-07
+5984049324,Lead Data Analyst,Govcio LLC,"Fort George G Meade, Anne Arundel County",United States,IT Jobs,144000.0,144000.0,0,Unknown,2026-12-01 01:29:28+00:00,0,144000.0,144000.0,False,2026-12-07
+5989782590,Data Analyst (Tableau & Power BI),Workada,"Sacramento, Sacramento County",United States,IT Jobs,60397.17,60397.17,1,Unknown,2026-12-04 11:37:02+00:00,3,60397.17,60397.17,False,2026-12-07
+5990043188,Data Analyst (Tableau & Power BI),Workada,"Stamford, Fairfield County",United States,IT Jobs,63201.71,63201.71,1,Unknown,2026-12-04 17:53:56+00:00,3,63201.71,63201.71,False,2026-12-07
+5989797992,Data Analyst (Tableau & Power BI),Workada,"Huntsville, Madison County",United States,IT Jobs,55189.27,55189.27,1,Unknown,2026-12-04 11:47:53+00:00,3,55189.27,55189.27,False,2026-12-07
+5989820485,Data Analyst (Tableau & Power BI),Workada,"Atlanta, Fulton County",United States,IT Jobs,55916.29,55916.29,1,Unknown,2026-12-04 12:13:26+00:00,3,55916.29,55916.29,False,2026-12-07
+5992889730,Data Analyst,Guidehouse,"Madison, Madison County",United States,IT Jobs,103253.55,103253.55,1,Unknown,2026-12-06 23:22:30+00:00,0,103253.55,103253.55,False,2026-12-07
+5984351062,Sr Data Analyst,Mom's Meals,"Ankeny, Polk County",United States,IT Jobs,150374.08,150374.08,1,full_time,2026-12-01 04:32:36+00:00,0,150374.08,150374.08,False,2026-12-07
+5990959664,Data Analyst (Tableau),Workada,"Richmond, Richmond County",United States,IT Jobs,56652.3,56652.3,1,Unknown,2026-12-05 05:41:08+00:00,3,56652.3,56652.3,False,2026-12-07
+5990024462,Data Analyst (Tableau),Workada,"Providence, Providence County",United States,IT Jobs,58687.41,58687.41,1,Unknown,2026-12-04 17:38:21+00:00,3,58687.41,58687.41,False,2026-12-07
+5934493998,Cryptocurrency Data Analyst,Medical City Healthcare,"Fort Worth, Tarrant County",United States,Accounting & Finance Jobs,86000.0,128000.0,0,Unknown,2026-10-19 15:04:02+00:00,0,107000.0,107000.0,False,2026-12-07
+5990961426,Data Analyst (Tableau & Power BI),Workada,US,United States,IT Jobs,56541.6,56541.6,1,Unknown,2026-12-05 05:43:09+00:00,3,56541.6,56541.6,False,2026-12-07
+5992836845,Senior Data Analyst,Guidehouse,"Tysons Corner, Fairfax County",United States,IT Jobs,146605.3,146605.3,1,Unknown,2026-12-06 21:27:22+00:00,0,146605.3,146605.3,False,2026-12-07
+5992738224,Aeronautical Data Analyst,Leidos,"North Springfield, Fairfax County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:03:24+00:00,0,110500.0,110500.0,False,2026-12-07
+5992738039,Aeronautical Data Analyst,Leidos,"Temple Hills, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:00:41+00:00,0,110500.0,110500.0,False,2026-12-07
+5992738118,Aeronautical Data Analyst,Leidos,"Avondale, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:01:46+00:00,0,110500.0,110500.0,False,2026-12-07
+5992738524,Aeronautical Data Analyst,Leidos,"Annandale, Fairfax County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:11:37+00:00,0,110500.0,110500.0,False,2026-12-07
+5992738601,Aeronautical Data Analyst,Leidos,"Mount Rainier, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:13:41+00:00,0,110500.0,110500.0,False,2026-12-07
+5992738287,Aeronautical Data Analyst,Leidos,"Bladensburg, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:04:11+00:00,0,110500.0,110500.0,False,2026-12-07
+5992737348,Aeronautical Data Analyst,Leidos,"White Plains, Charles County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 18:50:47+00:00,0,110500.0,110500.0,False,2026-12-07
+5992737473,Aeronautical Data Analyst,Leidos,"Washington, D.C., US",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 18:56:26+00:00,0,110500.0,110500.0,False,2026-12-07
+5992737957,Aeronautical Data Analyst,Leidos,"Fort Belvoir, Fairfax County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 18:58:12+00:00,0,110500.0,110500.0,False,2026-12-07
+5992737910,Aeronautical Data Analyst,Leidos,"North College Park, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 18:56:59+00:00,0,110500.0,110500.0,False,2026-12-07
+5992737909,Aeronautical Data Analyst,Leidos,"Oxon Hill, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 18:56:57+00:00,0,110500.0,110500.0,False,2026-12-07
+5992741511,Aeronautical Data Analyst,Leidos,"Fort Washington, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:25:44+00:00,0,110500.0,110500.0,False,2026-12-07
+5992740548,Aeronautical Data Analyst,Leidos,"Lanham Seabrook, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:21:23+00:00,0,110500.0,110500.0,False,2026-12-07
+5992740317,Aeronautical Data Analyst,Leidos,"Beltsville, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:17:41+00:00,0,110500.0,110500.0,False,2026-12-07
+5992747518,Aeronautical Data Analyst,Leidos,"Riverdale, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 19:35:26+00:00,0,110500.0,110500.0,False,2026-12-07
+5992737336,Aeronautical Data Analyst,Leidos,"Greenbelt, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 18:47:21+00:00,0,110500.0,110500.0,False,2026-12-07
+5992875240,Aeronautical Data Analyst,Leidos,"Kettering, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 23:13:53+00:00,0,110500.0,110500.0,False,2026-12-07
+5992843425,Aeronautical Data Analyst,Leidos,"Clinton, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:37:43+00:00,0,110500.0,110500.0,False,2026-12-07
+5992843366,Aeronautical Data Analyst,Leidos,"Accokeek, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:36:20+00:00,0,110500.0,110500.0,False,2026-12-07
+5992844716,Aeronautical Data Analyst,Leidos,"Merrifield, Fairfax County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:49:47+00:00,0,110500.0,110500.0,False,2026-12-07
+5992834717,Aeronautical Data Analyst,Leidos,"Engleside, Fairfax County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:15:34+00:00,0,110500.0,110500.0,False,2026-12-07
+5992835698,Aeronautical Data Analyst,Leidos,"Upper Marlboro, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:22:28+00:00,0,110500.0,110500.0,False,2026-12-07
+5992836055,Aeronautical Data Analyst,Leidos,"Baileys Crossroads, Fairfax County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:23:44+00:00,0,110500.0,110500.0,False,2026-12-07
+5992836459,Aeronautical Data Analyst,Leidos,"Glenn Dale, Prince George's County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:25:44+00:00,0,110500.0,110500.0,False,2026-12-07
+5992843188,Aeronautical Data Analyst,Leidos,"Lorton, Fairfax County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:32:56+00:00,0,110500.0,110500.0,False,2026-12-07
+5992836761,Aeronautical Data Analyst,Leidos,"Crystal, Arlington County",United States,IT Jobs,96000.0,125000.0,0,Unknown,2026-12-06 21:26:58+00:00,0,110500.0,110500.0,False,2026-12-07
+5931960058,Respiratory Therapist Data Analyst,Medical City Healthcare,"Allen, Collin County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:19:00+00:00,0,100500.0,100500.0,False,2026-12-07
+5931960264,Respiratory Therapist Data Analyst,Medical City Healthcare,"The Colony, Denton County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:19:26+00:00,0,100500.0,100500.0,False,2026-12-07
+5949197644,Respiratory Therapist Data Analyst,Medical City Healthcare,"St Paul, Collin County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 07:10:29+00:00,0,100500.0,100500.0,False,2026-12-07
+5949196872,Respiratory Therapist Data Analyst,Medical City Healthcare,"Rowlett, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 07:10:18+00:00,0,100500.0,100500.0,False,2026-12-07
+5931960148,Respiratory Therapist Data Analyst,Medical City Healthcare,"Farmers Branch, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:19:10+00:00,0,100500.0,100500.0,False,2026-12-07
+5931958032,Respiratory Therapist Data Analyst,Medical City Healthcare,"Grapevine, Tarrant County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:17:04+00:00,0,100500.0,100500.0,False,2026-12-07
+5949272578,Respiratory Therapist Data Analyst,Medical City Healthcare,"Little Elm, Denton County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-01 08:00:48+00:00,0,100500.0,100500.0,False,2026-12-07
+5954445862,Respiratory Therapist Data Analyst,Medical City Healthcare,"Mckinney, Collin County",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-11-05 11:02:15+00:00,0,100500.0,100500.0,False,2026-12-07
+5931989583,Respiratory Therapist Data Analyst,Medical City Healthcare,"Grand Prairie, Dallas",United States,Healthcare & Nursing Jobs,91000.0,110000.0,0,Unknown,2026-10-17 06:54:52+00:00,0,100500.0,100500.0,False,2026-12-07
+5549594782,Data Analyst,Highfly Sourcing,India,India,IT Jobs,1500000.0,2500000.0,0,full_time,2025-12-20 11:07:17+00:00,0,2000000.0,21000.0,False,2026-12-07
+5706462425,Data Analyst,Cytiva Life Science,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-04-22 01:59:28+00:00,0,,,True,2026-12-07
+4344578568,Data Analyst,Jobdost,"Bangalore, Karnataka",India,IT Jobs,0.0,500000.0,0,full_time,2023-10-02 13:22:30+00:00,0,250000.0,2625.0,False,2026-12-07
+5852342307,Data Analyst,Straatix Partners,"Bangalore, Karnataka",India,IT Jobs,2500000.0,3500000.0,0,full_time,2026-08-22 16:04:47+00:00,0,3000000.0,31500.000000000004,False,2026-12-07
+5592093935,Data Analyst,Hunarstreet Technologies Pvt Ltd,"Gujarat, India",India,IT Jobs,60000.0,700000.0,0,full_time,2026-01-20 11:16:34+00:00,0,380000.0,3990.0000000000005,False,2026-12-07
+5899555543,Data Analyst,Uniabroad,India,India,IT Jobs,500000.0,2500000.0,0,full_time,2026-09-26 16:20:45+00:00,0,1500000.0,15750.000000000002,False,2026-12-07
+3337906172,Data Analyst,Mr n Mrs Pet,"Jaipur, Rajasthan",India,IT Jobs,100000.0,300000.0,0,full_time,2022-07-22 06:48:32+00:00,0,200000.0,2100.0,False,2026-12-07
+5904030865,Data Analyst,Trellance,India,India,IT Jobs,,,0,full_time,2026-09-30 21:06:30+00:00,0,,,True,2026-12-07
+5970546914,Data Analyst,Redwood Software,"Hyderabad, Telangana",India,IT Jobs,,,0,Unknown,2026-11-18 22:23:34+00:00,0,,,True,2026-12-07
+5991074694,Data Analyst,Entain,"Hyderabad, Telangana",India,IT Jobs,,,0,full_time,2026-12-05 18:18:57+00:00,0,,,True,2026-12-07
+5972370915,Data Analyst,Gururo,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-11-20 09:33:51+00:00,0,,,True,2026-12-07
+5973095658,Data Analyst,Gururo,India,India,IT Jobs,,,0,full_time,2026-11-20 22:22:46+00:00,0,,,True,2026-12-07
+5762286343,Data Analyst,Wissen Technology,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-06-13 13:33:59+00:00,4,,,True,2026-12-07
+1762829126,Data Analyst,Awign,"Bangalore, Karnataka",India,IT Jobs,400000.0,700000.0,0,full_time,2020-10-15 02:16:09+00:00,0,550000.0,5775.0,False,2026-12-07
+5889572874,Data Analyst,Joinfleek,"Bangalore, Karnataka",India,IT Jobs,600000.0,600000.0,0,full_time,2026-09-18 21:57:43+00:00,0,600000.0,6300.0,False,2026-12-07
+4514376058,Data Analyst,Qrata,"Mumbai, Maharashtra",India,IT Jobs,500000.0,1000000.0,0,full_time,2024-01-07 15:07:43+00:00,0,750000.0,7875.000000000001,False,2026-12-07
+2572832371,Data Analyst,BitClass,"Bangalore, Karnataka",India,IT Jobs,0.0,1600000.0,0,full_time,2021-10-24 04:00:25+00:00,1,800000.0,8400.0,False,2026-12-07
+5923249180,Data Analyst,Appitsimple infotek Pvt. Ltd.,India,India,IT Jobs,100000.0,300000.0,0,full_time,2026-10-11 16:52:14+00:00,0,200000.0,2100.0,False,2026-12-07
+2635526340,Data Analyst,Amazon,"Bangalore, Karnataka",India,IT Jobs,0.0,800000.0,0,full_time,2021-11-12 04:18:09+00:00,0,400000.0,4200.0,False,2026-12-07
+5992088588,Data Analyst,HSBC,"Bangalore, Karnataka",India,Accounting & Finance Jobs,,,0,Unknown,2026-12-06 12:44:48+00:00,0,,,True,2026-12-07
+5211779279,Data Analyst,Wissen Technology,"Mumbai, Maharashtra",India,IT Jobs,,,0,full_time,2025-05-23 06:51:59+00:00,0,,,True,2026-12-07
+5574398026,Data Analyst,Topcoder,"Noida, Ghaziabad",India,IT Jobs,,,0,Unknown,2026-01-09 00:41:11+00:00,1,,,True,2026-12-07
+2853928118,Data Analyst,Extramarks,"Noida, Ghaziabad",India,IT Jobs,0.0,1000000.0,0,full_time,2022-01-30 04:34:28+00:00,3,500000.0,5250.0,False,2026-12-07
+5600377478,Data Analyst,Arcana Analytics,India,India,IT Jobs,,,0,Unknown,2026-01-26 00:36:10+00:00,0,,,True,2026-12-07
+5727163751,Data Analyst,MM Staffing & Career Consultants,"Mumbai, Maharashtra",India,IT Jobs,100000.0,600000.0,0,full_time,2026-05-13 02:06:29+00:00,5,350000.0,3675.0000000000005,False,2026-12-07
+5879561813,Data Analyst,Nineleaps,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-09-11 16:16:13+00:00,0,,,True,2026-12-07
+5938160276,Data Analyst,Konrad,"Gurgaon, Haryana",India,Consultancy Jobs,75000.0,100000.0,0,full_time,2026-10-22 21:35:13+00:00,0,87500.0,918.7500000000001,False,2026-12-07
+5916888095,Data Analyst,ICAD school of Learning,"Nagpur, Maharashtra",India,IT Jobs,500000.0,800000.0,0,full_time,2026-10-07 16:41:42+00:00,0,650000.0,6825.0,False,2026-12-07
+5986473980,Data Analyst,Takeda,India,India,IT Jobs,,,0,full_time,2026-12-02 22:17:30+00:00,1,,,True,2026-12-07
+5522126592,Data Analyst,Technogen,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2025-12-01 22:55:55+00:00,1,,,True,2026-12-07
+5917371544,Data Analyst,Comscore,India,India,IT Jobs,,,0,full_time,2026-10-07 22:03:07+00:00,0,,,True,2026-12-07
+5918525693,Data Analyst,Comscore,"Pune, Maharashtra",India,IT Jobs,,,0,Unknown,2026-10-08 11:17:44+00:00,0,,,True,2026-12-07
+5925682379,Data Analyst,Clinton Health Access Initiative,"Bhopal, Madhya Pradesh",India,Admin Jobs,300000.0,400000.0,0,full_time,2026-10-13 17:03:32+00:00,0,350000.0,3675.0000000000005,False,2026-12-07
+5728267279,Data Analyst,Mantras2Success,"Ahmedabad, Gujarat",India,IT Jobs,500000.0,700000.0,0,full_time,2026-05-14 02:05:21+00:00,1,600000.0,6300.0,False,2026-12-07
+5980911291,Data Analyst,Diversey,"Hyderabad, Telangana",India,IT Jobs,,,0,full_time,2026-11-27 22:25:14+00:00,0,,,True,2026-12-07
+4158049546,Data Analyst,DAZN,"Hyderabad, Telangana",India,IT Jobs,,,0,full_time,2023-06-18 16:46:34+00:00,0,,,True,2026-12-07
+5980342240,Data Analyst,Axis My India Limited,"Nagardas Road, Mumbai",India,IT Jobs,,,0,full_time,2026-11-27 10:25:23+00:00,0,,,True,2026-12-07
+4801558701,Data Analyst,Immunogen Pharmaceutical,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2024-07-31 03:15:22+00:00,0,,,True,2026-12-07
+5935580888,Data Analyst,GE Vernova,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-10-20 22:06:33+00:00,1,,,True,2026-12-07
+5977346176,Data Analyst,Chevron,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-11-24 22:42:46+00:00,0,,,True,2026-12-07
+5891404249,Data Analyst,GE Vernova,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-09-20 11:11:31+00:00,1,,,True,2026-12-07
+5982300432,Data Analyst,IBM,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-11-29 09:41:51+00:00,0,,,True,2026-12-07
+2830210357,Data Analyst,Amagi Media Labs,"Bangalore, Karnataka",India,IT Jobs,1000000.0,2000000.0,0,full_time,2022-01-21 04:29:35+00:00,0,1500000.0,15750.000000000002,False,2026-12-07
+5978010552,Data Analyst,Chevron Corporation,"Bangalore, Karnataka",India,"Energy, Oil & Gas Jobs",,,0,Unknown,2026-11-25 12:37:20+00:00,0,,,True,2026-12-07
+5963066900,Data Analyst,CertifyOS,"Bangalore, Karnataka",India,IT Jobs,,,0,full_time,2026-11-12 18:12:38+00:00,0,,,True,2026-12-07
+5982438950,Data Analyst,IBM,"Bangalore, Karnataka",India,IT Jobs,,,0,Unknown,2026-11-29 12:43:51+00:00,0,,,True,2026-12-07
+5967007624,Data Analyst,TVH,India,India,IT Jobs,,,0,full_time,2026-11-15 22:19:15+00:00,0,,,True,2026-12-07
+2830210287,Data Analyst,Amagi Media Labs,"Bangalore, Karnataka",India,IT Jobs,1000000.0,1400000.0,0,full_time,2022-01-21 04:29:34+00:00,2,1200000.0,12600.0,False,2026-12-07
+5989815061,Data Analyst,GSK,"Gurgaon, Haryana",India,IT Jobs,,,0,full_time,2026-12-04 22:33:32+00:00,0,,,True,2026-12-07
+5984504954,Data Analyst,WPP,"Mumbai, Maharashtra",India,IT Jobs,,,0,full_time,2026-12-01 17:05:15+00:00,1,,,True,2026-12-07
+5869481608,Risk Data Analyst,Bill.com,"Washington, Washington, D.C.",United States,IT Jobs,110504.13,110504.13,1,full_time,2026-09-03 14:28:22+00:00,0,110504.13,110504.13,False,2026-12-07
+5869481654,Risk Data Analyst,Bill.com,"South Boston, Suffolk County",United States,IT Jobs,130423.67,130423.67,1,full_time,2026-09-03 14:28:23+00:00,0,130423.67,130423.67,False,2026-12-07
+5869482015,Risk Data Analyst,Bill.com,"Trammells, Harris County",United States,IT Jobs,117457.84,117457.84,1,full_time,2026-09-03 14:31:05+00:00,0,117457.84,117457.84,False,2026-12-07
+5869481593,Risk Data Analyst,Bill.com,"Northlake, DeKalb County",United States,IT Jobs,115974.67,115974.67,1,full_time,2026-09-03 14:28:22+00:00,0,115974.67,115974.67,False,2026-12-07
+5985563203,Cancer Registry Data Analyst,Norton Healthcare,"Louisville, Jefferson County",United States,IT Jobs,96000.0,126000.0,0,Unknown,2026-12-01 21:10:06+00:00,0,111000.0,111000.0,False,2026-12-07
+5887458999,Principal People Analytics Data Analyst,Marvin,"East Grand Forks, Polk County",United States,HR & Recruitment Jobs,145000.0,185000.0,0,Unknown,2026-09-17 05:51:22+00:00,0,165000.0,165000.0,False,2026-12-07
+5993370798,Healthcare Quality & Data Analyst,Compass Health Network,US,United States,Healthcare & Nursing Jobs,76810.88,76810.88,1,Unknown,2026-12-07 08:05:52+00:00,0,76810.88,76810.88,False,2026-12-07
+5969148718,Master Data Analyst,CFS,"Wooster, Wayne County",United States,IT Jobs,124031.23,124031.23,1,Unknown,2026-11-17 10:10:14+00:00,0,124031.23,124031.23,False,2026-12-07
+5990023725,Data Visualization Analyst,Workada,"Spokane, Spokane County",United States,IT Jobs,47599.45,47599.45,1,Unknown,2026-12-04 17:36:07+00:00,3,47599.45,47599.45,False,2026-12-07
+5991355136,Data Visualization Analyst,Workada,"New Orleans, Orleans Parish",United States,IT Jobs,48044.11,48044.11,1,Unknown,2026-12-05 12:14:01+00:00,3,48044.11,48044.11,False,2026-12-07
+5985363368,"Sr. Manager, Data Analyst - Risk Mgmt Product",Capital One,"K-Town, Chicago",United States,Accounting & Finance Jobs,189317.58,189317.58,1,Unknown,2026-12-01 17:37:02+00:00,1,189317.58,189317.58,False,2026-12-07
+5993007538,Senior Data Analyst,Guidehouse,"Tysons Corner, Fairfax County",United States,IT Jobs,145676.27,145676.27,1,Unknown,2026-12-07 01:30:12+00:00,0,145676.27,145676.27,False,2026-12-07
+5993228935,Data Analyst I,Guidehouse,"Fort Monroe, Hampton City",United States,IT Jobs,135525.3,135525.3,1,Unknown,2026-12-07 05:31:04+00:00,0,135525.3,135525.3,False,2026-12-07
+5992768514,Data Analyst Level 4,Pinnacle Technical Resources,"Wade, Cumberland County",United States,IT Jobs,110240.0,124800.0,0,full_time,2026-12-06 19:40:27+00:00,0,117520.0,117520.0,False,2026-12-07
+5867410665,"Risk Data Analyst, Staff",Bill.com,"San Diego, San Diego County",United States,IT Jobs,118005.42,118005.42,1,full_time,2026-09-02 13:21:47+00:00,0,118005.42,118005.42,False,2026-12-07
+5867410684,"Risk Data Analyst, Staff",Bill.com,"Grand Central, Manhattan",United States,IT Jobs,118760.95,118760.95,1,full_time,2026-09-02 13:21:48+00:00,0,118760.95,118760.95,False,2026-12-07
+5867410750,"Risk Data Analyst, Staff",Bill.com,US,United States,IT Jobs,81901.65,81901.65,1,full_time,2026-09-02 13:22:17+00:00,0,81901.65,81901.65,False,2026-12-07
+5867410818,"Risk Data Analyst, Staff",Bill.com,"Elkins Park, Montgomery County",United States,IT Jobs,124895.82,124895.82,1,full_time,2026-09-02 13:23:06+00:00,0,124895.82,124895.82,False,2026-12-07
+5867410736,"Risk Data Analyst, Staff",Bill.com,"Highland Park, Dallas",United States,IT Jobs,101275.27,101275.27,1,full_time,2026-09-02 13:22:14+00:00,0,101275.27,101275.27,False,2026-12-07
+5867410726,"Risk Data Analyst, Staff",Bill.com,"Trammells, Harris County",United States,IT Jobs,105070.87,105070.87,1,full_time,2026-09-02 13:22:14+00:00,0,105070.87,105070.87,False,2026-12-07
+5867410838,"Risk Data Analyst, Staff",Bill.com,"Hayes Valley, San Francisco",United States,IT Jobs,110655.68,110655.68,1,full_time,2026-09-02 13:23:06+00:00,0,110655.68,110655.68,False,2026-12-07
+5867410664,"Risk Data Analyst, Staff",Bill.com,"Northlake, DeKalb County",United States,IT Jobs,103743.91,103743.91,1,full_time,2026-09-02 13:21:47+00:00,0,103743.91,103743.91,False,2026-12-07
+5867410727,"Risk Data Analyst, Staff",Bill.com,"Washington, Washington, D.C.",United States,IT Jobs,98850.39,98850.39,1,full_time,2026-09-02 13:22:14+00:00,0,98850.39,98850.39,False,2026-12-07
+5867410822,"Risk Data Analyst, Staff",Bill.com,"Campbell, Santa Clara County",United States,IT Jobs,108787.61,108787.61,1,full_time,2026-09-02 13:23:06+00:00,0,108787.61,108787.61,False,2026-12-07
+5867410882,"Risk Data Analyst, Staff",Bill.com,"Bee Cave, Travis County",United States,IT Jobs,95175.98,95175.98,1,full_time,2026-09-02 13:23:07+00:00,0,95175.98,95175.98,False,2026-12-07
+5867410927,"Risk Data Analyst, Staff",Bill.com,"South Boston, Suffolk County",United States,IT Jobs,116669.11,116669.11,1,full_time,2026-09-02 13:23:33+00:00,0,116669.11,116669.11,False,2026-12-07
+5867410820,"Risk Data Analyst, Staff",Bill.com,"Schiller Park, Cook County",United States,IT Jobs,110003.22,110003.22,1,full_time,2026-09-02 13:23:06+00:00,0,110003.22,110003.22,False,2026-12-07
+5867410832,"Risk Data Analyst, Staff",Bill.com,"Textile Finance, Los Angeles County",United States,IT Jobs,109444.12,109444.12,1,full_time,2026-09-02 13:23:06+00:00,0,109444.12,109444.12,False,2026-12-07
+5887492747,Principal People Analytics HR Data Analyst – Manufacturing,Marvin,"Preble, Brown County",United States,HR & Recruitment Jobs,135000.0,170000.0,0,Unknown,2026-09-17 06:24:04+00:00,0,152500.0,152500.0,False,2026-12-07
+5887480033,Principal People Analytics HR Data Analyst – Manufacturing,Marvin,"Oakwood, Montgomery County",United States,HR & Recruitment Jobs,135000.0,170000.0,0,Unknown,2026-09-17 06:05:55+00:00,0,152500.0,152500.0,False,2026-12-07
+5887493332,Principal People Analytics HR Data Analyst – Manufacturing,Marvin,"Loves Park, Winnebago County",United States,HR & Recruitment Jobs,135000.0,170000.0,0,Unknown,2026-09-17 06:24:32+00:00,0,152500.0,152500.0,False,2026-12-07
+5887454873,Principal People Analytics HR Data Analyst – Manufacturing,Marvin,"Perrysburg, Wood County",United States,HR & Recruitment Jobs,135000.0,170000.0,0,Unknown,2026-09-17 05:48:39+00:00,0,152500.0,152500.0,False,2026-12-07
+5887443448,Principal People Analytics HR Data Analyst,Marvin,"Decatur, Macon County",United States,HR & Recruitment Jobs,155000.0,195000.0,0,Unknown,2026-09-17 05:40:04+00:00,0,175000.0,175000.0,False,2026-12-07
+5887451593,Principal People Analytics HR Data Analyst,Marvin,"Creve Coeur, Saint Louis County",United States,HR & Recruitment Jobs,145000.0,180000.0,0,Unknown,2026-09-17 05:46:26+00:00,0,162500.0,162500.0,False,2026-12-07
+5993301572,Healthcare Data Analyst – Healthcare Finance & Insurance,Medical City Healthcare,"Fort Worth, Tarrant County",United States,IT Jobs,90000.0,115000.0,0,Unknown,2026-12-07 06:55:41+00:00,0,102500.0,102500.0,False,2026-12-07
+5984531735,Maintenance Spare Parts Data Analyst,CYNET SYSTEMS,"Georgetown, Georgetown County",United States,Accounting & Finance Jobs,87360.0,95680.0,0,Unknown,2026-12-01 07:00:32+00:00,0,91520.0,91520.0,False,2026-12-07
+5993007259,Data Analyst (Senior Consultant),Guidehouse,"Crystal, Arlington County",United States,Consultancy Jobs,106650.81,106650.81,1,Unknown,2026-12-07 01:29:54+00:00,0,106650.81,106650.81,False,2026-12-07
+5991192527,"Sr. Data Analyst, Data Management",Northern Trust,"Schiller Park, Cook County",United States,Accounting & Finance Jobs,110945.2,110945.2,1,full_time,2026-12-05 08:41:58+00:00,0,110945.2,110945.2,False,2026-12-07
+5749935587,Data Analyst,Guidehouse,"Redstone Arsenal, Madison County",United States,IT Jobs,114337.7,114337.7,1,Unknown,2026-06-02 21:30:52+00:00,0,114337.7,114337.7,False,2026-12-07
+5979712921,Data Analyst,Robert Half,"Nashville, Davidson County",United States,IT Jobs,68818.17,68818.17,1,Unknown,2026-11-26 08:31:46+00:00,0,68818.17,68818.17,False,2026-12-07
+5986299404,Data Analyst,"TAD PGS, Inc.","Redstone Arsenal, Madison County",United States,IT Jobs,115211.6,115211.6,1,Unknown,2026-12-02 08:20:24+00:00,0,115211.6,115211.6,False,2026-12-07
+5979625439,Data Analyst,Insight Global,"Washington, D.C., US",United States,IT Jobs,78613.96,78613.96,1,Unknown,2026-11-26 08:13:12+00:00,0,78613.96,78613.96,False,2026-12-07
+5979613658,Data Analyst,ManpowerGroup,"Grand Central, Manhattan",United States,IT Jobs,224795.11,224795.11,1,Unknown,2026-11-26 08:09:14+00:00,1,224795.11,224795.11,False,2026-12-07
+5987864424,Data Analyst,Insight Global,"Milpitas, Santa Clara County",United States,IT Jobs,84746.58,84746.58,1,Unknown,2026-12-03 07:55:08+00:00,0,84746.58,84746.58,False,2026-12-07
+5988018243,Data Analyst,Insight Global,"Jeffersonville, Montgomery County",United States,IT Jobs,64533.68,64533.68,1,Unknown,2026-12-03 08:21:00+00:00,1,64533.68,64533.68,False,2026-12-07
+5986346447,Data Analyst,UIC Government Services and the Bowhead Family of Companies,"Atlanta, Fulton County",United States,IT Jobs,113724.9,113724.9,1,Unknown,2026-12-02 08:57:22+00:00,0,113724.9,113724.9,False,2026-12-07
+5932023298,Data Analyst,Robert Half,"Diamond Bar, Los Angeles County",United States,IT Jobs,76291.16,76291.16,1,Unknown,2026-10-17 07:07:15+00:00,2,76291.16,76291.16,False,2026-12-07
+5987961386,Data Analyst,Meta,"Grand Central, Manhattan",United States,IT Jobs,120864.23,120864.23,1,Unknown,2026-12-03 08:13:22+00:00,0,120864.23,120864.23,False,2026-12-07
+5987857596,Data Analyst,Meta,"SoMa, San Francisco",United States,IT Jobs,105111.46,105111.46,1,Unknown,2026-12-03 07:54:04+00:00,0,105111.46,105111.46,False,2026-12-07
+5987857610,Data Analyst,Meta,"Menlo Park, San Mateo County",United States,IT Jobs,115872.74,115872.74,1,Unknown,2026-12-03 07:54:05+00:00,0,115872.74,115872.74,False,2026-12-07
+5950103782,Senior Data Governance Analyst,Together,"Cheadle, Greater Manchester",United Kingdom,IT Jobs,50653.12,50653.12,1,full_time,2026-11-02 02:49:19+00:00,0,50653.12,68938.89632,False,2026-12-07
+5990685263,Data Analyst,DWP Digital,"Hunslet, Leeds",United Kingdom,IT Jobs,45225.0,45225.0,0,Unknown,2026-12-05 06:37:15+00:00,0,45225.0,61551.225,False,2026-12-07
+5990683334,Data Analyst,DWP Digital,"Longbenton, Newcastle Upon Tyne",United Kingdom,IT Jobs,45225.0,45225.0,0,Unknown,2026-12-05 06:35:47+00:00,0,45225.0,61551.225,False,2026-12-07
+5972010024,Data Analyst Trainee,ITOL Recruit,UK,United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-11-19 19:20:19+00:00,0,65000.0,88465.0,False,2026-12-07
+5989375906,Data Analyst Placement Programme – No Experience Needed,IT Online Learning,"Bristol, South West England",United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-04 09:51:22+00:00,0,65000.0,88465.0,False,2026-12-07
+5989375903,Data Analyst Placement Programme – No Experience Needed,IT Online Learning,"Birmingham, West Midlands",United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-04 09:51:22+00:00,0,65000.0,88465.0,False,2026-12-07
+5989375898,Data Analyst Placement Programme – No Experience Needed,IT Online Learning,"Liverpool, Merseyside",United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-04 09:51:22+00:00,0,65000.0,88465.0,False,2026-12-07
+5989375899,Data Analyst Placement Programme – No Experience Needed,IT Online Learning,"Leeds, West Yorkshire",United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-04 09:51:22+00:00,0,65000.0,88465.0,False,2026-12-07
+5989375902,Data Analyst Placement Programme – No Experience Needed,IT Online Learning,"Sheffield, South Yorkshire",United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-04 09:51:22+00:00,0,65000.0,88465.0,False,2026-12-07
+5989375905,Data Analyst Placement Programme – No Experience Needed,IT Online Learning,"Edinburgh, Scotland",United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-04 09:51:22+00:00,0,65000.0,88465.0,False,2026-12-07
+5990685264,Trainee Data Analyst – No experience needed,IT Online Learning,UK,United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-05 06:37:15+00:00,0,65000.0,88465.0,False,2026-12-07
+5980171866,Data Analyst,Harnham - Data & Analytics Recruitment,"Leicester, Leicestershire",United Kingdom,IT Jobs,30000.0,37000.0,0,full_time,2026-11-27 00:57:42+00:00,0,33500.0,45593.5,False,2026-12-07
+5972143213,Data Analyst,Yolk Recruitment Ltd,"Betws, Ammanford",United Kingdom,IT Jobs,42069.0,42069.0,0,full_time,2026-11-19 22:28:13+00:00,1,42069.0,57255.909,False,2026-12-07
+5977567326,Data Analyst,Reed,"Leyland, Lancashire",United Kingdom,IT Jobs,57200.0,67600.0,0,full_time,2026-11-24 21:00:28+00:00,0,62400.0,84926.4,False,2026-12-07
+5990685265,Data Analyst Placement Programme – No Experience Needed,IT Online Learning,"North West London, London",United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-05 06:37:15+00:00,0,65000.0,88465.0,False,2026-12-07
+5989679755,Data Analyst -Contract,VANRATH,"Belfast, Northern Ireland",United Kingdom,IT Jobs,60000.0,60000.0,0,Unknown,2026-12-04 14:00:42+00:00,0,60000.0,81660.0,False,2026-12-07
+5992094177,Data Analyst Placement Programme – No Experience Needed,IT Online Learning,UK,United Kingdom,IT Jobs,65000.0,65000.0,0,Unknown,2026-12-06 07:28:23+00:00,0,65000.0,88465.0,False,2026-12-07
+5989939440,Data Analyst,Robert Half,"Bristol, South West England",United Kingdom,IT Jobs,49998.48,49998.48,1,full_time,2026-12-04 19:45:44+00:00,0,49998.48,68047.93128,False,2026-12-07
+5972273921,Data Analyst,Yolk Recruitment Ltd,"Carmarthenshire, Wales",United Kingdom,IT Jobs,0.0,42069.0,0,full_time,2026-11-20 01:24:06+00:00,1,21034.5,28627.9545,False,2026-12-07
+5989822040,Data Analyst,Travail Employment Group - Wellingborough,"Wellingborough, Northamptonshire",United Kingdom,IT Jobs,33280.0,37440.0,0,full_time,2026-12-04 17:15:58+00:00,1,35360.0,48124.96,False,2026-12-07
+5969341798,Data Analyst,SR2 REC LTD,"St Paul's, Central London",United Kingdom,IT Jobs,130000.0,156000.0,0,full_time,2026-11-17 19:59:37+00:00,0,143000.0,194623.0,False,2026-12-07
+5968399603,Data Analyst,Rullion,UK,United Kingdom,IT Jobs,56184.41,56184.41,1,full_time,2026-11-17 01:19:35+00:00,0,56184.41,76466.98201,False,2026-12-07
+5968768358,Data Analyst,SR2 REC LTD,"London, UK",United Kingdom,IT Jobs,208000.0,221000.0,0,full_time,2026-11-17 07:20:01+00:00,0,214500.0,291934.5,False,2026-12-07
+5942278086,Data Analyst,Infopro Digital Services Limited,"Ellesmere Port, Cheshire",United Kingdom,Consultancy Jobs,33060.63,33060.63,1,full_time,2026-10-26 15:00:31+00:00,0,33060.63,44995.51742999999,False,2026-12-07
+5971780258,Data Analyst,Mactech Energy Group,UK,United Kingdom,IT Jobs,51508.0,73130.0,0,Unknown,2026-11-19 14:42:57+00:00,0,62319.0,84816.159,False,2026-12-07
+5955612135,Data Analyst,interactive investor,"Leeds, West Yorkshire",United Kingdom,IT Jobs,46019.88,46019.88,1,full_time,2026-11-06 12:28:06+00:00,0,46019.88,62633.056679999994,False,2026-12-07
+5955612117,Data Analyst,interactive investor,"Manchester, Greater Manchester",United Kingdom,IT Jobs,47677.18,47677.18,1,full_time,2026-11-06 12:28:06+00:00,0,47677.18,64888.64198,False,2026-12-07
+5961686770,Data Analyst,Solirius Reply,"London, UK",United Kingdom,IT Jobs,40000.0,85000.0,0,full_time,2026-11-11 13:47:27+00:00,0,62500.0,85062.5,False,2026-12-07
+5845316773,Data Analyst,Hulcan,"London, UK",United Kingdom,IT Jobs,50452.18,50452.18,1,full_time,2026-08-17 16:58:53+00:00,0,50452.18,68665.41698,False,2026-12-07
+5989663764,Data Analyst,Robert Half,"Bristol, South West England",United Kingdom,IT Jobs,50470.65,50470.65,1,full_time,2026-12-04 13:47:27+00:00,0,50470.65,68690.55465,False,2026-12-07
+5988195912,Data Analyst,Travail Employment Group,"Wollaston, Wellingborough",United Kingdom,IT Jobs,33280.0,37440.0,0,Unknown,2026-12-03 15:39:09+00:00,1,35360.0,48124.96,False,2026-12-07
+5968155398,Data Analyst,Rullion Managed Services,"Somerset, South West England",United Kingdom,IT Jobs,55993.93,55993.93,1,Unknown,2026-11-16 19:56:59+00:00,0,55993.93,76207.73873,False,2026-12-07
+5988471257,Data Analyst,Hightown Housing Association,"Denner Hill, Great Missenden",United Kingdom,IT Jobs,45099.0,45099.0,0,Unknown,2026-12-03 19:46:01+00:00,0,45099.0,61379.739,False,2026-12-07
+5986581615,Data Analyst,Vectis Recruitment,"Wigginton, Tamworth",United Kingdom,Sales Jobs,32000.0,36000.0,0,full_time,2026-12-02 17:47:13+00:00,1,34000.0,46274.0,False,2026-12-07
+5990058501,Data Analyst,MAG Manchester Airports Group,"Manchester, Greater Manchester",United Kingdom,IT Jobs,34966.47,34966.47,1,Unknown,2026-12-04 23:48:45+00:00,0,34966.47,47589.36567,False,2026-12-07
+5972138294,Data Analyst,WeDoData,"North West England, UK",United Kingdom,IT Jobs,37249.0,37249.0,0,Unknown,2026-11-19 22:23:19+00:00,1,37249.0,50695.889,False,2026-12-07
+5983423501,Data Analyst,Siamo Recruitment a division of Siamo Group,"Wales, UK",United Kingdom,IT Jobs,37938.0,45718.0,0,full_time,2026-11-30 15:15:54+00:00,0,41828.0,56927.908,False,2026-12-07
+5981108456,Data Analyst,Harnham - Data & Analytics Recruitment,"Bath, Bath & N E Somerset",United Kingdom,IT Jobs,35000.0,40000.0,0,full_time,2026-11-27 21:04:02+00:00,1,37500.0,51037.5,False,2026-12-07
+5980922041,Data Analyst,Invitise Ltd,"Swindon, Wiltshire",United Kingdom,IT Jobs,130000.0,130000.0,0,full_time,2026-11-27 17:08:53+00:00,1,130000.0,176930.0,False,2026-12-07
+5970995974,Data Analyst,Catalyst,"Gateshead, Tyne & Wear",United Kingdom,IT Jobs,80000.0,80000.0,0,full_time,2026-11-19 03:26:22+00:00,0,80000.0,108880.0,False,2026-12-07
+5969430435,Data Analyst,Harnham - Data & Analytics Recruitment,"London, UK",United Kingdom,"PR, Advertising & Marketing Jobs",40000.0,60000.0,0,full_time,2026-11-17 22:26:51+00:00,0,50000.0,68050.0,False,2026-12-07
+5980922097,Data Analyst,Harnham - Data & Analytics Recruitment,"Bath, Bath & N E Somerset",United Kingdom,IT Jobs,35000.0,40000.0,0,full_time,2026-11-27 17:08:53+00:00,0,37500.0,51037.5,False,2026-12-07
+5885146218,Data Analyst,Euro Car Parks,"Central London, London",United Kingdom,IT Jobs,100000.0,100000.0,0,full_time,2026-09-15 21:57:07+00:00,0,100000.0,136100.0,False,2026-12-07
+5991625055,Data Analyst,Department for Work and Pensions,"Manchester, Greater Manchester",United Kingdom,IT Jobs,42262.33,42262.33,1,part_time,2026-12-05 23:04:44+00:00,0,42262.33,57519.03113,False,2026-12-07
+5963956193,Data Analyst,83zero Limited,"High Wycombe, Buckinghamshire",United Kingdom,IT Jobs,70000.0,70000.0,0,Unknown,2026-11-13 03:21:27+00:00,2,70000.0,95270.0,False,2026-12-07
+5951006392,Data Analyst,Bright Purple Resourcing,"Glasgow, Scotland",United Kingdom,IT Jobs,45000.0,45000.0,0,Unknown,2026-11-02 22:38:54+00:00,1,45000.0,61245.0,False,2026-12-07
+5956163354,Data Analyst,Anson McCade,"Belfast, Northern Ireland",United Kingdom,IT Jobs,40000.0,40000.0,0,Unknown,2026-11-07 01:14:20+00:00,1,40000.0,54440.0,False,2026-12-07
+5977111834,Data Analyst,Agility,"Leyland, Lancashire",United Kingdom,IT Jobs,38000.0,42000.0,0,full_time,2026-11-24 12:53:34+00:00,0,40000.0,54440.0,False,2026-12-07
+5972024056,Data Analyst,Yolk Recruitment Limited,UK,United Kingdom,IT Jobs,40000.0,40000.0,0,Unknown,2026-11-19 19:43:04+00:00,1,40000.0,54440.0,False,2026-12-07
+5946151038,Data Analyst,FBI &TMT,"Southampton, Hampshire",United Kingdom,IT Jobs,91000.0,110500.0,0,Unknown,2026-10-29 22:32:04+00:00,1,100750.0,137120.75,False,2026-12-07
+5957971411,Data Analyst,"Connor, Clark & Lunn Financial Group","London, UK",United Kingdom,IT Jobs,55000.0,70000.0,0,full_time,2026-11-08 10:00:13+00:00,0,62500.0,85062.5,False,2026-12-07
+5903626255,Data Analyst,Tripledot Studios,"London, UK",United Kingdom,IT Jobs,38635.09,38635.09,1,Unknown,2026-09-30 09:16:11+00:00,0,38635.09,52582.357489999995,False,2026-12-07
+5878705697,Data Analyst,Air Apps,"London, UK",United Kingdom,IT Jobs,50000.0,63000.0,0,full_time,2026-09-10 17:08:15+00:00,0,56500.0,76896.5,False,2026-12-07
+5989900027,Data Analyst,DWP Digital,"Staining, Lancashire",United Kingdom,IT Jobs,45225.0,45225.0,0,Unknown,2026-12-04 18:36:53+00:00,0,45225.0,61551.225,False,2026-12-07
+5986403043,Data Analyst,efm Logistics,UK,United Kingdom,IT Jobs,40046.91,40046.91,1,Unknown,2026-12-02 15:03:02+00:00,2,40046.91,54503.84451,False,2026-12-07
+5954037131,Data Analyst,Profitero,"Winnersh, Wokingham",United Kingdom,IT Jobs,52493.29,52493.29,1,full_time,2026-11-05 08:39:21+00:00,0,52493.29,71443.36769,False,2026-12-07
+5952801246,Data Analyst,DXC Technology,UK,United Kingdom,Accounting & Finance Jobs,39702.28,39702.28,1,full_time,2026-11-04 08:35:45+00:00,0,39702.28,54034.80308,False,2026-12-07
+5210480072,Data Analyst,wipro,UK,United Kingdom,IT Jobs,42893.16,42893.16,1,full_time,2025-05-22 08:54:18+00:00,0,42893.16,58377.59076000001,False,2026-12-07
+5210480225,Data Analyst,virtusa,UK,United Kingdom,IT Jobs,44420.49,44420.49,1,full_time,2025-05-22 08:54:19+00:00,0,44420.49,60456.286889999996,False,2026-12-07
+5210489434,Data Analyst,idfc first bank,UK,United Kingdom,IT Jobs,39883.86,39883.86,1,full_time,2025-05-22 08:55:29+00:00,0,39883.86,54281.93346,False,2026-12-07
+5890395464,Data Analyst,Graphcore,"Bristol, South West England",United Kingdom,IT Jobs,48867.2,48867.2,1,Unknown,2026-09-19 10:53:56+00:00,0,48867.2,66508.2592,False,2026-12-07
+5906312062,Data Analyst,Aberdein Considine,UK,United Kingdom,IT Jobs,39472.47,39472.47,1,full_time,2026-10-01 22:00:44+00:00,0,39472.47,53722.031670000004,False,2026-12-07
+5962866701,Data Analyst,GEDU Global Education,UK,United Kingdom,IT Jobs,30000.0,35000.0,0,full_time,2026-11-12 09:41:55+00:00,0,32500.0,44232.5,False,2026-12-07
+5957561608,Data Analyst,Reed Technology,"Plymouth, South West England",United Kingdom,IT Jobs,0.0,41748.0,0,full_time,2026-11-08 01:14:28+00:00,0,20874.0,28409.514,False,2026-12-07
+5976996902,Data Analyst,Stirling Council,"County Stirling, Scotland",United Kingdom,Admin Jobs,38823.0,42276.0,0,full_time,2026-11-24 10:00:19+00:00,0,40549.5,55187.8695,False,2026-12-07
+5981198717,Data Analyst,Atom Learning,"Fleet Street, Central London",United Kingdom,IT Jobs,55088.41,55088.41,1,Unknown,2026-11-28 01:18:44+00:00,1,55088.41,74975.32601,False,2026-12-07
+5978570009,Data Analyst,"Cardinal Health 110, LLC",UK,United Kingdom,IT Jobs,49906.97,49906.97,1,Unknown,2026-11-25 15:05:14+00:00,1,49906.97,67923.38617,False,2026-12-07
+5978570371,Data Analyst,Bank of Montreal,UK,United Kingdom,IT Jobs,65000.0,140000.0,0,Unknown,2026-11-25 15:05:17+00:00,1,102500.0,139502.5,False,2026-12-07
+5978573119,Data Analyst,U.S. Bank National Association,UK,United Kingdom,Accounting & Finance Jobs,38523.76,38523.76,1,Unknown,2026-11-25 15:05:39+00:00,0,38523.76,52430.837360000005,False,2026-12-07
+5978574308,Data Analyst,M9 Solutions,UK,United Kingdom,Accounting & Finance Jobs,90000.0,105000.0,0,Unknown,2026-11-25 15:05:48+00:00,2,97500.0,132697.5,False,2026-12-07
+5978570494,Data Analyst,US101 Guidehouse Inc.,UK,United Kingdom,IT Jobs,98000.0,163000.0,0,Unknown,2026-11-25 15:05:18+00:00,2,130500.0,177610.5,False,2026-12-07
+5978576208,Data Analyst,ActivTrak,UK,United Kingdom,IT Jobs,40115.26,40115.26,1,Unknown,2026-11-25 15:05:59+00:00,5,40115.26,54596.86886,False,2026-12-07
+5978578359,Data Analyst,CharterUP,UK,United Kingdom,IT Jobs,39611.13,39611.13,1,Unknown,2026-11-25 15:06:17+00:00,1,39611.13,53910.74793,False,2026-12-07
+5978579774,Data Analyst,RVO Health,UK,United Kingdom,IT Jobs,46918.32,46918.32,1,Unknown,2026-11-25 15:06:28+00:00,0,46918.32,63855.83352,False,2026-12-07
+5978582841,Data Analyst,Talkspace,UK,United Kingdom,IT Jobs,110000.0,130000.0,0,Unknown,2026-11-25 15:06:51+00:00,3,120000.0,163320.0,False,2026-12-07
+5978561483,Data Analyst,Interactive Investor,"Leeds, West Yorkshire",United Kingdom,IT Jobs,42151.88,42151.88,1,Unknown,2026-11-25 15:04:08+00:00,2,42151.88,57368.708679999996,False,2026-12-07
+5978561466,Data Analyst,Highnote,UK,United Kingdom,Accounting & Finance Jobs,43266.24,43266.24,1,Unknown,2026-11-25 15:04:08+00:00,1,43266.24,58885.35264,False,2026-12-07
+5978558286,Data Analyst,Perry Ellis International,UK,United Kingdom,IT Jobs,46836.11,46836.11,1,full_time,2026-11-25 15:03:39+00:00,0,46836.11,63743.94571,False,2026-12-07
+5982701493,Data Analyst,OfS,"Bristol, South West England",United Kingdom,IT Jobs,38781.0,39714.0,0,Unknown,2026-11-29 15:01:32+00:00,2,39247.5,53415.847499999996,False,2026-12-07
+5978555178,Data Analyst,AEG Worldwide,UK,United Kingdom,IT Jobs,37203.73,37203.73,1,full_time,2026-11-25 15:03:19+00:00,0,37203.73,50634.27653,False,2026-12-07
+5983421635,Data Analyst,IA Financial Services Inc.,UK,United Kingdom,IT Jobs,36271.82,36271.82,1,Unknown,2026-11-30 15:02:49+00:00,0,36271.82,49365.94702,False,2026-12-07
+5973937986,Data Analyst,Schroders,"Horsham, West Sussex",United Kingdom,Accounting & Finance Jobs,34819.98,34819.98,1,full_time,2026-11-21 10:06:42+00:00,0,34819.98,47389.99278,False,2026-12-07
+5988176324,Data Analyst,Navaide,UK,United Kingdom,IT Jobs,47031.98,47031.98,1,Unknown,2026-12-03 15:03:25+00:00,1,47031.98,64010.52478000001,False,2026-12-07
+5988176528,Data Analyst,SAPSOL Technologies Inc,UK,United Kingdom,IT Jobs,33150.04,33150.04,1,Unknown,2026-12-03 15:03:26+00:00,3,33150.04,45117.20444,False,2026-12-07
+5991245870,Data Analyst,the COOL company,UK,United Kingdom,IT Jobs,120000.0,130000.0,0,full_time,2026-12-05 15:04:22+00:00,0,125000.0,170125.0,False,2026-12-07
+5964588754,Data & AI Analyst,Avanade,"London, UK",United Kingdom,IT Jobs,54335.66,54335.66,1,full_time,2026-11-13 13:40:12+00:00,0,54335.66,73950.83326,False,2026-12-07
+5963876493,Data Analyst - Customer Insights,Ocho,"Belfast, Northern Ireland",United Kingdom,IT Jobs,50000.0,50000.0,0,Unknown,2026-11-13 02:05:18+00:00,2,50000.0,68050.0,False,2026-12-07
+5976389134,Client Data Analyst 1,TP ICAP Group Services Ltd,"Belfast, Northern Ireland",United Kingdom,Accounting & Finance Jobs,54544.27,54544.27,1,Unknown,2026-11-23 19:35:57+00:00,0,54544.27,74234.75146999999,False,2026-12-07
+5969349329,Data Analyst/ Data Analytics,McCabe & Barton,"London, UK",United Kingdom,IT Jobs,75000.0,75000.0,0,Unknown,2026-11-17 20:04:50+00:00,0,75000.0,102075.0,False,2026-12-07
+5981486190,Senior Data Analyst,Data Idols,"London, UK",United Kingdom,IT Jobs,75000.0,85000.0,0,full_time,2026-11-28 07:34:51+00:00,0,80000.0,108880.0,False,2026-12-07
+5990297004,Staff Data Analyst,Data Idols,"London, UK",United Kingdom,IT Jobs,85000.0,105000.0,0,full_time,2026-12-05 01:55:23+00:00,0,95000.0,129295.0,False,2026-12-07
+5969153580,Business and Data Analyst,Civic Recruitment Limited,"Rhuddlan, Rhyl",United Kingdom,IT Jobs,40029.35,40029.35,1,Unknown,2026-11-17 15:17:40+00:00,0,40029.35,54479.945349999995,False,2026-12-07
+5962016737,Data Analyst- Transport,Loom Talent,"Normanton, West Yorkshire",United Kingdom,Logistics & Warehouse Jobs,40000.0,45000.0,0,full_time,2026-11-11 19:19:30+00:00,0,42500.0,57842.5,False,2026-12-07
+5978818514,Marketing Data Analyst,info@postify.co.uk,"Mansfield Woodhouse, Mansfield",United Kingdom,"PR, Advertising & Marketing Jobs",26000.0,26000.0,0,Unknown,2026-11-25 20:49:27+00:00,0,26000.0,35386.0,False,2026-12-07
+5978818511,Marketing Data Analyst,info@postify.co.uk,"Sneinton, Nottingham",United Kingdom,"PR, Advertising & Marketing Jobs",26000.0,26000.0,0,Unknown,2026-11-25 20:49:27+00:00,0,26000.0,35386.0,False,2026-12-07
+5960494636,Operational Data Analyst,Generator Power,"Whitwood, Castleford",United Kingdom,IT Jobs,32746.43,32746.43,1,full_time,2026-11-10 16:18:57+00:00,0,32746.43,44567.89123,False,2026-12-07
+5970451089,Senior Data Analyst,MW Eat,"London, UK",United Kingdom,Admin Jobs,30000.0,35000.0,0,part_time,2026-11-18 15:11:43+00:00,1,32500.0,44232.5,False,2026-12-07
+5980802738,Performance Data Analyst,ABM UK,"Hillhead, Glasgow City Centre",United Kingdom,IT Jobs,47527.51,47527.51,1,full_time,2026-11-27 13:42:50+00:00,1,47527.51,64684.94111,False,2026-12-07
+5961786001,IT Data Analyst,Steamship Insurance Management Services Ltd,"Bishopsgate, Central London",United Kingdom,IT Jobs,63122.5,63122.5,1,full_time,2026-11-11 15:34:29+00:00,0,63122.5,85909.7225,False,2026-12-07
+5976463215,Data Analyst - Inside ir35,Opus Recruitment Solutions Ltd,"Telford, Shropshire",United Kingdom,Teaching Jobs,117000.0,123500.0,0,full_time,2026-11-23 20:52:57+00:00,1,120250.0,163660.25,False,2026-12-07
+5946151428,Data Analyst,Oscar Associates  Limited,"London, UK",United Kingdom,IT Jobs,70000.0,70000.0,0,Unknown,2026-10-29 22:33:10+00:00,0,70000.0,95270.0,False,2026-12-07
+5968619543,Data Analyst,Nomia,"Waterloo, South East London",United Kingdom,IT Jobs,35168.13,35168.13,1,Unknown,2026-11-17 05:08:38+00:00,0,35168.13,47863.824929999995,False,2026-12-07
+5957481976,Data Analyst,Department for Work and Pensions,"Manchester, Greater Manchester",United Kingdom,Admin Jobs,39324.17,39324.17,1,part_time,2026-11-07 21:47:26+00:00,0,39324.17,53520.195369999994,False,2026-12-07
+5943784595,Data Analyst,Morson Edge,"London, UK",United Kingdom,IT Jobs,50000.0,50000.0,0,Unknown,2026-10-27 22:23:29+00:00,4,50000.0,68050.0,False,2026-12-07
+5976256911,Data Analyst,Network IT,"Balsall Heath, Birmingham",United Kingdom,IT Jobs,37000.0,46500.0,0,full_time,2026-11-23 16:55:53+00:00,1,41750.0,56821.75,False,2026-12-07
+5989996651,Data Analyst,Profectus Recruitment,"London, UK",United Kingdom,IT Jobs,38000.0,45000.0,0,full_time,2026-12-04 22:02:33+00:00,0,41500.0,56481.5,False,2026-12-07
+5978579425,Data Analyst,iHeartMedia,UK,United Kingdom,"PR, Advertising & Marketing Jobs",49920.0,62400.0,0,full_time,2026-11-25 15:06:26+00:00,2,56160.0,76433.76,False,2026-12-07
+5937066697,Data Analyst,Morson Edge,"Reading, Berkshire",United Kingdom,IT Jobs,0.0,162240.0,0,Unknown,2026-10-21 23:55:12+00:00,0,81120.0,110404.31999999999,False,2026-12-07
+5970392973,Data Analyst,Arcas Technology Ltd,"London, UK",United Kingdom,IT Jobs,45000.0,50000.0,0,full_time,2026-11-18 14:23:08+00:00,0,47500.0,64647.5,False,2026-12-07
+5889014288,Data Analyst,DeepReel,"London, UK",United Kingdom,IT Jobs,42914.89,42914.89,1,full_time,2026-09-18 10:44:29+00:00,0,42914.89,58407.16529,False,2026-12-07
+5988017181,Data Analyst,Travail Employment Group,"Little Irchester, Wellingborough",United Kingdom,IT Jobs,33950.25,33950.25,1,Unknown,2026-12-03 13:20:53+00:00,1,33950.25,46206.29025,False,2026-12-07
+5992210506,Data Analyst,FDM Group,"Southwark, South East London",United Kingdom,IT Jobs,43557.41,43557.41,1,Unknown,2026-12-06 10:16:25+00:00,0,43557.41,59281.635010000005,False,2026-12-07
+5981640632,Data Analyst,FDM Group,"Southwark, South East London",United Kingdom,IT Jobs,40589.56,40589.56,1,Unknown,2026-11-28 09:50:45+00:00,0,40589.56,55242.39116,False,2026-12-07
+5983372915,Data Analyst,Harnham - Data & Analytics Recruitment,"Bath, Bath & N E Somerset",United Kingdom,IT Jobs,35000.0,40000.0,0,full_time,2026-11-30 13:26:53+00:00,1,37500.0,51037.5,False,2026-12-07
+5963384134,Data Analyst,Consula Group LTD,"Bristol, South West England",United Kingdom,IT Jobs,40000.0,43500.0,0,full_time,2026-11-12 15:39:14+00:00,0,41750.0,56821.75,False,2026-12-07
+5988320063,Data Analyst,Hightown Housing Association,"Pimlico, Hemel Hempstead",United Kingdom,IT Jobs,32477.03,32477.03,1,full_time,2026-12-03 17:18:52+00:00,0,32477.03,44201.23783,False,2026-12-07
+5938014382,Data Analyst,STADA Thornton & Ross,"Reading, Berkshire",United Kingdom,Sales Jobs,52019.7,52019.7,1,full_time,2026-10-22 15:19:43+00:00,0,52019.7,70798.81169999999,False,2026-12-07
+5969529000,Data Analyst,YMCA Chiltern Group,UK,United Kingdom,IT Jobs,28004.0,28004.0,0,full_time,2026-11-18 01:06:32+00:00,0,28004.0,38113.444,False,2026-12-07
+5963384322,Data Analyst,Consula Group LTD,"Birmingham, West Midlands",United Kingdom,IT Jobs,42500.0,45500.0,0,full_time,2026-11-12 15:39:22+00:00,0,44000.0,59884.0,False,2026-12-07
+5963384340,Data Analyst,Consula Group LTD,"Leeds, West Yorkshire",United Kingdom,IT Jobs,41500.0,44500.0,0,full_time,2026-11-12 15:39:22+00:00,0,43000.0,58523.0,False,2026-12-07
+5963384306,Data Analyst,Consula Group LTD,"London, UK",United Kingdom,IT Jobs,45000.0,47500.0,0,full_time,2026-11-12 15:39:21+00:00,0,46250.0,62946.25,False,2026-12-07
+5963384308,Data Analyst,Consula Group LTD,"Manchester, Greater Manchester",United Kingdom,IT Jobs,43000.0,46000.0,0,full_time,2026-11-12 15:39:21+00:00,0,44500.0,60564.5,False,2026-12-07
+5985984635,Data Analyst,MuchBetter,UK,United Kingdom,IT Jobs,45420.8,45420.8,1,full_time,2026-12-02 10:06:09+00:00,2,45420.8,61817.7088,False,2026-12-07
+5983489555,Data Analyst,SHEER JOBS LIMITED,"York, North Yorkshire",United Kingdom,Consultancy Jobs,53705.0,67537.0,0,full_time,2026-11-30 17:32:51+00:00,2,60621.0,82505.181,False,2026-12-07
+5210489672,Data Analyst,idfc first bank,UK,United Kingdom,IT Jobs,37006.62,37006.62,1,full_time,2025-05-22 08:55:30+00:00,0,37006.62,50366.00982000001,False,2026-12-07
+4094618894,Data Analyst,Brakes Group,UK,United Kingdom,IT Jobs,43417.32,43417.32,1,Unknown,2023-05-11 21:03:34+00:00,0,43417.32,59090.972519999996,False,2026-12-07
+5993553387,Data Analyst,Samworth Brothers,"Leicester, Leicestershire",United Kingdom,Accounting & Finance Jobs,40078.66,40078.66,1,Unknown,2026-12-07 17:38:41+00:00,0,40078.66,54547.056260000005,False,2026-12-07
+5210480071,Data Analyst,wipro,UK,United Kingdom,IT Jobs,35895.91,35895.91,1,full_time,2025-05-22 08:54:18+00:00,0,35895.91,48854.333510000004,False,2026-12-07
+5969695104,Data Analyst,Essential Employment,"Rhyl, Denbighshire",United Kingdom,IT Jobs,41516.0,54059.0,0,full_time,2026-11-18 03:29:57+00:00,0,47787.5,65038.7875,False,2026-12-07
+5969090519,Data Analyst,Essential Employment,UK,United Kingdom,IT Jobs,41516.0,54059.0,0,full_time,2026-11-17 14:03:18+00:00,0,47787.5,65038.7875,False,2026-12-07
+5980940033,Data Analyst,Fred. Olsen Cruise Lines - Shore Based,"Whitton Leyer, Bramford",United Kingdom,IT Jobs,27587.04,27587.04,1,full_time,2026-11-27 17:13:41+00:00,0,27587.04,37545.96144,False,2026-12-07
+5992197459,Data Analyst,ClearScore,"London, UK",United Kingdom,IT Jobs,45164.27,45164.27,1,Unknown,2026-12-06 10:13:32+00:00,0,45164.27,61468.571469999995,False,2026-12-07
+5898373539,Data Analyst,NexGen Cloud,"London, UK",United Kingdom,IT Jobs,75243.09,75243.09,1,Unknown,2026-09-25 14:58:46+00:00,0,75243.09,102405.84548999999,False,2026-12-07
+5983278437,Data Analyst,ISS UK,"London, UK",United Kingdom,IT Jobs,38514.87,38514.87,1,Unknown,2026-11-30 10:43:06+00:00,0,38514.87,52418.73807000001,False,2026-12-07
+5986011535,Data Analyst,Spruce,"Bristol, South West England",United Kingdom,IT Jobs,35000.0,45000.0,0,full_time,2026-12-02 10:22:31+00:00,0,40000.0,54440.0,False,2026-12-07
+5948865574,Data Analyst,BX,"Glasgow, Scotland",United Kingdom,IT Jobs,42786.04,42786.04,1,full_time,2026-11-01 08:25:17+00:00,0,42786.04,58231.80044,False,2026-12-07
+5993391407,Data Analyst,Hillarys,"Netherfield, Nottingham",United Kingdom,Accounting & Finance Jobs,62164.39,62164.39,1,full_time,2026-12-07 13:18:02+00:00,0,62164.39,84605.73479,False,2026-12-07
+5992201469,Data Analyst,Trainline,"London, UK",United Kingdom,IT Jobs,50000.0,60000.0,0,full_time,2026-12-06 10:14:54+00:00,0,55000.0,74855.0,False,2026-12-07
+5985994053,Data Analyst,TELESOFT DBA CALERO,"Edinburgh City Centre, Edinburgh",United Kingdom,Accounting & Finance Jobs,32069.44,32069.44,1,Unknown,2026-12-02 10:12:17+00:00,0,32069.44,43646.50784,False,2026-12-07
+5971526947,Data Analyst,Mactech Energy Group,"Bridgwater, Somerset",United Kingdom,IT Jobs,51508.0,73130.0,0,Unknown,2026-11-19 11:29:09+00:00,0,62319.0,84816.159,False,2026-12-07
+5210480065,Data Analyst,wipro,UK,United Kingdom,IT Jobs,35201.95,35201.95,1,full_time,2025-05-22 08:54:18+00:00,0,35201.95,47909.85395,False,2026-12-07
+5210490873,Data Analyst,wipro,UK,United Kingdom,IT Jobs,35965.09,35965.09,1,full_time,2025-05-22 08:55:37+00:00,0,35965.09,48948.48748999999,False,2026-12-07
+5973217256,Data Analyst,Morson Edge,"Gloucester, Gloucestershire",United Kingdom,IT Jobs,71317.92,71317.92,1,Unknown,2026-11-20 19:33:49+00:00,0,71317.92,97063.68912,False,2026-12-07
+5887472570,Data Analyst,Envitia,UK,United Kingdom,IT Jobs,37453.92,37453.92,1,full_time,2026-09-17 11:00:51+00:00,0,37453.92,50974.78512,False,2026-12-07
+5797953476,Data Analyst,AvePoint,"London, UK",United Kingdom,Sales Jobs,48699.99,48699.99,1,Unknown,2026-07-12 13:50:20+00:00,0,48699.99,66280.68639,False,2026-12-07
+5961754874,Data Analyst,VANRATH,"Belfast, Northern Ireland",United Kingdom,IT Jobs,50000.0,50000.0,0,Unknown,2026-11-11 14:40:02+00:00,0,50000.0,68050.0,False,2026-12-07
+5983700884,Data Analyst,YMCA Chiltern Group,UK,United Kingdom,IT Jobs,31359.0,31359.0,0,full_time,2026-12-01 01:08:50+00:00,0,31359.0,42679.599,False,2026-12-07
+5963583241,Data Analyst,Hackajob Ltd,"South West London, London",United Kingdom,IT Jobs,68405.02,68405.02,1,Unknown,2026-11-12 19:31:31+00:00,0,68405.02,93099.23222,False,2026-12-07
+5978758830,Data Analyst,Everything Tech Group,"Pride Park, Derby",United Kingdom,IT Jobs,25000.0,30000.0,0,Unknown,2026-11-25 19:39:10+00:00,0,27500.0,37427.5,False,2026-12-07
+5978558896,Data Analyst,Atmos Energy,UK,United Kingdom,IT Jobs,43417.98,43417.98,1,Unknown,2026-11-25 15:03:45+00:00,1,43417.98,59091.870780000005,False,2026-12-07
